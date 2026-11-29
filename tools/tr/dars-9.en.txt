@@ -1,0 +1,160 @@
+@1
+Q: What is accessibility (A11Y)?
+A: How easy and pleasant a product is to use
+B: Everyone can use the product, including people with limitations
+C: A separate app version only for people with disabilities
+D: The site looks the same on every device
+W: Accessibility means every person can use the product, including people with disabilities. "A11Y" = a, 11 letters in the middle, y.
+O: A — that is usability (how easy). C — not a separate version, but one product for everyone. D — that is responsive design.
+@2
+Q: Which example fits Microsoft's rule "Solve for one, extend to many"?
+A: Subtitles made for deaf people help everyone in a noisy airport
+B: A separate, simplified app version for people with disabilities
+C: Giving every user their own separate design
+D: Making one "average" design that suits most people
+W: A solution for one group benefits many: subtitles help in noise, high contrast helps in sunlight.
+O: B — a separate section becomes a stigma. C — the rule is not about this. D — according to Norman, there is no "average person".
+@3
+Q: According to Microsoft's definition, what is disability?
+A: A person's illness, from birth or acquired later
+B: The condition of a person with a lifelong limitation only
+C: A point where the person and the design don't match
+D: A person not knowing how to use technology
+W: The problem is not in the person but in the design. So the designer creates it, and the designer can fix it.
+O: A and D — they blame the person, not the design. B — limitations can also be temporary or situational.
+@4
+Q: The "Start" button is readable but sits at the bottom of the menu, and finding it takes 2 minutes. What kind of problem is this?
+A: An accessibility problem: the person can't use it at all
+B: A usability problem: they can use it, but with difficulty
+C: A contrast problem: the text doesn't stand out from the background
+D: Not a problem: the person found the button in the end
+W: Accessibility asks "Can they use it?", usability asks "How easy is it?". The button is readable, so the door is open, but the path is inconvenient.
+O: A — it would be accessibility if the light gray text (1.5:1) couldn't be read. C — the text is readable. D — searching for 2 minutes is a problem too.
+@5
+Q: In the Venn diagram, which part belongs to both accessibility and usability?
+A: A screen reader and alt text
+B: Short path and few steps
+C: Strong contrast and a big button
+D: A clear menu and the keyboard
+W: In the overlap: strong contrast, big button, clear text — they help both being able to use and using easily.
+O: A — accessibility only. B — usability only. D — the menu is on the usability side, the keyboard on the accessibility side.
+@6
+Q: Which WCAG version is currently in effect?
+A: WCAG 2.0 — 2008
+B: WCAG 2.1 — 2018
+C: WCAG 3 — 2025
+D: WCAG 2.2 — 2023
+W: The current version is WCAG 2.2 (October 5, 2023). WCAG 3 is still a draft.
+O: A and B — older versions. C — WCAG 3 is not ready yet; it is a draft.
+@7
+Q: Which WCAG level do laws usually require?
+A: A
+B: AA
+C: AAA
+D: No level is required
+W: 3 levels: A — minimum, AA — the usual requirement (laws ask for it too), AAA — the highest.
+O: A — only the minimum level. C — the highest, usually not mandatory. D — laws ask for a specific level.
+@8
+Q: A screen reader correctly reads the button as "Start, button". Which POUR principle is this an example of?
+A: Perceivable
+B: Operable
+C: Understandable
+D: Robust
+W: Robust — it works with assistive technologies (screen readers): "Does it work with any tool?"
+O: A — "Can they see it?": image descriptions, contrast. B — "Can they press it?": button size, keyboard. C — "Do they understand?": a clear error message.
+@9
+Q: Which principle does the question "Can they press it?" belong to?
+A: Perceivable — plan images have descriptions, contrast is enough
+B: Operable — buttons are big and also work with the keyboard
+C: Understandable — it says what the error is and how to fix it
+D: Robust — the screen reader reads the button correctly
+W: Operable — every action can be performed: the button is big enough for a finger, and you can also reach it with Tab.
+O: A — "Can they see it?". C — "Do they understand?". D — "Does it work with any tool?".
+@10
+Q: At a noisy bus stop you can't hear a video. What kind of limitation is this on the persona spectrum?
+A: Permanent — lasts a lifetime
+B: Temporary — a few weeks
+C: Situational — a few minutes
+D: Cognitive — related to memory
+W: A situational limitation lasts a few minutes and happens to everyone: a noisy bus stop, sunlight, a child in your arms.
+O: A — a deaf person. B — an ear infection. D — one of the 5 groups, not a persona spectrum type.
+@11
+Q: Which pair is correct according to WCAG AA?
+A: Normal text 3:1, large text 4.5:1
+B: Normal text 4.5:1, UI element 4.5:1
+C: Normal text 3:1, UI element 3:1
+D: Normal text 4.5:1, large text 3:1
+W: Normal text — at least 4.5:1; large text (about 24 px, or 19 px bold) and UI elements (button border, icon) — at least 3:1.
+O: A — the numbers are swapped. B — 3:1 is enough for a UI element. C — 3:1 is too little for normal text.
+@12
+Q: Why isn't white text used on the yellow button in One step?
+A: Contrast 1.8:1 — far below the norm
+B: Contrast 6.9:1 — it passes only AA
+C: Contrast 4.8:1 — not enough for large text
+D: Contrast 12.1:1 — it tires the eyes
+W: White text on the yellow button is 1.8:1, far below the 4.5:1 needed for normal text. That's why the yellow button has green text (6.9:1).
+O: B — 6.9:1 is green text on the yellow button, and it passes. C — 4.8:1 is the gray hint, which also passes. D — 12.1:1 is green text on white, AAA.
+@13
+Q: According to the WebAIM check (2026), which error appears on 83.9% of the top 1 million websites?
+A: Missing image description
+B: Missing field label
+C: Page language not set
+D: Low contrast text
+W: Low contrast text is the most common error: on 83.9% of websites.
+O: A, B and C — they are on the WebAIM list too, but low contrast is the most common.
+@14
+Q: Why is a placeholder alone not enough in a field?
+A: It is gray, so it doesn't look nice
+B: It vanishes when typing, and people forget
+C: Placeholders are not visible on phones at all
+D: Screen readers read it far too long
+W: A placeholder disappears once you start typing, and the person forgets what they are entering. That's why every field has a label.
+O: A — the problem isn't looks. C and D — no such reasons were given in the lesson.
+@15
+Q: According to Norman, what is the solution to the stigma problem?
+A: Make the assistive item attractive and prestigious
+B: Create a separate mode for people with disabilities
+C: Hide the assistive item from other people
+D: Design only for permanent limitations
+W: People avoid things that signal "I am disabled". The solution is to make them attractive and prestigious: that's how glasses became a fashion item.
+O: B — a separate mode is itself a stigma. C — hiding is not a solution. D — there are temporary and situational limitations too.
+@16
+Q: On One step's "Progress" screen, the days are marked only with green and red circles. Which solution is the most correct?
+A: Replace the red and green with brighter colors
+B: Make the circles bigger and keep the colors as they are
+C: Add a separate color mode for colorblind users
+D: Add ✓ and ✗ icons and explanatory text to the days
+W: Color only adds extra meaning: the icon, text and contrast do the main work. Then the days are clear to a colorblind person and in grayscale too.
+O: A — color remains the only signal. B — size doesn't separate colors. C — no separate mode is needed; one solution for everyone.
+@17
+Q: You checked a One step button in Figma: W 40 × H 20 px. Which conclusion is correct?
+A: It meets neither WCAG AA nor the iOS recommendation
+B: It meets WCAG AA and fails only the iOS recommendation
+C: It meets both: a width of 40 px is enough
+D: It fails only the Android recommendation
+W: A height of 20 px is below even the WCAG 2.2 AA minimum of 24×24 px. The iOS recommendation is 44×44 pt.
+O: B and C — the height is under 24 px. D — it fails both Android (48×48 dp) and WCAG.
+@18
+Q: Lighthouse showed no error for <img alt="rasm123.png">. How do you evaluate this?
+A: Useless description: the tool doesn't get context, so check by hand
+B: No error: the program checked that a description exists and confirmed it
+C: It is only an SEO problem and has no effect on accessibility
+D: Screen readers don't read file names, so it makes no difference
+W: Automated tools find only some of the errors: they see a description exists, but don't know that "rasm123.png" says nothing.
+O: B — the program only checks that a description exists. C — the description is first of all for screen readers; SEO is an extra benefit. D — the screen reader reads exactly this text.
+@19
+Q: After eye surgery, a user sees the screen blurry for a few weeks. What kind of limitation is this, and which advice helps?
+A: Permanent — they need a separate mode
+B: Situational — it happens only in sunlight
+C: Temporary — text doesn't break when enlarged
+D: Cognitive — don't require remembering things
+W: A few weeks is a temporary limitation. Text enlarged up to 200% still fits and is readable.
+O: A — it isn't lifelong, and no separate mode is needed. B — a situation lasts a few minutes. D — this is a vision limitation, not a cognitive one.
+@20
+Q: The team wants to add a separate "Disability mode" section to One step. Following the lesson's conclusion, what do we do?
+A: Add it: a separate place will be convenient for them
+B: Reject it: the group is small, it isn't worth the time
+C: Instead, settings for everyone: font, mode, contrast
+D: Add it, but hide the section deep in the menu
+W: A separate mode is a stigma. Settings for everyone (font size, dark mode, reduce motion, contrast) are also needed by every user who is tired in the evening.
+O: A and D — a separate section becomes a stigma. B — situational limitations happen to everyone.

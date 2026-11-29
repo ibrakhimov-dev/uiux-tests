@@ -7,6 +7,7 @@
   {"n": 5, "title": {"uz": "Prototiplash", "ru": "Прототипирование", "en": "Prototyping", "ja": "プロトタイピング"}},
   {"n": 6, "title": {"uz": "Vizual dizayn", "ru": "Визуальный дизайн", "en": "Visual design", "ja": "ビジュアルデザイン"}},
   {"n": 7, "title": {"uz": "Oʻzaro taʼsir dizayni (IxD)", "ru": "Дизайн взаимодействия (IxD)", "en": "Interaction design (IxD)", "ja": "インタラクションデザイン（IxD）"}},
-  {"n": 8, "title": {"uz": "Foydalanish qulayligini sinash (Usability testing)", "ru": "Юзабилити-тестирование", "en": "Usability testing", "ja": "ユーザビリティテスト"}, "new": true}
+  {"n": 8, "title": {"uz": "Foydalanish qulayligini sinash (Usability testing)", "ru": "Юзабилити-тестирование", "en": "Usability testing", "ja": "ユーザビリティテスト"}},
+  {"n": 9, "title": {"uz": "Foydalanish imkoniyatini sinash (Accessibility)", "ru": "Доступность (Accessibility)", "en": "Accessibility", "ja": "アクセシビリティ"}, "new": true}
  ]
 }

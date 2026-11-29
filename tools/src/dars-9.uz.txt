@@ -1,0 +1,180 @@
+@1
+Q: Accessibility (A11Y) nima?
+A: Mahsulotdan qanchalik oson va yoqimli foydalanish mumkinligi
+B: Mahsulotdan har bir odam, cheklovi borlar ham foydalana olishi
+C: Faqat imkoniyati cheklanganlar uchun alohida ilova versiyasi
+D: Sayt barcha qurilmalarda bir xil koʻrinishda chiqishi
+K: B
+W: Accessibility — mahsulotdan har bir odam, jumladan imkoniyati cheklangan odam ham foydalana olishi. «A11Y» — a, oʻrtada 11 ta harf, y.
+O: A — bu usability (qanchalik oson). C — alohida versiya emas, hamma uchun bitta mahsulot. D — bu moslashuvchan (responsive) dizayn.
+@2
+Q: Microsoftʼning «Solve for one, extend to many» qoidasiga qaysi misol mos?
+A: Eshitmaydiganlar uchun subtitr shovqinli aeroportda hammaga kerak
+B: Nogironlar uchun ilovaning alohida, soddalashtirilgan versiyasi
+C: Har bir foydalanuvchiga oʻziga xos alohida dizayn qilib berish
+D: Eng koʻp odamga mos keladigan bitta «oʻrtacha» dizayn qilish
+K: A
+W: Bitta guruh uchun qilingan yechim koʻpchilikka foyda beradi: subtitr — shovqinda, yuqori kontrast — quyosh nurida.
+O: B — alohida boʻlim stigma boʻladi. C — qoida bunday emas. D — Norman boʻyicha «oʻrtacha odam» yoʻq.
+@3
+Q: Microsoft taʼrifi boʻyicha nogironlik nima?
+A: Odamning tugʻma yoki keyin orttirilgan kasalligi
+B: Faqat umrbod cheklovi bor odamning holati
+C: Odam bilan dizayn bir-biriga mos kelmagan joy
+D: Odamning texnologiyadan foydalanishni bilmasligi
+K: C
+W: Muammo odamda emas, dizaynda. Shuning uchun uni dizayner yaratadi va dizayner tuzata oladi.
+O: A va D — taʼrif odamni ayblaydi, dizaynni emas. B — cheklov vaqtinchalik va vaziyatga bogʻliq ham boʻladi.
+@4
+Q: «Boshlash» tugmasi oʻqiladi, lekin menyu tagida turibdi va uni topish uchun 2 daqiqa ketadi. Bu qanday muammo?
+A: Accessibility muammosi: odam umuman foydalana olmayapti
+B: Usability muammosi: foydalanadi, lekin qiynalib foydalanadi
+C: Kontrast muammosi: matn fondan yetarlicha ajralmagan
+D: Muammo emas: odam oxiri baribir tugmani topib oldi
+K: B
+W: Accessibility — «foydalana oladimi?», usability — «qanchalik oson?». Tugma oʻqiladi, demak eshik ochiq, lekin yoʻl noqulay.
+O: A — agar och kulrang matn (1.5:1) tufayli oʻqiy olmasa, accessibility boʻlardi. C — matn oʻqiladi. D — 2 daqiqa qidirish ham muammo.
+@5
+Q: Accessibility va Usability Venn diagrammasida ikkalasiga ham tegishli qism qaysi?
+A: Screen reader va alt matn
+B: Qisqa yoʻl va kam qadam
+C: Kuchli kontrast va katta tugma
+D: Tushunarli menyu va klaviatura
+K: C
+W: Kesishgan joyda: kuchli kontrast, katta tugma, aniq matn — ular ham ishlata olishga, ham osonlikka yordam beradi.
+O: A — faqat accessibility. B — faqat usability. D — menyu usability, klaviatura accessibility tomonida.
+@6
+Q: Hozir amalda boʻlgan WCAG versiyasi qaysi?
+A: WCAG 2.0 — 2008-yil
+B: WCAG 2.1 — 2018-yil
+C: WCAG 3 — 2025-yil
+D: WCAG 2.2 — 2023-yil
+K: D
+W: Hozirgi versiya — WCAG 2.2 (2023-yil 5-oktabr). WCAG 3 hali qoralama holatida.
+O: A va B — eski versiyalar. C — WCAG 3 hali tayyor emas, qoralama.
+@7
+Q: Qonunlar odatda WCAG ning qaysi darajasini talab qiladi?
+A: A
+B: AA
+C: AAA
+D: Daraja talab qilinmaydi
+K: B
+W: 3 daraja: A — minimal, AA — odatiy talab (qonunlar ham shuni soʻraydi), AAA — eng yuqori.
+O: A — faqat minimal daraja. C — eng yuqori, odatda majburiy emas. D — qonunlar aniq darajani soʻraydi.
+@8
+Q: Ekran oʻquvchi tugmani «Boshlash, tugma» deb toʻgʻri oʻqiydi. Bu POUR ning qaysi tamoyiliga misol?
+A: Perceivable — idrok qilinadigan
+B: Operable — boshqariladigan
+C: Understandable — tushunarli
+D: Robust — mustahkam
+K: D
+W: Robust — yordamchi texnologiyalar (ekran oʻquvchi) bilan ishlaydi: «Har vositada ishlaydimi?»
+O: A — «Koʻra oladimi?»: rasm tavsifi, kontrast. B — «Bosa oladimi?»: tugma oʻlchami, klaviatura. C — «Tushunadimi?»: aniq xato matni.
+@9
+Q: «Bosa oladimi?» savoli qaysi tamoyilga tegishli?
+A: Perceivable — reja rasmlarida tavsif, kontrast yetarli
+B: Operable — tugmalar katta, klaviatura bilan ham ishlaydi
+C: Understandable — xato nima ekanini va tuzatishni aytadi
+D: Robust — ekran oʻquvchi tugmani toʻgʻri oʻqiydi
+K: B
+W: Operable — har bir harakatni bajarish mumkin: tugma barmoqqa yetarli, Tab bilan ham yuriladi.
+O: A — «Koʻra oladimi?». C — «Tushunadimi?». D — «Har vositada ishlaydimi?».
+@10
+Q: Shovqinli bekatda videoni eshitib boʻlmayapti. Persona spektri boʻyicha bu qanday cheklov?
+A: Doimiy — umrbod davom etadi
+B: Vaqtinchalik — bir necha hafta
+C: Vaziyatga bogʻliq — bir necha daqiqa
+D: Kognitiv — eslab qolish bilan bogʻliq
+K: C
+W: Vaziyatga bogʻliq cheklov bir necha daqiqa davom etadi va har kimga keladi: shovqinli bekat, quyosh nuri, qoʻlda bola.
+O: A — eshitmaydigan odam. B — quloq ogʻrigʻi. D — 5 guruhdan biri, persona spektri turi emas.
+@11
+Q: WCAG AA boʻyicha qaysi juftlik toʻgʻri?
+A: Oddiy matn 3:1, katta matn 4.5:1
+B: Oddiy matn 4.5:1, UI element 4.5:1
+C: Oddiy matn 3:1, UI element 3:1
+D: Oddiy matn 4.5:1, katta matn 3:1
+K: D
+W: Oddiy matn — kamida 4.5:1; katta matn (taxminan 24 px yoki 19 px qalin) va UI elementlar (tugma chegarasi, ikonka) — kamida 3:1.
+O: A — raqamlar almashib ketgan. B — UI element uchun 3:1 yetarli. C — oddiy matn uchun 3:1 kam.
+@12
+Q: One stepʼda sariq tugmaga oq matn yozilmaydi. Nega?
+A: Kontrast 1.8:1 — meʼyordan ancha past
+B: Kontrast 6.9:1 — faqat AA dan oʻtadi
+C: Kontrast 4.8:1 — katta matnga yetmaydi
+D: Kontrast 12.1:1 — koʻzni charchatadi
+K: A
+W: Oq matn sariq tugmada 1.8:1 — oddiy matn uchun kerakli 4.5:1 dan ancha past. Shuning uchun sariq tugmada yashil matn (6.9:1).
+O: B — 6.9:1 yashil matn sariq tugmada, u oʻtadi. C — 4.8:1 kulrang izoh, u ham oʻtadi. D — 12.1:1 yashil matn oq fonda, AAA.
+@13
+Q: WebAIM tekshiruvi (2026) boʻyicha eng mashhur 1 mln saytning 83,9% ida qaysi xato bor?
+A: Rasmda tavsif yoʻq
+B: Maydonda yorliq yoʻq
+C: Sahifa tili koʻrsatilmagan
+D: Past kontrastli matn
+K: D
+W: Past kontrastli matn — eng koʻp uchraydigan xato: 83,9% saytda.
+O: A, B va C — ular ham WebAIM roʻyxatida bor, lekin past kontrast eng koʻp uchraydi.
+@14
+Q: Nega maydonda faqat placeholder yetarli emas?
+A: Kulrang boʻlgani uchun u chiroyli koʻrinmaydi
+B: Yozishni boshlaganda yoʻqoladi va odam unutadi
+C: Placeholder telefonlarda umuman koʻrinmaydi
+D: Ekran oʻquvchi uni juda uzun qilib oʻqiydi
+K: B
+W: Placeholder yozish boshlanganda yoʻqoladi va odam nima yozayotganini unutadi. Shuning uchun har maydonda yorliq boʻladi.
+O: A — muammo chiroyda emas. C va D — darsda bunday sabab aytilmagan.
+@15
+Q: Norman boʻyicha stigma muammosining yechimi qaysi?
+A: Yordamchi narsani chiroyli va obroʻli qilish
+B: Nogironlar uchun alohida rejim yaratish
+C: Yordamchi narsani boshqalardan yashirish
+D: Faqat doimiy cheklov uchun dizayn qilish
+K: A
+W: Odamlar «men nogironman» deb koʻrsatadigan narsadan qochadi. Yechim — uni chiroyli va obroʻli qilish: koʻzoynak shunday qilib moda buyumiga aylangan.
+O: B — alohida rejimning oʻzi stigma. C — yashirish yechim emas. D — vaqtinchalik va vaziyatga bogʻliq cheklovlar ham bor.
+@16
+Q: One stepʼning «Progress» ekranida kunlar faqat yashil va qizil doira bilan belgilangan. Eng toʻgʻri yechim qaysi?
+A: Qizil va yashilni yorqinroq ranglarga almashtirish
+B: Doiralarni kattaroq qilib, ranglarni saqlab qolish
+C: Daltoniklar uchun alohida rang rejimi qoʻshish
+D: Kunlarga ✓ va ✗ belgisi hamda izoh matni qoʻshish
+K: D
+W: Rang faqat qoʻshimcha maʼno beradi: belgi, matn va kontrast asosiy ishni qiladi. Shunda daltonik ham, rangsiz koʻrishda ham kunlar ajraladi.
+O: A — rang baribir yagona belgi boʻlib qoladi. B — kattalik rangni ajratmaydi. C — alohida rejim kerak emas, yechim hamma uchun bitta.
+@17
+Q: Figmaʼda One step tugmasini tekshirdingiz: W 40 × H 20 px. Qaysi xulosa toʻgʻri?
+A: WCAG AA ga ham, iOS tavsiyasiga ham mos emas
+B: WCAG AA ga mos, faqat iOS tavsiyasiga mos emas
+C: Ikkalasiga ham mos: kengligi 40 px yetarli
+D: Faqat Android tavsiyasiga mos kelmaydi
+K: A
+W: Balandlik 20 px — WCAG 2.2 AA ning 24×24 px chegarasidan ham past. iOS tavsiyasi esa 44×44 pt.
+O: B va C — balandlik 24 px dan kam. D — Android (48×48 dp) ga ham, WCAG ga ham mos emas.
+@18
+Q: Lighthouse <img alt="rasm123.png"> uchun xato koʻrsatmadi. Buni qanday baholaysiz?
+A: Tavsif foydasiz: vosita kontekstni tushunmaydi, qoʻlda tekshiramiz
+B: Xato yoʻq: dastur tavsif borligini tekshirib, tasdiqlab berdi
+C: Bu faqat SEO muammosi, accessibilityʼga hech taʼsir qilmaydi
+D: Ekran oʻquvchi fayl nomini oʻqimaydi, shuning uchun farqi yoʻq
+K: A
+W: Avtomatik vositalar xatolarning faqat bir qismini topadi: tavsif borligini koʻradi, lekin «rasm123.png» hech narsa aytmasligini bilmaydi.
+O: B — dastur faqat tavsif borligini tekshiradi. C — tavsif avvalo ekran oʻquvchi uchun, SEO — qoʻshimcha. D — ekran oʻquvchi aynan shu matnni oʻqiydi.
+@19
+Q: Foydalanuvchi koʻz operatsiyasidan keyin bir necha hafta ekranni xira koʻradi. Bu qanday cheklov va qaysi koʻrsatma yordam beradi?
+A: Doimiy — unga alohida rejim kerak boʻladi
+B: Vaziyatga bogʻliq — faqat quyosh nurida chiqadi
+C: Vaqtinchalik — matn kattalashsa buzilmasligi
+D: Kognitiv — narsani eslab qolishni talab qilmaslik
+K: C
+W: Bir necha hafta — vaqtinchalik cheklov. Matn 200% gacha kattalashsa ham sigʻadi va oʻqiladi.
+O: A — umrbod emas, alohida rejim ham kerak emas. B — vaziyat bir necha daqiqa davom etadi. D — bu koʻrish cheklovi, kognitiv emas.
+@20
+Q: Jamoa One stepʼga «Nogironlar rejimi» degan alohida boʻlim qoʻshmoqchi. Darsdagi xulosa boʻyicha nima qilamiz?
+A: Qoʻshamiz: ular uchun alohida joy qulay boʻladi
+B: Rad etamiz: bu juda kichik guruh, vaqt kerak emas
+C: Oʻrniga hamma uchun sozlamalar: shrift, rejim, kontrast
+D: Qoʻshamiz, lekin boʻlimni menyuda yashirib qoʻyamiz
+K: C
+W: Alohida rejim — stigma. Hammaga moʻljallangan sozlamalar (shrift oʻlchami, qorongʻi rejim, harakatni kamaytirish, kontrast) kechqurun charchagan har bir foydalanuvchiga ham kerak.
+O: A va D — alohida boʻlim stigma boʻladi. B — vaziyatga bogʻliq cheklov har kimga keladi.

@@ -1,0 +1,1232 @@
+{
+  "lesson": 9,
+  "title": {
+    "uz": "Foydalanish imkoniyatini sinash (Accessibility)",
+    "ru": "Доступность (Accessibility)",
+    "en": "Accessibility",
+    "ja": "アクセシビリティ"
+  },
+  "minutes": 27,
+  "questions": [
+    {
+      "id": 1,
+      "type": "theory",
+      "q": {
+        "uz": "Accessibility (A11Y) nima?",
+        "ru": "Что такое доступность (Accessibility, A11Y)?",
+        "en": "What is accessibility (A11Y)?",
+        "ja": "アクセシビリティ（A11Y）とは何ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Mahsulotdan qanchalik oson va yoqimli foydalanish mumkinligi",
+            "ru": "Насколько легко и приятно пользоваться продуктом",
+            "en": "How easy and pleasant a product is to use",
+            "ja": "製品をどれだけ簡単に、心地よく使えるか"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Mahsulotdan har bir odam, cheklovi borlar ham foydalana olishi",
+            "ru": "Продуктом может пользоваться каждый, включая людей с ограничениями",
+            "en": "Everyone can use the product, including people with limitations",
+            "ja": "制約のある人も含め、誰もが製品を使えること"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Faqat imkoniyati cheklanganlar uchun alohida ilova versiyasi",
+            "ru": "Отдельная версия приложения только для людей с инвалидностью",
+            "en": "A separate app version only for people with disabilities",
+            "ja": "障害のある人だけのための別バージョンのアプリ"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Sayt barcha qurilmalarda bir xil koʻrinishda chiqishi",
+            "ru": "Сайт выглядит одинаково на всех устройствах",
+            "en": "The site looks the same on every device",
+            "ja": "サイトがどの端末でも同じ見た目で表示されること"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Accessibility — mahsulotdan har bir odam, jumladan imkoniyati cheklangan odam ham foydalana olishi. «A11Y» — a, oʻrtada 11 ta harf, y.",
+        "ru": "Accessibility — продуктом может пользоваться каждый человек, включая людей с ограниченными возможностями. «A11Y» — a, в середине 11 букв, y.",
+        "en": "Accessibility means every person can use the product, including people with disabilities. \"A11Y\" = a, 11 letters in the middle, y.",
+        "ja": "アクセシビリティとは、障害のある人も含め、誰もが製品を使えることです。「A11Y」＝a、間に11文字、y。"
+      },
+      "others": {
+        "uz": "A — bu usability (qanchalik oson). C — alohida versiya emas, hamma uchun bitta mahsulot. D — bu moslashuvchan (responsive) dizayn.",
+        "ru": "A — это юзабилити (насколько легко). C — не отдельная версия, а один продукт для всех. D — это адаптивный (responsive) дизайн.",
+        "en": "A — that is usability (how easy). C — not a separate version, but one product for everyone. D — that is responsive design.",
+        "ja": "A：それはユーザビリティ（使いやすさ）です。C：別バージョンではなく、全員のための1つの製品です。D：それはレスポンシブデザインです。"
+      }
+    },
+    {
+      "id": 2,
+      "type": "theory",
+      "q": {
+        "uz": "Microsoftʼning «Solve for one, extend to many» qoidasiga qaysi misol mos?",
+        "ru": "Какой пример подходит к правилу Microsoft «Solve for one, extend to many»?",
+        "en": "Which example fits Microsoft's rule \"Solve for one, extend to many\"?",
+        "ja": "Microsoftの「Solve for one, extend to many」というルールに合う例はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Eshitmaydiganlar uchun subtitr shovqinli aeroportda hammaga kerak",
+            "ru": "Субтитры для глухих нужны всем в шумном аэропорту",
+            "en": "Subtitles made for deaf people help everyone in a noisy airport",
+            "ja": "聴覚障害者のための字幕は、騒がしい空港では全員に役立つ"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Nogironlar uchun ilovaning alohida, soddalashtirilgan versiyasi",
+            "ru": "Отдельная упрощённая версия приложения для людей с инвалидностью",
+            "en": "A separate, simplified app version for people with disabilities",
+            "ja": "障害のある人のための、別の簡易版アプリを作る"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Har bir foydalanuvchiga oʻziga xos alohida dizayn qilib berish",
+            "ru": "Сделать каждому пользователю свой отдельный дизайн",
+            "en": "Giving every user their own separate design",
+            "ja": "ユーザー一人ひとりに、それぞれ別のデザインを作る"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Eng koʻp odamga mos keladigan bitta «oʻrtacha» dizayn qilish",
+            "ru": "Сделать один «средний» дизайн для большинства людей",
+            "en": "Making one \"average\" design that suits most people",
+            "ja": "大多数の人に合う「平均的」なデザインを1つだけ作る"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Bitta guruh uchun qilingan yechim koʻpchilikka foyda beradi: subtitr — shovqinda, yuqori kontrast — quyosh nurida.",
+        "ru": "Решение для одной группы приносит пользу многим: субтитры — в шуме, высокий контраст — на солнце.",
+        "en": "A solution for one group benefits many: subtitles help in noise, high contrast helps in sunlight.",
+        "ja": "1つのグループのための解決策が多くの人に役立ちます：字幕は騒音の中で、高コントラストは日差しの下で。"
+      },
+      "others": {
+        "uz": "B — alohida boʻlim stigma boʻladi. C — qoida bunday emas. D — Norman boʻyicha «oʻrtacha odam» yoʻq.",
+        "ru": "B — отдельный раздел становится стигмой. C — правило не об этом. D — по Норману, «среднего человека» не существует.",
+        "en": "B — a separate section becomes a stigma. C — the rule is not about this. D — according to Norman, there is no \"average person\".",
+        "ja": "B：別のセクションはスティグマになります。C：このルールの意味ではありません。D：ノーマンによれば「平均的な人」は存在しません。"
+      }
+    },
+    {
+      "id": 3,
+      "type": "theory",
+      "q": {
+        "uz": "Microsoft taʼrifi boʻyicha nogironlik nima?",
+        "ru": "Что такое инвалидность по определению Microsoft?",
+        "en": "According to Microsoft's definition, what is disability?",
+        "ja": "Microsoftの定義では、障害とは何ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Odamning tugʻma yoki keyin orttirilgan kasalligi",
+            "ru": "Врождённая или приобретённая болезнь человека",
+            "en": "A person's illness, from birth or acquired later",
+            "ja": "生まれつき、または後からかかった病気"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Faqat umrbod cheklovi bor odamning holati",
+            "ru": "Состояние человека только с пожизненным ограничением",
+            "en": "The condition of a person with a lifelong limitation only",
+            "ja": "一生続く制約のある人だけの状態"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Odam bilan dizayn bir-biriga mos kelmagan joy",
+            "ru": "Место, где человек и дизайн не подходят друг другу",
+            "en": "A point where the person and the design don't match",
+            "ja": "人とデザインが合っていない場所"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Odamning texnologiyadan foydalanishni bilmasligi",
+            "ru": "Неумение человека пользоваться технологиями",
+            "en": "A person not knowing how to use technology",
+            "ja": "テクノロジーの使い方を知らないこと"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Muammo odamda emas, dizaynda. Shuning uchun uni dizayner yaratadi va dizayner tuzata oladi.",
+        "ru": "Проблема не в человеке, а в дизайне. Поэтому её создаёт дизайнер, и дизайнер может её исправить.",
+        "en": "The problem is not in the person but in the design. So the designer creates it, and the designer can fix it.",
+        "ja": "問題は人ではなくデザインにあります。だからデザイナーが生み出し、デザイナーが直せます。"
+      },
+      "others": {
+        "uz": "A va D — taʼrif odamni ayblaydi, dizaynni emas. B — cheklov vaqtinchalik va vaziyatga bogʻliq ham boʻladi.",
+        "ru": "A и D — определение обвиняет человека, а не дизайн. B — ограничение бывает и временным, и ситуативным.",
+        "en": "A and D — they blame the person, not the design. B — limitations can also be temporary or situational.",
+        "ja": "AとD：デザインではなく人を責めています。B：制約は一時的なものや状況によるものもあります。"
+      }
+    },
+    {
+      "id": 4,
+      "type": "theory",
+      "q": {
+        "uz": "«Boshlash» tugmasi oʻqiladi, lekin menyu tagida turibdi va uni topish uchun 2 daqiqa ketadi. Bu qanday muammo?",
+        "ru": "Кнопка «Начать» читается, но спрятана внизу меню, и на её поиск уходит 2 минуты. Какая это проблема?",
+        "en": "The \"Start\" button is readable but sits at the bottom of the menu, and finding it takes 2 minutes. What kind of problem is this?",
+        "ja": "「スタート」ボタンは読めますが、メニューの一番下にあり、見つけるのに2分かかります。これはどんな問題ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Accessibility muammosi: odam umuman foydalana olmayapti",
+            "ru": "Проблема доступности: человек вообще не может пользоваться",
+            "en": "An accessibility problem: the person can't use it at all",
+            "ja": "アクセシビリティの問題：まったく使えない"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Usability muammosi: foydalanadi, lekin qiynalib foydalanadi",
+            "ru": "Проблема юзабилити: пользуется, но с трудом",
+            "en": "A usability problem: they can use it, but with difficulty",
+            "ja": "ユーザビリティの問題：使えるが、苦労する"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Kontrast muammosi: matn fondan yetarlicha ajralmagan",
+            "ru": "Проблема контраста: текст плохо отделён от фона",
+            "en": "A contrast problem: the text doesn't stand out from the background",
+            "ja": "コントラストの問題：文字が背景から十分に目立たない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Muammo emas: odam oxiri baribir tugmani topib oldi",
+            "ru": "Не проблема: человек в итоге всё-таки нашёл кнопку",
+            "en": "Not a problem: the person found the button in the end",
+            "ja": "問題ではない：最終的にボタンを見つけた"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Accessibility — «foydalana oladimi?», usability — «qanchalik oson?». Tugma oʻqiladi, demak eshik ochiq, lekin yoʻl noqulay.",
+        "ru": "Accessibility — «может ли пользоваться?», usability — «насколько легко?». Кнопка читается, значит дверь открыта, но путь неудобный.",
+        "en": "Accessibility asks \"Can they use it?\", usability asks \"How easy is it?\". The button is readable, so the door is open, but the path is inconvenient.",
+        "ja": "アクセシビリティは「使えるか？」、ユーザビリティは「どれだけ簡単か？」。ボタンは読めるので扉は開いていますが、道が不便です。"
+      },
+      "others": {
+        "uz": "A — agar och kulrang matn (1.5:1) tufayli oʻqiy olmasa, accessibility boʻlardi. C — matn oʻqiladi. D — 2 daqiqa qidirish ham muammo.",
+        "ru": "A — было бы доступностью, если бы он не мог прочитать светло-серый текст (1.5:1). C — текст читается. D — искать 2 минуты — тоже проблема.",
+        "en": "A — it would be accessibility if the light gray text (1.5:1) couldn't be read. C — the text is readable. D — searching for 2 minutes is a problem too.",
+        "ja": "A：薄いグレーの文字（1.5:1）が読めなければアクセシビリティの問題です。C：文字は読めます。D：2分探すことも問題です。"
+      }
+    },
+    {
+      "id": 5,
+      "type": "theory",
+      "q": {
+        "uz": "Accessibility va Usability Venn diagrammasida ikkalasiga ham tegishli qism qaysi?",
+        "ru": "Какая часть диаграммы Венна относится и к доступности, и к юзабилити?",
+        "en": "In the Venn diagram, which part belongs to both accessibility and usability?",
+        "ja": "ベン図で、アクセシビリティとユーザビリティの両方に当てはまる部分はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Screen reader va alt matn",
+            "ru": "Экранный диктор и альтернативный текст",
+            "en": "A screen reader and alt text",
+            "ja": "スクリーンリーダーと代替テキスト"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Qisqa yoʻl va kam qadam",
+            "ru": "Короткий путь и мало шагов",
+            "en": "Short path and few steps",
+            "ja": "短い道のりと少ない手順"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Kuchli kontrast va katta tugma",
+            "ru": "Сильный контраст и большая кнопка",
+            "en": "Strong contrast and a big button",
+            "ja": "強いコントラストと大きなボタン"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Tushunarli menyu va klaviatura",
+            "ru": "Понятное меню и клавиатура",
+            "en": "A clear menu and the keyboard",
+            "ja": "分かりやすいメニューとキーボード"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Kesishgan joyda: kuchli kontrast, katta tugma, aniq matn — ular ham ishlata olishga, ham osonlikka yordam beradi.",
+        "ru": "На пересечении: сильный контраст, большая кнопка, ясный текст — они помогают и пользоваться, и пользоваться легко.",
+        "en": "In the overlap: strong contrast, big button, clear text — they help both being able to use and using easily.",
+        "ja": "重なる部分：強いコントラスト、大きなボタン、明確な文字。使えることにも、使いやすさにも役立ちます。"
+      },
+      "others": {
+        "uz": "A — faqat accessibility. B — faqat usability. D — menyu usability, klaviatura accessibility tomonida.",
+        "ru": "A — только доступность. B — только юзабилити. D — меню на стороне юзабилити, клавиатура — на стороне доступности.",
+        "en": "A — accessibility only. B — usability only. D — the menu is on the usability side, the keyboard on the accessibility side.",
+        "ja": "A：アクセシビリティだけ。B：ユーザビリティだけ。D：メニューはユーザビリティ側、キーボードはアクセシビリティ側です。"
+      }
+    },
+    {
+      "id": 6,
+      "type": "theory",
+      "q": {
+        "uz": "Hozir amalda boʻlgan WCAG versiyasi qaysi?",
+        "ru": "Какая версия WCAG действует сейчас?",
+        "en": "Which WCAG version is currently in effect?",
+        "ja": "現在有効なWCAGのバージョンはどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "WCAG 2.0 — 2008-yil",
+            "ru": "WCAG 2.0 — 2008 год",
+            "en": "WCAG 2.0 — 2008",
+            "ja": "WCAG 2.0 — 2008年"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "WCAG 2.1 — 2018-yil",
+            "ru": "WCAG 2.1 — 2018 год",
+            "en": "WCAG 2.1 — 2018",
+            "ja": "WCAG 2.1 — 2018年"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "WCAG 3 — 2025-yil",
+            "ru": "WCAG 3 — 2025 год",
+            "en": "WCAG 3 — 2025",
+            "ja": "WCAG 3 — 2025年"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "WCAG 2.2 — 2023-yil",
+            "ru": "WCAG 2.2 — 2023 год",
+            "en": "WCAG 2.2 — 2023",
+            "ja": "WCAG 2.2 — 2023年"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Hozirgi versiya — WCAG 2.2 (2023-yil 5-oktabr). WCAG 3 hali qoralama holatida.",
+        "ru": "Текущая версия — WCAG 2.2 (5 октября 2023 года). WCAG 3 пока черновик.",
+        "en": "The current version is WCAG 2.2 (October 5, 2023). WCAG 3 is still a draft.",
+        "ja": "現在のバージョンはWCAG 2.2（2023年10月5日）です。WCAG 3はまだ草案です。"
+      },
+      "others": {
+        "uz": "A va B — eski versiyalar. C — WCAG 3 hali tayyor emas, qoralama.",
+        "ru": "A и B — старые версии. C — WCAG 3 ещё не готов, это черновик.",
+        "en": "A and B — older versions. C — WCAG 3 is not ready yet; it is a draft.",
+        "ja": "AとB：古いバージョンです。C：WCAG 3はまだ完成しておらず、草案です。"
+      }
+    },
+    {
+      "id": 7,
+      "type": "theory",
+      "q": {
+        "uz": "Qonunlar odatda WCAG ning qaysi darajasini talab qiladi?",
+        "ru": "Какой уровень WCAG обычно требуют законы?",
+        "en": "Which WCAG level do laws usually require?",
+        "ja": "法律は通常、WCAGのどのレベルを求めますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "A",
+            "ru": "A",
+            "en": "A",
+            "ja": "A"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "AA",
+            "ru": "AA",
+            "en": "AA",
+            "ja": "AA"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "AAA",
+            "ru": "AAA",
+            "en": "AAA",
+            "ja": "AAA"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Daraja talab qilinmaydi",
+            "ru": "Уровень не требуется",
+            "en": "No level is required",
+            "ja": "レベルは求められない"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "3 daraja: A — minimal, AA — odatiy talab (qonunlar ham shuni soʻraydi), AAA — eng yuqori.",
+        "ru": "3 уровня: A — минимальный, AA — обычное требование (его же требуют законы), AAA — самый высокий.",
+        "en": "3 levels: A — minimum, AA — the usual requirement (laws ask for it too), AAA — the highest.",
+        "ja": "3つのレベル：A＝最低限、AA＝通常の要件（法律もこれを求める）、AAA＝最高。"
+      },
+      "others": {
+        "uz": "A — faqat minimal daraja. C — eng yuqori, odatda majburiy emas. D — qonunlar aniq darajani soʻraydi.",
+        "ru": "A — только минимальный уровень. C — самый высокий, обычно не обязателен. D — законы требуют конкретный уровень.",
+        "en": "A — only the minimum level. C — the highest, usually not mandatory. D — laws ask for a specific level.",
+        "ja": "A：最低限のレベルだけです。C：最高レベルで、通常は必須ではありません。D：法律は具体的なレベルを求めます。"
+      }
+    },
+    {
+      "id": 8,
+      "type": "theory",
+      "q": {
+        "uz": "Ekran oʻquvchi tugmani «Boshlash, tugma» deb toʻgʻri oʻqiydi. Bu POUR ning qaysi tamoyiliga misol?",
+        "ru": "Экранный диктор правильно читает кнопку: «Начать, кнопка». Пример какого принципа POUR?",
+        "en": "A screen reader correctly reads the button as \"Start, button\". Which POUR principle is this an example of?",
+        "ja": "スクリーンリーダーがボタンを「スタート、ボタン」と正しく読み上げます。POURのどの原則の例ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Perceivable — idrok qilinadigan",
+            "ru": "Perceivable — воспринимаемый",
+            "en": "Perceivable",
+            "ja": "Perceivable（知覚可能）"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Operable — boshqariladigan",
+            "ru": "Operable — управляемый",
+            "en": "Operable",
+            "ja": "Operable（操作可能）"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Understandable — tushunarli",
+            "ru": "Understandable — понятный",
+            "en": "Understandable",
+            "ja": "Understandable（理解可能）"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Robust — mustahkam",
+            "ru": "Robust — надёжный",
+            "en": "Robust",
+            "ja": "Robust（堅牢）"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Robust — yordamchi texnologiyalar (ekran oʻquvchi) bilan ishlaydi: «Har vositada ishlaydimi?»",
+        "ru": "Robust — работает со вспомогательными технологиями (экранный диктор): «Работает ли с любым средством?»",
+        "en": "Robust — it works with assistive technologies (screen readers): \"Does it work with any tool?\"",
+        "ja": "Robust：支援技術（スクリーンリーダー）で動作します。「どの手段でも動くか？」"
+      },
+      "others": {
+        "uz": "A — «Koʻra oladimi?»: rasm tavsifi, kontrast. B — «Bosa oladimi?»: tugma oʻlchami, klaviatura. C — «Tushunadimi?»: aniq xato matni.",
+        "ru": "A — «Может ли увидеть?»: описание картинки, контраст. B — «Может ли нажать?»: размер кнопки, клавиатура. C — «Понимает ли?»: ясный текст ошибки.",
+        "en": "A — \"Can they see it?\": image descriptions, contrast. B — \"Can they press it?\": button size, keyboard. C — \"Do they understand?\": a clear error message.",
+        "ja": "A：「見えるか？」：画像の説明、コントラスト。B：「押せるか？」：ボタンの大きさ、キーボード。C：「理解できるか？」：明確なエラー文。"
+      }
+    },
+    {
+      "id": 9,
+      "type": "theory",
+      "q": {
+        "uz": "«Bosa oladimi?» savoli qaysi tamoyilga tegishli?",
+        "ru": "К какому принципу относится вопрос «Может ли нажать?»?",
+        "en": "Which principle does the question \"Can they press it?\" belong to?",
+        "ja": "「押せるか？」という質問はどの原則に当てはまりますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Perceivable — reja rasmlarida tavsif, kontrast yetarli",
+            "ru": "Perceivable — у картинок плана есть описание, контраста хватает",
+            "en": "Perceivable — plan images have descriptions, contrast is enough",
+            "ja": "Perceivable：プランの画像に説明があり、コントラストも十分"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Operable — tugmalar katta, klaviatura bilan ham ishlaydi",
+            "ru": "Operable — кнопки большие, работают и с клавиатуры",
+            "en": "Operable — buttons are big and also work with the keyboard",
+            "ja": "Operable：ボタンが大きく、キーボードでも操作できる"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Understandable — xato nima ekanini va tuzatishni aytadi",
+            "ru": "Understandable — говорит, в чём ошибка и как её исправить",
+            "en": "Understandable — it says what the error is and how to fix it",
+            "ja": "Understandable：何のエラーで、どう直すかを伝える"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Robust — ekran oʻquvchi tugmani toʻgʻri oʻqiydi",
+            "ru": "Robust — экранный диктор правильно читает кнопку",
+            "en": "Robust — the screen reader reads the button correctly",
+            "ja": "Robust：スクリーンリーダーがボタンを正しく読む"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Operable — har bir harakatni bajarish mumkin: tugma barmoqqa yetarli, Tab bilan ham yuriladi.",
+        "ru": "Operable — каждое действие можно выполнить: кнопка достаточна для пальца, по ней можно пройти и клавишей Tab.",
+        "en": "Operable — every action can be performed: the button is big enough for a finger, and you can also reach it with Tab.",
+        "ja": "Operable：すべての操作を実行できます。ボタンは指に十分な大きさで、Tabキーでもたどれます。"
+      },
+      "others": {
+        "uz": "A — «Koʻra oladimi?». C — «Tushunadimi?». D — «Har vositada ishlaydimi?».",
+        "ru": "A — «Может ли увидеть?». C — «Понимает ли?». D — «Работает ли с любым средством?».",
+        "en": "A — \"Can they see it?\". C — \"Do they understand?\". D — \"Does it work with any tool?\".",
+        "ja": "A：「見えるか？」。C：「理解できるか？」。D：「どの手段でも動くか？」。"
+      }
+    },
+    {
+      "id": 10,
+      "type": "theory",
+      "q": {
+        "uz": "Shovqinli bekatda videoni eshitib boʻlmayapti. Persona spektri boʻyicha bu qanday cheklov?",
+        "ru": "На шумной остановке не слышно видео. Какое это ограничение по спектру персон?",
+        "en": "At a noisy bus stop you can't hear a video. What kind of limitation is this on the persona spectrum?",
+        "ja": "騒がしいバス停で動画の音が聞こえません。ペルソナスペクトラムでは、これはどんな制約ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Doimiy — umrbod davom etadi",
+            "ru": "Постоянное — длится всю жизнь",
+            "en": "Permanent — lasts a lifetime",
+            "ja": "永続的：一生続く"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Vaqtinchalik — bir necha hafta",
+            "ru": "Временное — несколько недель",
+            "en": "Temporary — a few weeks",
+            "ja": "一時的：数週間"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Vaziyatga bogʻliq — bir necha daqiqa",
+            "ru": "Ситуативное — несколько минут",
+            "en": "Situational — a few minutes",
+            "ja": "状況的：数分間"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Kognitiv — eslab qolish bilan bogʻliq",
+            "ru": "Когнитивное — связано с памятью",
+            "en": "Cognitive — related to memory",
+            "ja": "認知的：記憶に関わる"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Vaziyatga bogʻliq cheklov bir necha daqiqa davom etadi va har kimga keladi: shovqinli bekat, quyosh nuri, qoʻlda bola.",
+        "ru": "Ситуативное ограничение длится несколько минут и бывает у каждого: шумная остановка, солнце, ребёнок на руках.",
+        "en": "A situational limitation lasts a few minutes and happens to everyone: a noisy bus stop, sunlight, a child in your arms.",
+        "ja": "状況的な制約は数分間続き、誰にでも起こります：騒がしいバス停、日差し、腕の中の子ども。"
+      },
+      "others": {
+        "uz": "A — eshitmaydigan odam. B — quloq ogʻrigʻi. D — 5 guruhdan biri, persona spektri turi emas.",
+        "ru": "A — глухой человек. B — боль в ухе. D — одна из 5 групп, а не тип спектра персон.",
+        "en": "A — a deaf person. B — an ear infection. D — one of the 5 groups, not a persona spectrum type.",
+        "ja": "A：耳の聞こえない人。B：耳の炎症。D：5つのグループの1つで、ペルソナスペクトラムの種類ではありません。"
+      }
+    },
+    {
+      "id": 11,
+      "type": "theory",
+      "q": {
+        "uz": "WCAG AA boʻyicha qaysi juftlik toʻgʻri?",
+        "ru": "Какая пара верна по WCAG AA?",
+        "en": "Which pair is correct according to WCAG AA?",
+        "ja": "WCAG AAで正しい組み合わせはどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Oddiy matn 3:1, katta matn 4.5:1",
+            "ru": "Обычный текст 3:1, крупный текст 4.5:1",
+            "en": "Normal text 3:1, large text 4.5:1",
+            "ja": "通常の文字 3:1、大きな文字 4.5:1"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Oddiy matn 4.5:1, UI element 4.5:1",
+            "ru": "Обычный текст 4.5:1, UI-элемент 4.5:1",
+            "en": "Normal text 4.5:1, UI element 4.5:1",
+            "ja": "通常の文字 4.5:1、UI要素 4.5:1"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Oddiy matn 3:1, UI element 3:1",
+            "ru": "Обычный текст 3:1, UI-элемент 3:1",
+            "en": "Normal text 3:1, UI element 3:1",
+            "ja": "通常の文字 3:1、UI要素 3:1"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Oddiy matn 4.5:1, katta matn 3:1",
+            "ru": "Обычный текст 4.5:1, крупный текст 3:1",
+            "en": "Normal text 4.5:1, large text 3:1",
+            "ja": "通常の文字 4.5:1、大きな文字 3:1"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Oddiy matn — kamida 4.5:1; katta matn (taxminan 24 px yoki 19 px qalin) va UI elementlar (tugma chegarasi, ikonka) — kamida 3:1.",
+        "ru": "Обычный текст — не меньше 4.5:1; крупный текст (около 24 px или 19 px жирный) и UI-элементы (граница кнопки, иконка) — не меньше 3:1.",
+        "en": "Normal text — at least 4.5:1; large text (about 24 px, or 19 px bold) and UI elements (button border, icon) — at least 3:1.",
+        "ja": "通常の文字は4.5:1以上。大きな文字（約24px、または太字19px）とUI要素（ボタンの枠、アイコン）は3:1以上。"
+      },
+      "others": {
+        "uz": "A — raqamlar almashib ketgan. B — UI element uchun 3:1 yetarli. C — oddiy matn uchun 3:1 kam.",
+        "ru": "A — числа перепутаны. B — для UI-элемента достаточно 3:1. C — для обычного текста 3:1 мало.",
+        "en": "A — the numbers are swapped. B — 3:1 is enough for a UI element. C — 3:1 is too little for normal text.",
+        "ja": "A：数字が入れ替わっています。B：UI要素は3:1で十分です。C：通常の文字に3:1は不十分です。"
+      }
+    },
+    {
+      "id": 12,
+      "type": "theory",
+      "q": {
+        "uz": "One stepʼda sariq tugmaga oq matn yozilmaydi. Nega?",
+        "ru": "Почему в One step на жёлтой кнопке не пишут белым текстом?",
+        "en": "Why isn't white text used on the yellow button in One step?",
+        "ja": "One stepでは、なぜ黄色のボタンに白い文字を使わないのですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Kontrast 1.8:1 — meʼyordan ancha past",
+            "ru": "Контраст 1.8:1 — намного ниже нормы",
+            "en": "Contrast 1.8:1 — far below the norm",
+            "ja": "コントラスト1.8:1 — 基準を大きく下回る"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Kontrast 6.9:1 — faqat AA dan oʻtadi",
+            "ru": "Контраст 6.9:1 — проходит только AA",
+            "en": "Contrast 6.9:1 — it passes only AA",
+            "ja": "コントラスト6.9:1 — AAしか満たさない"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Kontrast 4.8:1 — katta matnga yetmaydi",
+            "ru": "Контраст 4.8:1 — мало для крупного текста",
+            "en": "Contrast 4.8:1 — not enough for large text",
+            "ja": "コントラスト4.8:1 — 大きな文字に足りない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Kontrast 12.1:1 — koʻzni charchatadi",
+            "ru": "Контраст 12.1:1 — утомляет глаза",
+            "en": "Contrast 12.1:1 — it tires the eyes",
+            "ja": "コントラスト12.1:1 — 目が疲れる"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Oq matn sariq tugmada 1.8:1 — oddiy matn uchun kerakli 4.5:1 dan ancha past. Shuning uchun sariq tugmada yashil matn (6.9:1).",
+        "ru": "Белый текст на жёлтой кнопке — 1.8:1, намного ниже нужных 4.5:1 для обычного текста. Поэтому на жёлтой кнопке зелёный текст (6.9:1).",
+        "en": "White text on the yellow button is 1.8:1, far below the 4.5:1 needed for normal text. That's why the yellow button has green text (6.9:1).",
+        "ja": "黄色のボタンの白い文字は1.8:1で、通常の文字に必要な4.5:1を大きく下回ります。だから黄色のボタンには緑の文字（6.9:1）を使います。"
+      },
+      "others": {
+        "uz": "B — 6.9:1 yashil matn sariq tugmada, u oʻtadi. C — 4.8:1 kulrang izoh, u ham oʻtadi. D — 12.1:1 yashil matn oq fonda, AAA.",
+        "ru": "B — 6.9:1 — это зелёный текст на жёлтой кнопке, он проходит. C — 4.8:1 — серая подсказка, тоже проходит. D — 12.1:1 — зелёный текст на белом, AAA.",
+        "en": "B — 6.9:1 is green text on the yellow button, and it passes. C — 4.8:1 is the gray hint, which also passes. D — 12.1:1 is green text on white, AAA.",
+        "ja": "B：6.9:1は黄色のボタンの緑の文字で、基準を満たします。C：4.8:1はグレーの補足文字で、これも満たします。D：12.1:1は白地の緑の文字で、AAAです。"
+      }
+    },
+    {
+      "id": 13,
+      "type": "theory",
+      "q": {
+        "uz": "WebAIM tekshiruvi (2026) boʻyicha eng mashhur 1 mln saytning 83,9% ida qaysi xato bor?",
+        "ru": "Какая ошибка, по проверке WebAIM (2026), есть на 83,9% из 1 млн самых популярных сайтов?",
+        "en": "According to the WebAIM check (2026), which error appears on 83.9% of the top 1 million websites?",
+        "ja": "WebAIMの調査（2026年）で、上位100万サイトの83.9%にあるエラーはどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Rasmda tavsif yoʻq",
+            "ru": "У картинки нет описания",
+            "en": "Missing image description",
+            "ja": "画像に説明がない"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Maydonda yorliq yoʻq",
+            "ru": "У поля нет подписи",
+            "en": "Missing field label",
+            "ja": "入力欄にラベルがない"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Sahifa tili koʻrsatilmagan",
+            "ru": "Не указан язык страницы",
+            "en": "Page language not set",
+            "ja": "ページの言語が未指定"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Past kontrastli matn",
+            "ru": "Текст с низким контрастом",
+            "en": "Low contrast text",
+            "ja": "低コントラストの文字"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Past kontrastli matn — eng koʻp uchraydigan xato: 83,9% saytda.",
+        "ru": "Текст с низким контрастом — самая частая ошибка: на 83,9% сайтов.",
+        "en": "Low contrast text is the most common error: on 83.9% of websites.",
+        "ja": "低コントラストの文字が最も多いエラーで、83.9%のサイトにあります。"
+      },
+      "others": {
+        "uz": "A, B va C — ular ham WebAIM roʻyxatida bor, lekin past kontrast eng koʻp uchraydi.",
+        "ru": "A, B и C — они тоже есть в списке WebAIM, но низкий контраст встречается чаще всего.",
+        "en": "A, B and C — they are on the WebAIM list too, but low contrast is the most common.",
+        "ja": "A、B、C：これらもWebAIMのリストにありますが、最も多いのは低コントラストです。"
+      }
+    },
+    {
+      "id": 14,
+      "type": "theory",
+      "q": {
+        "uz": "Nega maydonda faqat placeholder yetarli emas?",
+        "ru": "Почему одного placeholder в поле недостаточно?",
+        "en": "Why is a placeholder alone not enough in a field?",
+        "ja": "入力欄にプレースホルダーだけでは足りないのはなぜですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Kulrang boʻlgani uchun u chiroyli koʻrinmaydi",
+            "ru": "Он серый, поэтому выглядит некрасиво",
+            "en": "It is gray, so it doesn't look nice",
+            "ja": "グレーなので、見た目がきれいでない"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Yozishni boshlaganda yoʻqoladi va odam unutadi",
+            "ru": "Исчезает при вводе, и человек забывает",
+            "en": "It vanishes when typing, and people forget",
+            "ja": "入力すると消え、何を書くか忘れる"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Placeholder telefonlarda umuman koʻrinmaydi",
+            "ru": "Placeholder вообще не виден на телефонах",
+            "en": "Placeholders are not visible on phones at all",
+            "ja": "スマホではプレースホルダーがまったく見えない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Ekran oʻquvchi uni juda uzun qilib oʻqiydi",
+            "ru": "Экранный диктор читает его слишком длинно",
+            "en": "Screen readers read it far too long",
+            "ja": "スクリーンリーダーが長すぎる読み方をする"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Placeholder yozish boshlanganda yoʻqoladi va odam nima yozayotganini unutadi. Shuning uchun har maydonda yorliq boʻladi.",
+        "ru": "Placeholder исчезает, когда начинаешь писать, и человек забывает, что вводит. Поэтому у каждого поля есть подпись.",
+        "en": "A placeholder disappears once you start typing, and the person forgets what they are entering. That's why every field has a label.",
+        "ja": "プレースホルダーは入力を始めると消え、何を入力しているか忘れてしまいます。だから各入力欄にラベルを付けます。"
+      },
+      "others": {
+        "uz": "A — muammo chiroyda emas. C va D — darsda bunday sabab aytilmagan.",
+        "ru": "A — дело не в красоте. C и D — такие причины на уроке не назывались.",
+        "en": "A — the problem isn't looks. C and D — no such reasons were given in the lesson.",
+        "ja": "A：問題は見た目ではありません。C、D：授業ではそのような理由は挙げていません。"
+      }
+    },
+    {
+      "id": 15,
+      "type": "theory",
+      "q": {
+        "uz": "Norman boʻyicha stigma muammosining yechimi qaysi?",
+        "ru": "Каково решение проблемы стигмы по Норману?",
+        "en": "According to Norman, what is the solution to the stigma problem?",
+        "ja": "ノーマンによれば、スティグマの問題の解決策はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Yordamchi narsani chiroyli va obroʻli qilish",
+            "ru": "Сделать вспомогательную вещь красивой и престижной",
+            "en": "Make the assistive item attractive and prestigious",
+            "ja": "補助具を魅力的で格好よいものにする"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Nogironlar uchun alohida rejim yaratish",
+            "ru": "Создать отдельный режим для людей с инвалидностью",
+            "en": "Create a separate mode for people with disabilities",
+            "ja": "障害のある人のための別モードを作る"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Yordamchi narsani boshqalardan yashirish",
+            "ru": "Прятать вспомогательную вещь от других людей",
+            "en": "Hide the assistive item from other people",
+            "ja": "補助具を他の人から隠す"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat doimiy cheklov uchun dizayn qilish",
+            "ru": "Проектировать только для постоянных ограничений",
+            "en": "Design only for permanent limitations",
+            "ja": "永続的な制約だけを考えてデザインする"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Odamlar «men nogironman» deb koʻrsatadigan narsadan qochadi. Yechim — uni chiroyli va obroʻli qilish: koʻzoynak shunday qilib moda buyumiga aylangan.",
+        "ru": "Люди избегают вещей, которые показывают «я инвалид». Решение — сделать их красивыми и престижными: так очки стали модным аксессуаром.",
+        "en": "People avoid things that signal \"I am disabled\". The solution is to make them attractive and prestigious: that's how glasses became a fashion item.",
+        "ja": "人は「私は障害者です」と見せる物を避けます。解決策は、それを魅力的で格好よくすることです。メガネはそうしてファッションアイテムになりました。"
+      },
+      "others": {
+        "uz": "B — alohida rejimning oʻzi stigma. C — yashirish yechim emas. D — vaqtinchalik va vaziyatga bogʻliq cheklovlar ham bor.",
+        "ru": "B — отдельный режим сам по себе стигма. C — прятать — не решение. D — бывают и временные, и ситуативные ограничения.",
+        "en": "B — a separate mode is itself a stigma. C — hiding is not a solution. D — there are temporary and situational limitations too.",
+        "ja": "B：別モード自体がスティグマです。C：隠すことは解決になりません。D：一時的、状況的な制約もあります。"
+      }
+    },
+    {
+      "id": 16,
+      "type": "practice",
+      "q": {
+        "uz": "One stepʼning «Progress» ekranida kunlar faqat yashil va qizil doira bilan belgilangan. Eng toʻgʻri yechim qaysi?",
+        "ru": "На экране «Progress» в One step дни отмечены только зелёными и красными кругами. Какое решение самое правильное?",
+        "en": "On One step's \"Progress\" screen, the days are marked only with green and red circles. Which solution is the most correct?",
+        "ja": "One stepの「Progress」画面で、日付が緑と赤の丸だけで示されています。最も正しい解決策はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Qizil va yashilni yorqinroq ranglarga almashtirish",
+            "ru": "Заменить красный и зелёный на более яркие цвета",
+            "en": "Replace the red and green with brighter colors",
+            "ja": "赤と緑をもっと鮮やかな色に変える"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Doiralarni kattaroq qilib, ranglarni saqlab qolish",
+            "ru": "Сделать круги крупнее и оставить цвета как есть",
+            "en": "Make the circles bigger and keep the colors as they are",
+            "ja": "丸を大きくし、色はそのまま残す"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Daltoniklar uchun alohida rang rejimi qoʻshish",
+            "ru": "Добавить отдельный цветовой режим для дальтоников",
+            "en": "Add a separate color mode for colorblind users",
+            "ja": "色覚障害者向けの別のカラーモードを追加する"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Kunlarga ✓ va ✗ belgisi hamda izoh matni qoʻshish",
+            "ru": "Добавить к дням значки ✓ и ✗ и поясняющий текст",
+            "en": "Add ✓ and ✗ icons and explanatory text to the days",
+            "ja": "日付に✓と✗のアイコンと説明文を加える"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Rang faqat qoʻshimcha maʼno beradi: belgi, matn va kontrast asosiy ishni qiladi. Shunda daltonik ham, rangsiz koʻrishda ham kunlar ajraladi.",
+        "ru": "Цвет даёт только дополнительный смысл: основную работу делают значок, текст и контраст. Тогда дни различает и дальтоник, и человек без цветового зрения.",
+        "en": "Color only adds extra meaning: the icon, text and contrast do the main work. Then the days are clear to a colorblind person and in grayscale too.",
+        "ja": "色は補助的な意味を加えるだけで、主な役割はアイコン、文字、コントラストが担います。そうすれば色覚障害の人にも、白黒表示でも日付が区別できます。"
+      },
+      "others": {
+        "uz": "A — rang baribir yagona belgi boʻlib qoladi. B — kattalik rangni ajratmaydi. C — alohida rejim kerak emas, yechim hamma uchun bitta.",
+        "ru": "A — цвет всё равно остаётся единственным признаком. B — размер не различает цвета. C — отдельный режим не нужен, решение одно для всех.",
+        "en": "A — color remains the only signal. B — size doesn't separate colors. C — no separate mode is needed; one solution for everyone.",
+        "ja": "A：色が唯一の手がかりのままです。B：大きさでは色を区別できません。C：別モードは不要で、全員に1つの解決策です。"
+      }
+    },
+    {
+      "id": 17,
+      "type": "practice",
+      "q": {
+        "uz": "Figmaʼda One step tugmasini tekshirdingiz: W 40 × H 20 px. Qaysi xulosa toʻgʻri?",
+        "ru": "Вы проверили кнопку One step в Figma: W 40 × H 20 px. Какой вывод верный?",
+        "en": "You checked a One step button in Figma: W 40 × H 20 px. Which conclusion is correct?",
+        "ja": "FigmaでOne stepのボタンを確認しました：W 40 × H 20 px。正しい結論はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "WCAG AA ga ham, iOS tavsiyasiga ham mos emas",
+            "ru": "Не подходит ни под WCAG AA, ни под рекомендацию iOS",
+            "en": "It meets neither WCAG AA nor the iOS recommendation",
+            "ja": "WCAG AAにもiOSの推奨にも合わない"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "WCAG AA ga mos, faqat iOS tavsiyasiga mos emas",
+            "ru": "Подходит под WCAG AA, не подходит только под iOS",
+            "en": "It meets WCAG AA and fails only the iOS recommendation",
+            "ja": "WCAG AAには合い、iOSの推奨にだけ合わない"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Ikkalasiga ham mos: kengligi 40 px yetarli",
+            "ru": "Подходит под оба: ширины 40 px достаточно",
+            "en": "It meets both: a width of 40 px is enough",
+            "ja": "両方に合う：幅40pxで十分だから"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat Android tavsiyasiga mos kelmaydi",
+            "ru": "Не подходит только под рекомендацию Android",
+            "en": "It fails only the Android recommendation",
+            "ja": "Androidの推奨にだけ合わない"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Balandlik 20 px — WCAG 2.2 AA ning 24×24 px chegarasidan ham past. iOS tavsiyasi esa 44×44 pt.",
+        "ru": "Высота 20 px — ниже даже порога WCAG 2.2 AA в 24×24 px. А рекомендация iOS — 44×44 pt.",
+        "en": "A height of 20 px is below even the WCAG 2.2 AA minimum of 24×24 px. The iOS recommendation is 44×44 pt.",
+        "ja": "高さ20pxは、WCAG 2.2 AAの最低基準24×24pxさえ下回ります。iOSの推奨は44×44ptです。"
+      },
+      "others": {
+        "uz": "B va C — balandlik 24 px dan kam. D — Android (48×48 dp) ga ham, WCAG ga ham mos emas.",
+        "ru": "B и C — высота меньше 24 px. D — не подходит ни под Android (48×48 dp), ни под WCAG.",
+        "en": "B and C — the height is under 24 px. D — it fails both Android (48×48 dp) and WCAG.",
+        "ja": "BとC：高さが24px未満です。D：Android（48×48dp）にもWCAGにも合いません。"
+      }
+    },
+    {
+      "id": 18,
+      "type": "practice",
+      "q": {
+        "uz": "Lighthouse <img alt=\"rasm123.png\"> uchun xato koʻrsatmadi. Buni qanday baholaysiz?",
+        "ru": "Lighthouse не показал ошибку для <img alt=\"rasm123.png\">. Как вы это оцените?",
+        "en": "Lighthouse showed no error for <img alt=\"rasm123.png\">. How do you evaluate this?",
+        "ja": "Lighthouseは<img alt=\"rasm123.png\">にエラーを表示しませんでした。これをどう評価しますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Tavsif foydasiz: vosita kontekstni tushunmaydi, qoʻlda tekshiramiz",
+            "ru": "Описание бесполезно: инструмент не понимает контекст, проверяем вручную",
+            "en": "Useless description: the tool doesn't get context, so check by hand",
+            "ja": "説明は役に立たない：ツールは文脈が分からないので手で確認する"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Xato yoʻq: dastur tavsif borligini tekshirib, tasdiqlab berdi",
+            "ru": "Ошибки нет: программа проверила наличие описания и подтвердила",
+            "en": "No error: the program checked that a description exists and confirmed it",
+            "ja": "エラーなし：プログラムが説明の有無を確認し、問題ないとした"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Bu faqat SEO muammosi, accessibilityʼga hech taʼsir qilmaydi",
+            "ru": "Это только проблема SEO, на доступность она никак не влияет",
+            "en": "It is only an SEO problem and has no effect on accessibility",
+            "ja": "SEOだけの問題で、アクセシビリティには影響しない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Ekran oʻquvchi fayl nomini oʻqimaydi, shuning uchun farqi yoʻq",
+            "ru": "Экранный диктор не читает имя файла, поэтому разницы нет",
+            "en": "Screen readers don't read file names, so it makes no difference",
+            "ja": "スクリーンリーダーはファイル名を読まないので、違いはない"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Avtomatik vositalar xatolarning faqat bir qismini topadi: tavsif borligini koʻradi, lekin «rasm123.png» hech narsa aytmasligini bilmaydi.",
+        "ru": "Автоматические инструменты находят только часть ошибок: видят, что описание есть, но не знают, что «rasm123.png» ничего не говорит.",
+        "en": "Automated tools find only some of the errors: they see a description exists, but don't know that \"rasm123.png\" says nothing.",
+        "ja": "自動ツールはエラーの一部しか見つけません。説明があることは分かっても、「rasm123.png」が何も伝えないことは分かりません。"
+      },
+      "others": {
+        "uz": "B — dastur faqat tavsif borligini tekshiradi. C — tavsif avvalo ekran oʻquvchi uchun, SEO — qoʻshimcha. D — ekran oʻquvchi aynan shu matnni oʻqiydi.",
+        "ru": "B — программа проверяет только наличие описания. C — описание прежде всего для экранного диктора, SEO — дополнительная польза. D — экранный диктор читает именно этот текст.",
+        "en": "B — the program only checks that a description exists. C — the description is first of all for screen readers; SEO is an extra benefit. D — the screen reader reads exactly this text.",
+        "ja": "B：プログラムは説明の有無だけを確認します。C：説明はまずスクリーンリーダーのためで、SEOは追加の効果です。D：スクリーンリーダーはまさにこの文字を読み上げます。"
+      }
+    },
+    {
+      "id": 19,
+      "type": "practice",
+      "q": {
+        "uz": "Foydalanuvchi koʻz operatsiyasidan keyin bir necha hafta ekranni xira koʻradi. Bu qanday cheklov va qaysi koʻrsatma yordam beradi?",
+        "ru": "После операции на глазах пользователь несколько недель видит экран размыто. Что это за ограничение и какой совет поможет?",
+        "en": "After eye surgery, a user sees the screen blurry for a few weeks. What kind of limitation is this, and which advice helps?",
+        "ja": "目の手術の後、数週間画面がぼやけて見えます。これはどんな制約で、どのアドバイスが役立ちますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Doimiy — unga alohida rejim kerak boʻladi",
+            "ru": "Постоянное — ему нужен отдельный режим",
+            "en": "Permanent — they need a separate mode",
+            "ja": "永続的：別のモードが必要になる"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Vaziyatga bogʻliq — faqat quyosh nurida chiqadi",
+            "ru": "Ситуативное — бывает только на солнце",
+            "en": "Situational — it happens only in sunlight",
+            "ja": "状況的：日差しの下でだけ起こる"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Vaqtinchalik — matn kattalashsa buzilmasligi",
+            "ru": "Временное — текст не ломается при увеличении",
+            "en": "Temporary — text doesn't break when enlarged",
+            "ja": "一時的：文字を拡大しても崩れない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Kognitiv — narsani eslab qolishni talab qilmaslik",
+            "ru": "Когнитивное — не требовать что-то запоминать",
+            "en": "Cognitive — don't require remembering things",
+            "ja": "認知的：何かを覚えることを求めない"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Bir necha hafta — vaqtinchalik cheklov. Matn 200% gacha kattalashsa ham sigʻadi va oʻqiladi.",
+        "ru": "Несколько недель — временное ограничение. Текст, увеличенный до 200%, всё равно помещается и читается.",
+        "en": "A few weeks is a temporary limitation. Text enlarged up to 200% still fits and is readable.",
+        "ja": "数週間は一時的な制約です。文字を200%まで拡大しても収まり、読めることが役立ちます。"
+      },
+      "others": {
+        "uz": "A — umrbod emas, alohida rejim ham kerak emas. B — vaziyat bir necha daqiqa davom etadi. D — bu koʻrish cheklovi, kognitiv emas.",
+        "ru": "A — не пожизненное, и отдельный режим не нужен. B — ситуация длится несколько минут. D — это ограничение зрения, не когнитивное.",
+        "en": "A — it isn't lifelong, and no separate mode is needed. B — a situation lasts a few minutes. D — this is a vision limitation, not a cognitive one.",
+        "ja": "A：一生続くものではなく、別モードも不要です。B：状況は数分間です。D：これは視覚の制約で、認知的なものではありません。"
+      }
+    },
+    {
+      "id": 20,
+      "type": "practice",
+      "q": {
+        "uz": "Jamoa One stepʼga «Nogironlar rejimi» degan alohida boʻlim qoʻshmoqchi. Darsdagi xulosa boʻyicha nima qilamiz?",
+        "ru": "Команда хочет добавить в One step отдельный раздел «Режим для людей с инвалидностью». Что делаем по выводу урока?",
+        "en": "The team wants to add a separate \"Disability mode\" section to One step. Following the lesson's conclusion, what do we do?",
+        "ja": "チームがOne stepに「障害者モード」という別セクションを追加しようとしています。授業の結論に沿って何をしますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Qoʻshamiz: ular uchun alohida joy qulay boʻladi",
+            "ru": "Добавляем: отдельное место будет для них удобнее всего",
+            "en": "Add it: a separate place will be convenient for them",
+            "ja": "追加する：専用の場所があると便利だから"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Rad etamiz: bu juda kichik guruh, vaqt kerak emas",
+            "ru": "Отказываемся: группа маленькая, не стоит тратить время",
+            "en": "Reject it: the group is small, it isn't worth the time",
+            "ja": "断る：対象は少なく、時間をかける必要がない"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Oʻrniga hamma uchun sozlamalar: shrift, rejim, kontrast",
+            "ru": "Вместо этого настройки для всех: шрифт, режим, контраст",
+            "en": "Instead, settings for everyone: font, mode, contrast",
+            "ja": "代わりに全員向けの設定：文字、モード、コントラスト"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Qoʻshamiz, lekin boʻlimni menyuda yashirib qoʻyamiz",
+            "ru": "Добавляем, но прячем этот раздел глубоко в меню",
+            "en": "Add it, but hide the section deep in the menu",
+            "ja": "追加するが、メニューの奥に隠しておく"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Alohida rejim — stigma. Hammaga moʻljallangan sozlamalar (shrift oʻlchami, qorongʻi rejim, harakatni kamaytirish, kontrast) kechqurun charchagan har bir foydalanuvchiga ham kerak.",
+        "ru": "Отдельный режим — стигма. Настройки для всех (размер шрифта, тёмный режим, уменьшение анимации, контраст) нужны и каждому уставшему вечером пользователю.",
+        "en": "A separate mode is a stigma. Settings for everyone (font size, dark mode, reduce motion, contrast) are also needed by every user who is tired in the evening.",
+        "ja": "別モードはスティグマです。全員向けの設定（文字サイズ、ダークモード、動きを減らす、コントラスト）は、夜に疲れたすべてのユーザーにも必要です。"
+      },
+      "others": {
+        "uz": "A va D — alohida boʻlim stigma boʻladi. B — vaziyatga bogʻliq cheklov har kimga keladi.",
+        "ru": "A и D — отдельный раздел становится стигмой. B — ситуативное ограничение бывает у каждого.",
+        "en": "A and D — a separate section becomes a stigma. B — situational limitations happen to everyone.",
+        "ja": "AとD：別セクションはスティグマになります。B：状況的な制約は誰にでも起こります。"
+      }
+    }
+  ]
+}
