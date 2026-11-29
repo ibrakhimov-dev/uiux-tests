@@ -1,0 +1,886 @@
+{
+ "uz": {
+  "toc_label": "Mundarija",
+  "chip": "{n}-dars",
+  "secs": {
+   "1": {
+    "toc": "UI/UX va dizayn",
+    "h2": "Dizayn — maqsad bilan qilingan qaror",
+    "intro": "Saytning maqsadi bitta: talaba testni tez, xatosiz va xotirjam topshirsin, oʻqituvchi esa natijani oʻzi yigʻmasin.",
+    "d": [
+     [
+      "UX — maqsadga oson yetish",
+      "Bosh sahifadan testgacha 3 qadam: dars kartasi → ism, familiya, ID → «Boshlash». Roʻyxatdan oʻtish, parol yoʻq — $300 mln tugma saboqi."
+     ],
+     [
+      "UI — 6 qism",
+      "Vizual dizayn, ranglar, tipografiya, joylashuv, grafik elementlar (ikonkalar), interaktiv elementlar (tugma, variant, holatlar) — hammasi bitta tizimda, Figma komponentlaridan."
+     ],
+     [
+      "Foydalanuvchi adashsa — dizayn aybdor",
+      "Har ekranda keyingi harakat bitta va aniq: asosiy tugma binafsha, ikkinchi darajali tugma chegarali."
+     ],
+     [
+      "Hamma uchun ochiq (accessibility)",
+      "Matn kontrasti kamida 4.5:1, klaviatura bilan toʻliq ishlaydi, fokus halqasi koʻrinadi, «harakatni kamaytirish» sozlamasi hurmat qilinadi."
+     ]
+    ]
+   },
+   "2": {
+    "toc": "UCD va tadqiqot",
+    "h2": "Dalil → qaror",
+    "intro": "Persona: talaba, dars oxirida, telefonda, cheklangan vaqtda va hayajonda; internet baʼzan sust. Har bir qaror shu dalillardan chiqdi.",
+    "d": [
+     [
+      "Dalil: telefondan topshiriladi",
+      "Qaror: avval mobil (390 px) dizayn, katta bosiladigan maydonlar (kamida 44 px), pastki panelda «Oldingi · Xarita · Keyingi»."
+     ],
+     [
+      "Dalil: internet baʼzan uziladi",
+      "Qaror: javoblar har tanlovda qurilmada saqlanadi; natija yuborilmasa, navbatda turadi va internet qaytganda oʻzi qayta yuboriladi."
+     ],
+     [
+      "Dalil: vaqt cheklangan va hayajon bor",
+      "Qaror: taymer doim koʻrinadi; 5 daqiqa qolganda rang oʻzgaradi, 1 daqiqada yumshoq puls."
+     ],
+     [
+      "Iteratsiya",
+      "Har dars uchun savollar Notion sahifasidan tuziladi, oʻqituvchi tasdiqlaydi, keyin saytga qoʻshiladi — doira har darsda qayta aylanadi."
+     ]
+    ]
+   },
+   "3": {
+    "toc": "IA va navigatsiya",
+    "h2": "Sayt xaritasi va navigatsiya",
+    "intro": "Makro IA: Testlar (bosh sahifa) → Dars testi (kirish → savollar → natija → tahlil) va Documentation.",
+    "d": [
+     [
+      "Global navigatsiya",
+      "Header: Testlar · Documentation — har sahifada bir xil joyda."
+     ],
+     [
+      "Utility",
+      "Til tanlash (UZ, RU, EN, JA) va rejim tugmasi — asosiy maqsad emas, lekin doim kerak."
+     ],
+     [
+      "Breadcrumb va stepper",
+      "«Testlar › 7-dars › Natija» — qayerdaligingiz; «Savol 4 / 20» va 20 boʻlakli chiziq — jarayondagi joyingiz."
+     ],
+     [
+      "Kontekstual havola",
+      "Tahlildagi «Saytda qanday qoʻllangan → Documentation» — aynan kerakli joyda chiqadi."
+     ],
+     [
+      "Mikro IA tartibi",
+      "Savol ekranida eng muhimi tepada: savol raqami va turi → savol → variantlar → navigatsiya."
+     ]
+    ]
+   },
+   "4": {
+    "toc": "Wireframe",
+    "h2": "Wireframe: qayerda va qancha katta",
+    "intro": "Avval kulrang wireframe chizildi (mobil, planshet, desktop), tuzilma kelishilgach rang qoʻshildi.",
+    "d": [
+     [
+      "Grid",
+      "Telefon — 4 ustun, desktop — 12 ustun: savol kartasi 8 ustun, yon panel (taymer va xarita) 4 ustun."
+     ],
+     [
+      "Responsive",
+      "Desktopda yonma-yon, telefonda ustma-ust; savollar xaritasi telefonda pastdan chiqadigan oynaga oʻtadi. Mazmun oʻzgarmaydi."
+     ],
+     [
+      "Komponentlar",
+      "Tugma, javob varianti, maydon, taymer, xarita katagi, chip, dars kartasi — bir marta yasalib, hamma ekranda qayta ishlatiladi."
+     ]
+    ]
+   },
+   "5": {
+    "toc": "Prototip",
+    "h2": "Prototip tamoyillari",
+    "intro": "Figma prototipida 5 ta oqim sinaldi: asosiy oqim, chiqib ketish, yorugʻ rejim, desktop va desktop (yorugʻ).",
+    "d": [
+     [
+      "Haqiqiy matn va holatlar",
+      "Javobsiz savollar oynasi, «Vaqt tugadi», internet yoʻqligi, «Siz testdan chiqdingiz» — har biri alohida ekran sifatida loyihalangan."
+     ],
+     [
+      "Yoʻl ochiq boʻlsin",
+      "Har savoldan «Oldingi», xarita va «Testni yakunlash» bor; yakunlashgacha istalgan javobni oʻzgartirish mumkin."
+     ],
+     [
+      "Overlay",
+      "Boshlash tasdigʻi, yakunlash tasdigʻi va savollar xaritasi — joriy ekranni yopmaydigan oynalar."
+     ]
+    ]
+   },
+   "6": {
+    "toc": "Vizual dizayn",
+    "h2": "Elementlar va tamoyillar",
+    "intro": "Rang — Ibrakhimov Dev brendi: binafsha #8C52FF, koʻk #5271FF, uchqun #FF7A59. Tugma foni #7745DC: oq matn bilan kontrast 5.7:1.",
+    "d": [
+     [
+      "Ierarxiya va dominantlik",
+      "Savol matni — ekrandagi eng katta matn (26 px), u sahifaning «bosh qahramoni»; yordamchi matn 13 px kulrang."
+     ],
+     [
+      "Kontrast",
+      "Tanlangan variant — binafsha chegara va fon; toʻgʻri — yashil, xato — qizil, har doim ✓ yoki ✕ belgisi bilan (maʼno faqat rangda emas)."
+     ],
+     [
+      "Yaqinlik va tekislash",
+      "Savol va variantlar bitta kartada; boʻshliqlar faqat shkaladan: 4 / 8 / 12 / 16 / 20 / 24 / 32 px; hammasi gridga tekislangan."
+     ],
+     [
+      "Izchillik",
+      "Bitta shrift oilasi (Inter), bir xil burchaklar (tugma 12, karta 20 px), barcha tugmalar bitta komponentdan."
+     ],
+     [
+      "Qorongʻu va yorugʻ rejim",
+      "Standart — qorongʻu; ranglar tokenlar orqali ikkala rejimga moslangan, tanlov eslab qolinadi."
+     ]
+    ]
+   },
+   "7": {
+    "toc": "Oʻzaro taʼsir",
+    "h2": "Oʻzaro taʼsir dizayni",
+    "intro": "Har bir bosishga javob, har bir harakat uchun aniq holat, xato boʻlsa — qaytarish imkoni.",
+    "d": [
+     [
+      "4 savol",
+      "Qayerdaman? — «Savol 4 / 20» va chiziq. Nima boʻldi? — «✓ Saqlandi». Nima boʻlyapti? — «Natija yuborilmoqda…». Keyin nima? — tugmada aniq soʻz: «Keyingi», «Testni yakunlash»."
+     ],
+     [
+      "Feedback va mikro-interaksiya",
+      "Variant tanlash: trigger — bosish yoki 1–4 tugmasi; qoida — javob saqlanadi; feedback — chegara, ✓ va «Saqlandi»; takror — oxirgi savolda tugma «Testni yakunlash»ga aylanadi."
+     ],
+     [
+      "Xatoning oldini olish",
+      "«Davom etish» maydonlar toʻgʻri boʻlmaguncha oʻchiq; javobsiz savollar boʻlsa, yakunlashdan oldin roʻyxati koʻrsatiladi."
+     ],
+     [
+      "Nazorat va izchillik",
+      "Yakunlashgacha har qanday javob oʻzgartiriladi; har savolda tugmalar bir xil joyda; barcha xabarlar pastdan chiqadi va 4 soniyada yoʻqoladi."
+     ],
+     [
+      "Holatlar va vaqt",
+      "Tugmalarda default, hover, pressed, focus, disabled, loading holatlari; kichik oʻzgarishlar 150 ms, oynalar 250 ms."
+     ],
+     [
+      "Aldab boshqarish yoʻq",
+      "Boshqa oynaga oʻtish yashirincha emas, ochiq aytiladi: test boshida ogohlantiriladi, qaytganda xabar chiqadi, natijada «Chiqishlar: N» koʻrinadi."
+     ]
+    ]
+   },
+   "8": {
+    "toc": "Usability testing",
+    "h2": "Foydalanish qulayligini sinash",
+    "intro": "Sayt ham dizayn kabi imtihon topshiradi — talabalar oldida. Dizayner oʻz saytida adashmaydi, shuning uchun uni foydalanuvchilar sinaydi.",
+    "d": [
+     [
+      "Pilot test",
+      "Talabalarga berishdan oldin sayt telefon va kompyuter oʻlchamlarida, 4 tilda avtomatik brauzer testlari bilan oxirigacha bosib chiqilgan. Masalan, telefonda savol raqami ikki marta chiqayotgani shu yerda topilib, tuzatilgan."
+     ],
+     [
+      "Haqiqiy qatnashchilar",
+      "Asosiy sinov — talabalarning oʻzi. AI yoki dizayner tekshiruvi faqat tayyorgarlik: qaror haqiqiy odamning harakatiga qarab qabul qilinadi."
+     ],
+     [
+      "Nimani oʻlchaymiz",
+      "Har urinish uchun jadvalga natija (ball), sarflangan vaqt, yakunlanish sababi va boshqa oynaga chiqishlar soni yoziladi — bular natija, vaqt va yoʻlni koʻrsatadi."
+     ],
+     [
+      "Jiddiylik va iteratsiya",
+      "Talabalar topgan muammo 0–4 shkala boʻyicha baholanadi: 3–4 darajalilar darhol tuzatiladi, qolganlari keyingi versiyaga qoladi. Har tuzatishdan keyin sayt qayta sinaladi."
+     ]
+    ]
+   },
+   "9": {
+    "toc": "Accessibility",
+    "h2": "Foydalanish imkoniyatini sinash",
+    "intro": "Test sayti faqat sichqoncha va yaxshi koʻz uchun emas: uni klaviatura, ekran oʻquvchi va istalgan tilda ishlatsa boʻladi.",
+    "d": [
+     [
+      "Klaviatura",
+      "Sahifa boshida «Asosiy qismga oʻtish» havolasi bor. Tab bilan yurganda har bir element atrofida aniq fokus chizigʻi chiqadi; javob variantlari orasida ↑ ↓ strelkalari bilan yuriladi."
+     ],
+     [
+      "Ekran oʻquvchi",
+      "Tugma va boʻlimlarda tushunarli nomlar (aria-label) bor. «Saqlandi» kabi xabarlar va natija yuborilishi ovozda ham aytiladi (aria-live); notoʻgʻri toʻldirilgan maydon xato deb belgilanadi."
+     ],
+     [
+      "Sahifa tili",
+      "Til almashtirilganda sahifaning tili ham oʻzgaradi (uz, ru, en, ja) — WebAIM roʻyxatidagi «sahifa tili koʻrsatilmagan» xatosi yoʻq, ekran oʻquvchi matnni toʻgʻri talaffuz qiladi."
+     ],
+     [
+      "Harakatni kamaytirish",
+      "Telefon yoki kompyuterda «harakatni kamaytirish» sozlamasi yoqilgan boʻlsa, saytdagi animatsiyalar deyarli oʻchadi — alohida rejim emas, hamma uchun sozlama."
+     ]
+    ]
+   }
+  }
+ },
+ "ru": {
+  "toc_label": "Содержание",
+  "chip": "Урок {n}",
+  "secs": {
+   "1": {
+    "toc": "UI/UX и дизайн",
+    "h2": "Дизайн — решение с целью",
+    "intro": "У сайта одна цель: студент сдаёт тест быстро, без ошибок и спокойно, а преподавателю не нужно самому собирать результаты.",
+    "d": [
+     [
+      "UX — легко достичь цели",
+      "От главной страницы до теста 3 шага: карточка урока → имя, фамилия, ID → «Начать». Без регистрации и пароля — урок кнопки за $300 млн."
+     ],
+     [
+      "UI — 6 частей",
+      "Визуальный дизайн, цвета, типографика, композиция, графические элементы (иконки), интерактивные элементы (кнопка, вариант, состояния) — всё в одной системе, из компонентов Figma."
+     ],
+     [
+      "Если пользователь ошибся — виноват дизайн",
+      "На каждом экране следующее действие одно и понятное: основная кнопка фиолетовая, второстепенная — с рамкой."
+     ],
+     [
+      "Открыто для всех (accessibility)",
+      "Контраст текста не ниже 4.5:1, сайт полностью работает с клавиатуры, кольцо фокуса видно, настройка «уменьшить движение» учитывается."
+     ]
+    ]
+   },
+   "2": {
+    "toc": "UCD и исследование",
+    "h2": "Факт → решение",
+    "intro": "Персона: студент в конце урока, с телефона, при ограниченном времени и волнении; интернет иногда медленный. Каждое решение выросло из этих фактов.",
+    "d": [
+     [
+      "Факт: сдают с телефона",
+      "Решение: сначала мобильный дизайн (390 px), крупные области нажатия (не меньше 44 px), внизу панель «Назад · Карта · Далее»."
+     ],
+     [
+      "Факт: интернет иногда пропадает",
+      "Решение: ответы сохраняются на устройстве при каждом выборе; если результат не отправился, он ждёт в очереди и отправляется сам, когда интернет вернётся."
+     ],
+     [
+      "Факт: время ограничено, есть волнение",
+      "Решение: таймер всегда на виду; когда остаётся 5 минут, меняется цвет, за 1 минуту — мягкая пульсация."
+     ],
+     [
+      "Итерация",
+      "Вопросы к каждому уроку составляются по странице Notion, преподаватель их утверждает, затем они добавляются на сайт — цикл повторяется на каждом уроке."
+     ]
+    ]
+   },
+   "3": {
+    "toc": "IA и навигация",
+    "h2": "Карта сайта и навигация",
+    "intro": "Макро-IA: Тесты (главная) → Тест урока (вход → вопросы → результат → разбор) и Документация.",
+    "d": [
+     [
+      "Глобальная навигация",
+      "Шапка: Тесты · Документация — на каждой странице в одном и том же месте."
+     ],
+     [
+      "Утилиты",
+      "Выбор языка (UZ, RU, EN, JA) и кнопка темы — не главная цель, но нужны всегда."
+     ],
+     [
+      "Хлебные крошки и степпер",
+      "«Тесты › Урок 7 › Результат» — где вы находитесь; «Вопрос 4 / 20» и полоса из 20 частей — ваше место в процессе."
+     ],
+     [
+      "Контекстная ссылка",
+      "«Как это применено на сайте → Документация» в разборе появляется именно там, где нужна."
+     ],
+     [
+      "Порядок микро-IA",
+      "На экране вопроса самое важное сверху: номер и тип вопроса → вопрос → варианты → навигация."
+     ]
+    ]
+   },
+   "4": {
+    "toc": "Вайрфрейм",
+    "h2": "Вайрфрейм: где и какого размера",
+    "intro": "Сначала нарисовали серый вайрфрейм (телефон, планшет, десктоп), а когда структуру согласовали, добавили цвет.",
+    "d": [
+     [
+      "Сетка",
+      "Телефон — 4 колонки, десктоп — 12 колонок: карточка вопроса 8 колонок, боковая панель (таймер и карта) — 4."
+     ],
+     [
+      "Адаптивность",
+      "На десктопе рядом, на телефоне друг под другом; карта вопросов на телефоне переходит в окно, выезжающее снизу. Содержание не меняется."
+     ],
+     [
+      "Компоненты",
+      "Кнопка, вариант ответа, поле, таймер, ячейка карты, чип, карточка урока — сделаны один раз и используются на всех экранах."
+     ]
+    ]
+   },
+   "5": {
+    "toc": "Прототип",
+    "h2": "Принципы прототипа",
+    "intro": "В прототипе Figma проверили 5 потоков: основной поток, выход из теста, светлая тема, десктоп и десктоп (светлая тема).",
+    "d": [
+     [
+      "Настоящий текст и состояния",
+      "Окно неотвеченных вопросов, «Время вышло», нет интернета, «Вы вышли из теста» — каждое спроектировано как отдельный экран."
+     ],
+     [
+      "Путь должен быть открыт",
+      "На каждом вопросе есть «Назад», карта и «Завершить тест»; до завершения любой ответ можно изменить."
+     ],
+     [
+      "Оверлей",
+      "Подтверждение начала, подтверждение завершения и карта вопросов — окна, которые не закрывают текущий экран."
+     ]
+    ]
+   },
+   "6": {
+    "toc": "Визуальный дизайн",
+    "h2": "Элементы и принципы",
+    "intro": "Цвет — бренд Ibrakhimov Dev: фиолетовый #8C52FF, синий #5271FF, искра #FF7A59. Фон кнопки #7745DC: контраст с белым текстом 5.7:1.",
+    "d": [
+     [
+      "Иерархия и доминанта",
+      "Текст вопроса — самый крупный текст на экране (26 px), «главный герой» страницы; вспомогательный текст — 13 px, серый."
+     ],
+     [
+      "Контраст",
+      "Выбранный вариант — фиолетовая рамка и фон; верный — зелёный, ошибка — красный, всегда со значком ✓ или ✕ (смысл не только в цвете)."
+     ],
+     [
+      "Близость и выравнивание",
+      "Вопрос и варианты в одной карточке; отступы только из шкалы: 4 / 8 / 12 / 16 / 20 / 24 / 32 px; всё выровнено по сетке."
+     ],
+     [
+      "Единообразие",
+      "Одно семейство шрифтов (Inter), одинаковые скругления (кнопка 12, карточка 20 px), все кнопки из одного компонента."
+     ],
+     [
+      "Тёмная и светлая тема",
+      "По умолчанию — тёмная; цвета через токены подходят к обеим темам, выбор запоминается."
+     ]
+    ]
+   },
+   "7": {
+    "toc": "Взаимодействие",
+    "h2": "Дизайн взаимодействия",
+    "intro": "Ответ на каждое нажатие, понятное состояние для каждого действия, а при ошибке — возможность вернуться.",
+    "d": [
+     [
+      "4 вопроса",
+      "Где я? — «Вопрос 4 / 20» и полоса. Что произошло? — «✓ Сохранено». Что происходит? — «Результат отправляется…». Что дальше? — на кнопке точное слово: «Далее», «Завершить тест»."
+     ],
+     [
+      "Отклик и микровзаимодействие",
+      "Выбор варианта: триггер — нажатие или клавиши 1–4; правило — ответ сохраняется; отклик — рамка, ✓ и «Сохранено»; повтор — на последнем вопросе кнопка превращается в «Завершить тест»."
+     ],
+     [
+      "Предотвращение ошибок",
+      "«Продолжить» неактивна, пока поля не заполнены верно; если есть неотвеченные вопросы, перед завершением показывается их список."
+     ],
+     [
+      "Контроль и единообразие",
+      "До завершения любой ответ можно изменить; на каждом вопросе кнопки на одном месте; все сообщения появляются снизу и исчезают через 4 секунды."
+     ],
+     [
+      "Состояния и время",
+      "У кнопок есть состояния default, hover, pressed, focus, disabled, loading; мелкие изменения — 150 мс, окна — 250 мс."
+     ],
+     [
+      "Без обманных приёмов",
+      "Переход в другую вкладку не скрывается, а говорится открыто: в начале теста есть предупреждение, при возвращении — сообщение, в результате видно «Выходы: N»."
+     ]
+    ]
+   },
+   "8": {
+    "toc": "Юзабилити-тест",
+    "h2": "Юзабилити-тестирование",
+    "intro": "Сайт, как и дизайн, сдаёт экзамен — перед студентами. Дизайнер на своём сайте не путается, поэтому его проверяют пользователи.",
+    "d": [
+     [
+      "Пилотный тест",
+      "Перед выдачей студентам сайт прошли до конца автоматическими браузерными тестами в размерах телефона и компьютера, на 4 языках. Например, именно здесь нашли и исправили двойной номер вопроса на телефоне."
+     ],
+     [
+      "Настоящие участники",
+      "Главная проверка — сами студенты. Проверка с AI или дизайнером — только подготовка: решения принимаются по действиям реального человека."
+     ],
+     [
+      "Что измеряем",
+      "Для каждой попытки в таблицу записываются результат (балл), затраченное время, причина завершения и число выходов в другую вкладку — это показывает результат, время и путь."
+     ],
+     [
+      "Серьёзность и итерации",
+      "Найденные студентами проблемы оцениваются по шкале 0–4: уровни 3–4 исправляются сразу, остальные переходят в следующую версию. После каждого исправления сайт проверяется снова."
+     ]
+    ]
+   },
+   "9": {
+    "toc": "Доступность",
+    "h2": "Проверка доступности",
+    "intro": "Сайт тестов не только для мыши и хорошего зрения: им можно пользоваться с клавиатуры, с экранным диктором и на любом из языков.",
+    "d": [
+     [
+      "Клавиатура",
+      "В начале страницы есть ссылка «Перейти к основному содержанию». При переходе клавишей Tab вокруг каждого элемента видна чёткая рамка фокуса; между вариантами ответа можно ходить стрелками ↑ ↓."
+     ],
+     [
+      "Экранный диктор",
+      "У кнопок и разделов есть понятные названия (aria-label). Сообщения вроде «Сохранено» и отправка результата озвучиваются (aria-live); неверно заполненное поле помечается как ошибка."
+     ],
+     [
+      "Язык страницы",
+      "При смене языка меняется и язык страницы (uz, ru, en, ja) — ошибки «не указан язык страницы» из списка WebAIM нет, экранный диктор правильно произносит текст."
+     ],
+     [
+      "Уменьшение движения",
+      "Если на телефоне или компьютере включена настройка «уменьшить движение», анимации на сайте почти отключаются — это не отдельный режим, а настройка для всех."
+     ]
+    ]
+   }
+  }
+ },
+ "en": {
+  "toc_label": "Contents",
+  "chip": "Lesson {n}",
+  "secs": {
+   "1": {
+    "toc": "UI/UX and design",
+    "h2": "Design is a decision with a purpose",
+    "intro": "The site has one goal: students take the test quickly, without mistakes and calmly, and the teacher doesn't have to collect results by hand.",
+    "d": [
+     [
+      "UX — reaching the goal easily",
+      "3 steps from the home page to the test: lesson card → first name, last name, ID → \"Start\". No sign-up, no password — the lesson of the $300 million button."
+     ],
+     [
+      "UI — 6 parts",
+      "Visual design, colors, typography, layout, graphic elements (icons), interactive elements (button, option, states) — all in one system, built from Figma components."
+     ],
+     [
+      "If the user gets lost, the design is to blame",
+      "On every screen there is one clear next action: the primary button is violet, the secondary button is outlined."
+     ],
+     [
+      "Open to everyone (accessibility)",
+      "Text contrast is at least 4.5:1, the site works fully with the keyboard, the focus ring is visible, and the \"reduce motion\" setting is respected."
+     ]
+    ]
+   },
+   "2": {
+    "toc": "UCD and research",
+    "h2": "Evidence → decision",
+    "intro": "Persona: a student at the end of a lesson, on a phone, with limited time and some nerves; the internet is sometimes slow. Every decision came from this evidence.",
+    "d": [
+     [
+      "Evidence: taken on a phone",
+      "Decision: mobile-first design (390 px), large tap targets (at least 44 px), and a bottom bar with \"Previous · Map · Next\"."
+     ],
+     [
+      "Evidence: the internet sometimes drops",
+      "Decision: answers are saved on the device with every choice; if the result isn't sent, it waits in a queue and is resent automatically when the internet is back."
+     ],
+     [
+      "Evidence: limited time and nerves",
+      "Decision: the timer is always visible; with 5 minutes left its color changes, at 1 minute it pulses gently."
+     ],
+     [
+      "Iteration",
+      "The questions for each lesson are written from its Notion page, approved by the teacher, then added to the site — the cycle repeats every lesson."
+     ]
+    ]
+   },
+   "3": {
+    "toc": "IA and navigation",
+    "h2": "Sitemap and navigation",
+    "intro": "Macro IA: Tests (home) → Lesson test (entry → questions → result → review) and Documentation.",
+    "d": [
+     [
+      "Global navigation",
+      "Header: Tests · Documentation — in the same place on every page."
+     ],
+     [
+      "Utility",
+      "Language switcher (UZ, RU, EN, JA) and theme button — not the main goal, but always needed."
+     ],
+     [
+      "Breadcrumb and stepper",
+      "\"Tests › Lesson 7 › Result\" — where you are; \"Question 4 / 20\" and a 20-part bar — where you are in the process."
+     ],
+     [
+      "Contextual link",
+      "\"How this site uses it → Documentation\" in the review appears exactly where it's needed."
+     ],
+     [
+      "Micro IA order",
+      "On the question screen the most important comes first: question number and type → question → options → navigation."
+     ]
+    ]
+   },
+   "4": {
+    "toc": "Wireframe",
+    "h2": "Wireframe: where and how big",
+    "intro": "First a gray wireframe was drawn (mobile, tablet, desktop); once the structure was agreed, color was added.",
+    "d": [
+     [
+      "Grid",
+      "Phone — 4 columns, desktop — 12 columns: the question card takes 8 columns, the side panel (timer and map) 4."
+     ],
+     [
+      "Responsive",
+      "Side by side on desktop, stacked on the phone; on the phone the question map moves into a sheet that slides up from the bottom. The content stays the same."
+     ],
+     [
+      "Components",
+      "Button, answer option, field, timer, map cell, chip, lesson card — built once and reused on every screen."
+     ]
+    ]
+   },
+   "5": {
+    "toc": "Prototype",
+    "h2": "Prototype principles",
+    "intro": "5 flows were tested in the Figma prototype: the main flow, leaving the test, light theme, desktop, and desktop (light).",
+    "d": [
+     [
+      "Real text and states",
+      "The unanswered-questions dialog, \"Time is up\", no internet, \"You left the test\" — each was designed as a separate screen."
+     ],
+     [
+      "Keep the path open",
+      "Every question has \"Previous\", the map and \"Finish test\"; any answer can be changed until you finish."
+     ],
+     [
+      "Overlay",
+      "Start confirmation, finish confirmation and the question map — dialogs that don't close the current screen."
+     ]
+    ]
+   },
+   "6": {
+    "toc": "Visual design",
+    "h2": "Elements and principles",
+    "intro": "Color comes from the Ibrakhimov Dev brand: violet #8C52FF, blue #5271FF, spark #FF7A59. Button background #7745DC: 5.7:1 contrast with white text.",
+    "d": [
+     [
+      "Hierarchy and dominance",
+      "The question text is the largest text on the screen (26 px), the page's \"main character\"; helper text is 13 px gray."
+     ],
+     [
+      "Contrast",
+      "The selected option has a violet border and background; correct is green, wrong is red, always with a ✓ or ✕ icon (meaning is not in color alone)."
+     ],
+     [
+      "Proximity and alignment",
+      "The question and options sit in one card; spacing only from the scale: 4 / 8 / 12 / 16 / 20 / 24 / 32 px; everything is aligned to the grid."
+     ],
+     [
+      "Consistency",
+      "One font family (Inter), the same corner radii (button 12, card 20 px), all buttons from one component."
+     ],
+     [
+      "Dark and light theme",
+      "Dark by default; colors work in both themes through tokens, and the choice is remembered."
+     ]
+    ]
+   },
+   "7": {
+    "toc": "Interaction",
+    "h2": "Interaction design",
+    "intro": "A response to every tap, a clear state for every action, and a way back if something goes wrong.",
+    "d": [
+     [
+      "4 questions",
+      "Where am I? — \"Question 4 / 20\" and the bar. What happened? — \"✓ Saved\". What is happening? — \"Sending result…\". What next? — a precise word on the button: \"Next\", \"Finish test\"."
+     ],
+     [
+      "Feedback and micro-interaction",
+      "Choosing an option: trigger — tap or keys 1–4; rule — the answer is saved; feedback — border, ✓ and \"Saved\"; loop — on the last question the button turns into \"Finish test\"."
+     ],
+     [
+      "Error prevention",
+      "\"Continue\" stays disabled until the fields are filled correctly; if there are unanswered questions, a list of them is shown before finishing."
+     ],
+     [
+      "Control and consistency",
+      "Any answer can be changed until you finish; the buttons are in the same place on every question; all messages appear at the bottom and disappear after 4 seconds."
+     ],
+     [
+      "States and timing",
+      "Buttons have default, hover, pressed, focus, disabled and loading states; small changes take 150 ms, dialogs 250 ms."
+     ],
+     [
+      "No dark patterns",
+      "Leaving for another tab is not hidden but stated openly: there is a warning at the start of the test, a message when you return, and \"Exits: N\" in the result."
+     ]
+    ]
+   },
+   "8": {
+    "toc": "Usability testing",
+    "h2": "Usability testing",
+    "intro": "Like any design, the site takes an exam — in front of the students. A designer never gets lost on their own site, so users test it.",
+    "d": [
+     [
+      "Pilot test",
+      "Before giving it to students, the site was run end to end with automated browser tests at phone and desktop sizes, in 4 languages. For example, a question number showing twice on the phone was found and fixed here."
+     ],
+     [
+      "Real participants",
+      "The main test is the students themselves. Checks by AI or by the designer are only preparation: decisions are based on what a real person does."
+     ],
+     [
+      "What we measure",
+      "For each attempt the sheet records the result (score), time spent, how the test ended and the number of exits to another tab — this shows outcome, time and path."
+     ],
+     [
+      "Severity and iteration",
+      "Problems the students find are rated on a 0–4 scale: levels 3–4 are fixed right away, the rest go to the next version. After every fix the site is tested again."
+     ]
+    ]
+   },
+   "9": {
+    "toc": "Accessibility",
+    "h2": "Accessibility testing",
+    "intro": "The test site is not only for a mouse and good eyesight: it can be used with the keyboard, with a screen reader and in any of its languages.",
+    "d": [
+     [
+      "Keyboard",
+      "At the top of the page there is a \"Skip to main content\" link. When you move with Tab, a clear focus outline appears around every element; you can move between answer options with the ↑ ↓ arrow keys."
+     ],
+     [
+      "Screen reader",
+      "Buttons and sections have clear names (aria-label). Messages like \"Saved\" and sending the result are also announced (aria-live); a wrongly filled field is marked as an error."
+     ],
+     [
+      "Page language",
+      "When you switch the language, the page language changes too (uz, ru, en, ja) — so the WebAIM error \"page language not set\" doesn't occur, and the screen reader pronounces the text correctly."
+     ],
+     [
+      "Reduce motion",
+      "If \"reduce motion\" is turned on in the phone or computer settings, the site's animations are almost switched off — not a separate mode, but a setting for everyone."
+     ]
+    ]
+   }
+  }
+ },
+ "ja": {
+  "toc_label": "目次",
+  "chip": "第{n}回",
+  "secs": {
+   "1": {
+    "toc": "UI/UXとデザイン",
+    "h2": "デザインは目的のある判断",
+    "intro": "サイトの目的は1つ：学生がテストを速く、ミスなく、落ち着いて受けられ、先生が結果を手で集めなくてよいことです。",
+    "d": [
+     [
+      "UX：目的に簡単にたどり着く",
+      "トップページからテストまで3ステップ：レッスンカード → 名前・姓・ID → 「開始」。登録もパスワードもなし ― 3億ドルのボタンの教訓です。"
+     ],
+     [
+      "UI：6つの要素",
+      "ビジュアルデザイン、色、タイポグラフィ、レイアウト、グラフィック要素（アイコン）、インタラクティブ要素（ボタン、選択肢、状態）― すべてFigmaのコンポーネントから作った1つのシステムです。"
+     ],
+     [
+      "ユーザーが迷ったら、デザインの責任",
+      "どの画面でも次の操作は1つで明確です：メインのボタンは紫、サブのボタンは枠線付きです。"
+     ],
+     [
+      "誰にでも開かれている（アクセシビリティ）",
+      "文字のコントラストは4.5:1以上、キーボードだけで完全に操作でき、フォーカスリングが見え、「視差効果を減らす」設定にも従います。"
+     ]
+    ]
+   },
+   "2": {
+    "toc": "UCDと調査",
+    "h2": "根拠 → 判断",
+    "intro": "ペルソナ：授業の終わりに、スマホで、時間が限られ、緊張している学生。ネットは時々遅い。すべての判断はこの根拠から生まれました。",
+    "d": [
+     [
+      "根拠：スマホで受験する",
+      "判断：モバイルファースト（390px）、大きなタップ領域（44px以上）、下部に「前へ・マップ・次へ」のバー。"
+     ],
+     [
+      "根拠：ネットが時々切れる",
+      "判断：回答は選ぶたびに端末に保存されます。結果が送れなかった場合は順番待ちになり、ネットが戻ると自動で再送されます。"
+     ],
+     [
+      "根拠：時間が限られ、緊張がある",
+      "判断：タイマーは常に表示。残り5分で色が変わり、残り1分でやわらかく点滅します。"
+     ],
+     [
+      "イテレーション",
+      "各レッスンの問題はNotionのページから作り、先生が確認してからサイトに追加します ― このサイクルを毎回くり返します。"
+     ]
+    ]
+   },
+   "3": {
+    "toc": "IAとナビゲーション",
+    "h2": "サイトマップとナビゲーション",
+    "intro": "マクロIA：テスト（トップ）→ レッスンのテスト（入力 → 問題 → 結果 → 解説）とドキュメント。",
+    "d": [
+     [
+      "グローバルナビゲーション",
+      "ヘッダー：テスト・ドキュメント ― どのページでも同じ場所にあります。"
+     ],
+     [
+      "ユーティリティ",
+      "言語の切り替え（UZ、RU、EN、JA）とテーマボタン ― 主な目的ではありませんが、常に必要です。"
+     ],
+     [
+      "パンくずリストとステッパー",
+      "「テスト › 第7回 › 結果」― 今いる場所。「問題 4 / 20」と20区切りのバー ― 進行の中での位置。"
+     ],
+     [
+      "文脈リンク",
+      "解説にある「このサイトでの使われ方 → ドキュメント」は、まさに必要な場所に表示されます。"
+     ],
+     [
+      "マイクロIAの順序",
+      "問題画面では最も重要なものが上：問題番号と種類 → 問題 → 選択肢 → ナビゲーション。"
+     ]
+    ]
+   },
+   "4": {
+    "toc": "ワイヤーフレーム",
+    "h2": "ワイヤーフレーム：どこに、どの大きさで",
+    "intro": "まずグレーのワイヤーフレーム（スマホ、タブレット、デスクトップ）を描き、構造が決まってから色を加えました。",
+    "d": [
+     [
+      "グリッド",
+      "スマホは4列、デスクトップは12列：問題カードが8列、サイドパネル（タイマーとマップ）が4列です。"
+     ],
+     [
+      "レスポンシブ",
+      "デスクトップでは横並び、スマホでは縦積み。スマホでは問題マップが下から出るシートになります。内容は変わりません。"
+     ],
+     [
+      "コンポーネント",
+      "ボタン、回答の選択肢、入力欄、タイマー、マップのマス、チップ、レッスンカード ― 一度作り、すべての画面で使い回します。"
+     ]
+    ]
+   },
+   "5": {
+    "toc": "プロトタイプ",
+    "h2": "プロトタイプの原則",
+    "intro": "Figmaのプロトタイプで5つのフローを確かめました：メインフロー、テストからの離脱、ライトテーマ、デスクトップ、デスクトップ（ライト）。",
+    "d": [
+     [
+      "本物の文字と状態",
+      "未回答の問題の確認画面、「時間切れ」、ネットなし、「テストから離れました」― それぞれを別の画面として設計しました。"
+     ],
+     [
+      "道を開けておく",
+      "どの問題にも「前へ」、マップ、「テストを終了」があります。終了するまでどの回答も変更できます。"
+     ],
+     [
+      "オーバーレイ",
+      "開始の確認、終了の確認、問題マップ ― 今の画面を閉じないウィンドウです。"
+     ]
+    ]
+   },
+   "6": {
+    "toc": "ビジュアルデザイン",
+    "h2": "要素と原則",
+    "intro": "色はIbrakhimov Devのブランド：紫 #8C52FF、青 #5271FF、スパーク #FF7A59。ボタンの背景 #7745DC と白い文字のコントラストは5.7:1です。",
+    "d": [
+     [
+      "階層と主役",
+      "問題文は画面で一番大きな文字（26px）で、ページの「主役」です。補足の文字は13pxのグレーです。"
+     ],
+     [
+      "コントラスト",
+      "選んだ選択肢は紫の枠と背景。正解は緑、不正解は赤で、必ず✓か✕のアイコンを付けます（意味を色だけに頼らない）。"
+     ],
+     [
+      "近接と整列",
+      "問題と選択肢は1枚のカードに。余白はスケールからだけ：4 / 8 / 12 / 16 / 20 / 24 / 32px。すべてグリッドにそろえています。"
+     ],
+     [
+      "一貫性",
+      "フォントは1つ（Inter）、角の丸みも統一（ボタン12、カード20px）、すべてのボタンを1つのコンポーネントから作っています。"
+     ],
+     [
+      "ダークとライトのテーマ",
+      "標準はダーク。色はトークンで両方のテーマに合わせてあり、選んだテーマは記憶されます。"
+     ]
+    ]
+   },
+   "7": {
+    "toc": "インタラクション",
+    "h2": "インタラクションデザイン",
+    "intro": "すべてのタップに応答を、すべての操作に明確な状態を、間違えたときには戻る手段を。",
+    "d": [
+     [
+      "4つの問い",
+      "ここはどこ？―「問題 4 / 20」とバー。何が起きた？―「✓ 保存済み」。今何が起きている？―「結果を送信中…」。次は？― ボタンに正確な言葉：「次へ」「テストを終了」。"
+     ],
+     [
+      "フィードバックとマイクロインタラクション",
+      "選択肢を選ぶ：トリガー ― タップまたは1〜4のキー。ルール ― 回答が保存される。フィードバック ― 枠、✓と「保存済み」。ループ ― 最後の問題ではボタンが「テストを終了」に変わる。"
+     ],
+     [
+      "エラーの防止",
+      "入力欄が正しく埋まるまで「続ける」は押せません。未回答の問題があれば、終了前に一覧を表示します。"
+     ],
+     [
+      "コントロールと一貫性",
+      "終了するまでどの回答も変更できます。どの問題でもボタンは同じ場所。メッセージはすべて下から出て、4秒で消えます。"
+     ],
+     [
+      "状態と時間",
+      "ボタンにはdefault、hover、pressed、focus、disabled、loadingの状態があります。小さな変化は150ms、ウィンドウは250msです。"
+     ],
+     [
+      "だます仕組みはなし",
+      "別のタブへの移動は隠さず、はっきり伝えます：テストの最初に注意があり、戻ったときにメッセージが出て、結果に「離脱：N回」と表示されます。"
+     ]
+    ]
+   },
+   "8": {
+    "toc": "ユーザビリティテスト",
+    "h2": "ユーザビリティテスト",
+    "intro": "サイトもデザインと同じように試験を受けます ― 学生の前で。デザイナーは自分のサイトでは迷わないので、ユーザーがテストします。",
+    "d": [
+     [
+      "パイロットテスト",
+      "学生に出す前に、スマホとPCのサイズ、4言語で、自動のブラウザテストで最後まで通しました。たとえば、スマホで問題番号が2回表示される不具合をここで見つけて直しました。"
+     ],
+     [
+      "本物の参加者",
+      "メインのテストは学生自身です。AIやデザイナーによる確認は準備にすぎず、判断は本物の人の行動にもとづきます。"
+     ],
+     [
+      "何を測るか",
+      "受験ごとに、結果（点数）、かかった時間、終了の理由、別タブへの離脱回数を表に記録します ― これで結果、時間、道筋が分かります。"
+     ],
+     [
+      "深刻度とイテレーション",
+      "学生が見つけた問題は0〜4の尺度で評価します：レベル3〜4はすぐに直し、それ以外は次のバージョンへ。直すたびにサイトを再テストします。"
+     ]
+    ]
+   },
+   "9": {
+    "toc": "アクセシビリティ",
+    "h2": "アクセシビリティのテスト",
+    "intro": "テストサイトはマウスと良い視力のためだけのものではありません：キーボードでも、スクリーンリーダーでも、どの言語でも使えます。",
+    "d": [
+     [
+      "キーボード",
+      "ページの先頭に「本文へスキップ」のリンクがあります。Tabキーで移動すると、各要素のまわりにはっきりしたフォーカスの枠が出ます。回答の選択肢の間は↑↓の矢印キーで移動できます。"
+     ],
+     [
+      "スクリーンリーダー",
+      "ボタンや各部分には分かりやすい名前（aria-label）があります。「保存済み」などのメッセージや結果の送信も読み上げられます（aria-live）。正しく入力されていない欄はエラーとして示されます。"
+     ],
+     [
+      "ページの言語",
+      "言語を切り替えるとページの言語も変わります（uz、ru、en、ja）― WebAIMのリストにある「ページの言語が未指定」のエラーはなく、スクリーンリーダーが文章を正しく発音します。"
+     ],
+     [
+      "視差効果を減らす",
+      "スマホやPCで「視差効果を減らす」設定がオンなら、サイトのアニメーションはほぼ止まります ― 別モードではなく、全員のための設定です。"
+     ]
+    ]
+   }
+  }
+ }
+}

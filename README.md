@@ -23,6 +23,8 @@ tools/merge_tr.py     tools/tr tarjimalarini dars-N/savollar.json ga qo'shadi
 tools/src/             yangi darslarning o'zbekcha manbasi: dars-N.uz.txt (K: to'g'ri javob)
 tools/src2json.py     tools/src/dars-N.uz.txt -> dars-N/savollar.json + tarjimalar (python3 tools/src2json.py N)
 tools/build.py        lessons.json -> dars-N/index.html
+tools/docs_tr.json    Documentation matni 4 tilda (uz, ru, en, ja)
+tools/build_docs.py   tools/docs_tr.json -> docs.html (python3 tools/build_docs.py)
 ```
 
 ## Yangi dars qo'shish
@@ -30,6 +32,7 @@ tools/build.py        lessons.json -> dars-N/index.html
 1. `lessons.json` ga qator qo'shing: `{"n": 8, "title": {"uz": "...", "ru": "...", "en": "...", "ja": "..."}, "new": true}` (oldingi darsdan `new` ni olib tashlang).
 2. `dars-8/savollar.json` faylini qo'ying.
 3. `python3 tools/build.py` — `dars-8/index.html` yaratiladi.
+4. Documentation uchun `tools/docs_tr.json` ga har til (uz, ru, en, ja) bo'yicha yangi bo'lim qo'shing va `python3 tools/build_docs.py` ni ishga tushiring.
 
 ## Qoidalar
 
