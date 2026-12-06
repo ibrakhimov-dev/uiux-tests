@@ -1,0 +1,180 @@
+@1
+Q: Responsive dizayn nima?
+A: Har bir qurilma uchun alohida sayt: kompyuterga sayt.uz, telefonga m.sayt.uz
+B: Bitta sayt har qanday ekran oʻlchamiga moslashadi, kontent va qulaylik buzilmaydi
+C: Sayt barcha ekranlarda bir xil, qatʼiy kenglikda va bir xil koʻrinishda chiqadi
+D: Telefonda joy kam boʻlgani uchun kontentning bir qismini yashirib koʻrsatish
+K: B
+W: Responsive dizayn — bitta sayt har qanday ekran oʻlchamiga moslashadi. Matn, rasm va tugmalar ekranga qarab joylashadi, lekin kontent va foydalanish qulayligi buzilmaydi.
+O: A — bu 2007–2010-yillardagi «alohida mobil sayt»: ikki sayt, ikki barobar ish. C — bu 1990-yillar oxiridagi qatʼiy kenglik. D — kontentni yashirish xato, uni yigʻib qoʻyish kerak.
+@2
+Q: Darsdagi suv misolida («Be water, my friend») suv va idish nimani bildiradi?
+A: Suv — ekran, idish esa sahifadagi kontent
+B: Suv — setka (grid), idish esa breakpoint
+C: Suv — foydalanuvchi, idish esa uning qurilmasi
+D: Suv — kontent, idish esa u joylashadigan ekran
+K: D
+W: Suv idish shaklini oladi, lekin kamaymaydi ham, koʻpaymaydi ham. Kontent ham shunday: telefonda ham, kompyuterda ham bir xil, faqat ekran shakliga qarab joylashadi. Shuning uchun inglizchada «fluid» (suyuq) layout deyiladi.
+O: A — rollar teskari: oʻzgaradigan narsa ekran emas, kontentning joylashuvi. B — setka va breakpoint suvning qanday oqishini belgilaydigan vositalar. C — misol odam haqida emas, kontent haqida.
+@3
+Q: Responsive va adaptive dizaynning farqi nima?
+A: Responsive har qanday kenglikka «oqadi», adaptive bir nechta tayyor joylashuvdan birini tanlaydi
+B: Adaptive har qanday kenglikka «oqadi», responsive bir nechta tayyor joylashuvdan birini tanlaydi
+C: Responsive faqat telefon uchun ishlaydi, adaptive esa faqat kompyuter uchun ishlaydi
+D: Farqi yoʻq: bu bitta yondashuvning ikki xil nomi, ikkalasi bir xil ishlaydi
+K: A
+W: Responsive — suv kabi: har bir pikselga moslashadi. Adaptive — kiyim oʻlchami kabi (S, M, L): masalan 900 px da M koʻrinadi, chetlarda boʻsh joy qoladi. Amalda ikkalasi aralash: breakpointʼda joylashuv almashadi, oraliqda oqadi.
+O: B — taʼriflar teskari. C — ikkalasi ham har xil ekranga moslashadi, farqi qanday moslashishida. D — 900 px misolida farq aniq koʻrinadi: responsive toʻldiradi, adaptive boʻsh joy qoldiradi.
+@4
+Q: 2010-yilda kim «Responsive Web Design» atamasini olib keldi va gʻoyasi nima edi?
+A: Apple — iPhone bilan internetni choʻntakka sigʻdirish
+B: Google — saytni telefon versiyasiga qarab baholash
+C: Ethan Marcotte — bitta sayt har qanday ekranga moslashadi
+D: Ethan Marcotte — har qurilma uchun alohida mobil sayt
+K: C
+W: Ethan Marcotte 2010-yilda maqolasida atamani olib keldi: bitta sayt har ekranga moslashadi. U uchta komponentni nomlagan: fluid grid, flexible images, media query.
+O: A — 2007-yil, iPhone: muammo boshlangan joy, yechim emas. B — bu 2016–2024-yillar (mobile-first indeksatsiya). D — alohida mobil sayt Marcotteʼdan oldingi eski yechim edi.
+@5
+Q: Evolyutsiya rasmiga koʻra, 2024-yil 5-iyuldan Google telefonda ochilmaydigan sayt bilan nima qiladi?
+A: Uni qidiruv natijalarida biroz pastroqqa tushiradi
+B: Uni faqat kompyuterdagi qidiruvda koʻrsatadi
+C: Uni qidiruv natijalarida umuman chiqarmaydi
+D: Sayt egasiga tuzatish haqida ogohlantirish yuboradi
+K: C
+W: Google saytni telefon versiyasiga qarab baholaydi va 2024-yil 5-iyuldan telefonda ochilmaydigan sayt qidiruvda chiqmaydi. Shuning uchun xulosa: «Bugun sayt telefonda ishlamasa, uni na foydalanuvchi, na Google topadi».
+O: A — gap pastga tushish emas, umuman chiqmaslik haqida. B — Google ikki xil indeks yuritmaydi, telefon versiyasiga qaraydi. D — rasmda bunday narsa yoʻq.
+@6
+Q: Responsive dizaynning 3 asosiy komponenti qaysilar?
+A: Fluid grid, flexible images, media query
+B: Fluid grid, breakpoint, viewport meta tegi
+C: Mobile-first, media query, max width
+D: Auto layout, constraints, layout grid
+K: A
+W: Marcotte nomlagan 3 komponent: choʻziluvchan setka (fluid grid), moslashuvchan rasm (flexible images) va ekranga qarab qoida (media query). Xulosa: «Setka choʻziladi + rasm moslashadi + qoida joylashtiradi = responsive».
+O: B — breakpoint media queryʼning bir qismi, viewport esa dasturchiga eslatma. C — mobile-first va max width — yondashuv va tipografiya qoidasi. D — bular Figma vositalari, komponentlar emas.
+@7
+Q: Figmaʼda «fluid grid» gʻoyasini qanday chizamiz?
+A: Layout grid turi Center, ustunlarga qatʼiy kenglik (Fixed width) beriladi
+B: Har bir ustunga piksel bilan aniq, oʻzgarmas kenglik yozib qoʻyiladi
+C: Rasmga «lock aspect ratio», kartalarga «Hug contents» beriladi
+D: Layout grid turi Stretch, auto layoutʼda kartalarga «Fill container»
+K: D
+W: Fluid gridʼda ustunlar piksel emas, foizda: ekran bilan birga choʻziladi. Figmaʼda bu — Stretch turidagi layout grid va auto layoutʼda Fill container. One stepʼda reja kartalari ekran kengligini toʻldiradi.
+O: A va B — qatʼiy kenglik choʻzilmaydi, bu fluid gridʼning teskarisi. C — lock aspect ratio flexible imagesʼga tegishli, Hug contents esa kartani kontentga qarab qisqartiradi.
+@8
+Q: Sahifada viewport meta tegi boʻlmasa, telefonda nima boʻladi?
+A: Sayt telefonda umuman ochilmaydi va xato chiqadi
+B: Telefon saytni katta kompyuter ekrani deb kichraytiradi
+C: Faqat rasmlar choʻziladi, matn esa toʻgʻri chiqadi
+D: Sayt toʻgʻri oʻlchamda, lekin gorizontal scroll chiqadi
+K: B
+W: «width=device-width, initial-scale=1» qatori boʻlmasa, telefon saytni katta kompyuter ekrani deb hisoblab, kichraytirib koʻrsatadi. Shuning uchun chiroyli mobil dizayn ham bu qatorsiz ishlamaydi — buni dizayner ham bilishi kerak.
+O: A — sayt ochiladi, faqat mayda boʻlib. C — kichrayish butun sahifaga tegishli. D — oʻlcham toʻgʻri emas: sahifa butunlay kichrayib ketadi.
+@9
+Q: Breakpointʼni qayerga qoʻyish kerak?
+A: Kontent buzila boshlagan joyga: qator juda uzun, kartalar choʻzilgan
+B: Eng mashhur telefon modelining aniq kengligiga, masalan iPhoneʼga
+C: Har 100 px oraliqda bittadan, toʻliq qamrab olish uchun
+D: Faqat 768 va 1024 px ga, boshqa kenglikka hech qachon
+K: A
+W: Breakpoint — joylashuv oʻzgaradigan ekran kengligi. U qurilma nomiga emas, kontentga qarab qoʻyiladi: Figmaʼda frameʼni eng tordan sekin kengaytirasiz, dizayn «yomon» koʻrina boshlagan joy — breakpoint.
+O: B — qurilmalar har yili yangisi chiqadi (360, 375, 390, 393, 412, 430…), roʻyxat tugamaydi. C — ortiqcha breakpoint keraksiz ish. D — 768 va 1024 qoida emas, faqat boshlash uchun moʻljal.
+@10
+Q: «Boshlash uchun odatiy kengliklar» rasmiga koʻra qaysi juftlik toʻgʻri?
+A: 360–430 px — telefon, setkada 12 ustun
+B: 1024 px — kompyuter, setkada 8 ustun
+C: 768 px — planshet (tik), setkada 8 ustun
+D: 1280–1440 px — planshet (yotiq), 4 ustun
+K: C
+W: Moʻljallar: 360–430 px telefon — 4 ustun, 768 px planshet (tik) — 8 ustun, 1024 px planshet (yotiq) yoki kichik noutbuk — 12 ustun, 1280–1440 px kompyuter — 12 ustun.
+O: A — telefonda 4 ustun. B — 1024 px yotiq planshet yoki kichik noutbuk, 12 ustun. D — 1280–1440 px kompyuter, 12 ustun.
+@11
+Q: Nega dizaynni eng kichik ekrandan boshlaymiz (mobile-first)?
+A: Telefon uchun chizish tezroq, shuning uchun loyiha arzonroq boʻladi
+B: Telefonda joy kam — eng muhimini tanlaysiz, keyin qoʻshish oson
+C: Kompyuterda kontent telefondagidan kamroq boʻlishi kerak boʻladi
+D: Google faqat telefonni koʻradi, kompyuter versiyasi keraksiz
+K: B
+W: Katta ekranda hamma narsa sigʻadi, tanlash shart emas. Telefonda joy kam — majburan eng muhimini tanlaysiz. Kattaga oʻtganda boʻsh joyga qoʻshish oson, kichikka oʻtganda olib tashlash qiyin va ogʻriqli.
+O: A — sabab tezlik emas, muhimini tanlash. C — kontent bitta, kompyuterda qoʻshiladi, kamaymaydi. D — bu mobile-only, mobile-first emas.
+@12
+Q: «Mobile-first — mobile-only emas» degani nima?
+A: Avval kompyuter uchun chizib, keyin telefonga kichraytirish kerak
+B: Faqat telefon versiyasini chizish yetarli, qolganini brauzer qiladi
+C: Kompyuterda telefon ustunini oʻrtaga qoʻyish yetarli boʻladi
+D: Kompyuter dizayni telefonning choʻzilgani emas, katta joydan foydalanadi
+K: D
+W: Telefondan boshlaymiz, lekin u bilan toʻxtamaymiz: planshetda reja kartalari 2 ustunda qoʻshiladi, kompyuterda yon panelda butun rejaning roʻyxati chiqadi.
+O: A — bu mobile-firstʼning teskarisi. B — bu aynan mobile-only. C — telefon ustunini oʻrtaga qoʻyish ham «choʻzilgan telefon», katta ekrandagi joy ishlatilmaydi.
+@13
+Q: Telefonda joy yetmasa, kontent bilan nima qilish kerak?
+A: Kontentni telefon versiyasidan butunlay olib tashlash kerak
+B: Hamma boʻlimni ☰ menyu ichiga yashirib qoʻyish kerak
+C: Shriftni 12 px gacha kichraytirib, hammasini sigʻdirish kerak
+D: Yigʻib qoʻyish kerak: «Batafsil», akkordeon yoki tablar bilan
+K: D
+W: Kontent yoʻqolmaydi — faqat yigʻiladi: joyida turadi va bir bosishda ochiladi. Sababi: koʻpchilik faqat telefondan foydalanadi va Google ham telefon versiyasiga qaraydi — telefonda yoʻq kontent ular uchun yoʻq.
+O: A — olib tashlangan kontentni telefondagi odam ham, Google ham koʻrmaydi. B — ☰ ichidagi narsani odamlar kamroq topadi. C — asosiy matn kamida 16 px boʻlishi kerak.
+@14
+Q: Norman gʻoyasiga koʻra, asosiy boʻlimlarni ☰ menyu ichiga yashirish nega yomon?
+A: Bilim boshga yuklanadi: odam qayerda nima borligini eslab qolishi kerak
+B: Texnologiya paradoksi: boshqarish kerak narsa kam, ekranda joy esa koʻp
+C: ☰ belgisi standart emas, uni deyarli hech bir odam tanimaydi
+D: Konseptual model buziladi: telefonda «reja → qadam → progress» oʻzgaradi
+K: A
+W: Koʻrinib turgan narsa — «dunyodagi bilim», uni eslab yurish shart emas. Yashirilgan menyu bilimni odamning boshiga yuklaydi. NN/g tadqiqoti ham shuni koʻrsatgan: ☰ ichidagi menyuni kamroq topishgan, vazifaga koʻproq vaqt ketgan, vazifa qiyinroq tuyulgan.
+O: B — paradoks teskari: boshqarish kerak narsa koʻp, joy kam. C — ☰ tanish standart belgi; muammo belgida emas, yashirishda. D — menyuni yashirish zanjirni oʻzgartirmaydi.
+@15
+Q: Tipografiya boʻlimidagi raqamli qoidalar qaysi qatorda toʻgʻri berilgan?
+A: Asosiy matn kamida 12 px, qatorda 50–75 belgi, qatorlar orasi × 1,0
+B: Asosiy matn kamida 16 px, qatorda 100–120 belgi, orasi × 1,4–1,6
+C: Asosiy matn kamida 16 px, qatorda 50–75 belgi, orasi × 1,4–1,6
+D: Asosiy matn kamida 16 px, qatorda 50–75 belgi, orasi × 2,0–2,5
+K: C
+W: Asosiy matn telefonda ham kamida 16 px, qator uzunligi 50–75 belgi (Baymard), qatorlar orasi matn oʻlchamining 1,4–1,6 barobari (masalan, 16 × 1,5 = 24 px). Sarlavha esa kichrayadi: kompyuterda 48 px, telefonda 32 px.
+O: A — 12 px koʻzni qisib oʻqiladi, 1,0 juda zich. B — 100–120 belgili qatorda koʻz keyingi qatorning boshini yoʻqotadi. D — 2,0–2,5 qoidadagi oraliqdan ancha katta.
+@16
+Q: Oʻqituvchi kompyuterda (1280 px) sahifani 400% kattalashtirdi. WCAG 1.4.10 Reflow boʻyicha bu qaysi kenglik va nimani tekshiramiz?
+A: 640 px — matn 200% kattalashganda ham oʻqiladimi
+B: 320 px — gorizontal scroll yoʻqmi, hech narsa yoʻqolmadimi
+C: 320 px — telefon yotiq holatda ham ishlaydimi
+D: 1280 px — tugmalar 24×24 px dan katta boʻlib qoldimi
+K: B
+W: 1280 px ÷ 400% = 320 px. Reflow (AA) talabi: 320 px kenglikda gorizontal scroll boʻlmasin, hech narsa yoʻqolmasin. One stepʼda frameʼni 320 pxʼgacha toraytirib, hamma narsa sigʻadimi deb tekshiramiz.
+O: A — 640 px notoʻgʻri hisob, 200% esa 1.4.4 Resize text. C — bu 1.3.4 Orientation. D — bu 2.5.8 Target size va kenglik notoʻgʻri.
+@17
+Q: Amaliyotda One step «Bugun» sahifasi Figmaʼda 3 oʻlchamda chiziladi. Qaysi sozlama darsga mos?
+A: 390, 768, 1440 px frameʼlar; setka hammasida 12 ustun, turi Center
+B: 360, 1024, 1920 px frameʼlar; setka 4, 8 va 12 ustun, turi Stretch
+C: 390, 768, 1440 px frameʼlar; setka 4, 8 va 12 ustun, turi Stretch
+D: 390, 768, 1440 px frameʼlar; setka 4, 8 va 12 ustun, turi Fixed
+K: C
+W: Amaliyotda 3 ta frame: 390, 768 va 1440 px; layout grid 4, 8 va 12 ustun, turi Stretch — ustunlar ekran bilan birga choʻziladi. Figmaʼda haqiqiy media query yoʻq, shuning uchun har breakpoint uchun alohida frame chiziladi.
+O: A — telefonda 12 ustun juda mayda, Center esa choʻzilmaydi. B — frame oʻlchamlari darsdagidek emas. D — Fixed turi qatʼiy kenglik, fluid grid emas.
+@18
+Q: Kompyuterda One step «Bugun»: chapda bugungi qadam, haftalik progress, reja kartalari; oʻngda «Rejam» yon paneli. Telefonda bloklar qaysi tartibda tushadi?
+A: Bugungi qadam → progress → reja kartalari → Rejam
+B: Rejam → bugungi qadam → progress → reja kartalari
+C: Reja kartalari → progress → bugungi qadam → Rejam
+D: Bugungi qadam → Rejam → progress → reja kartalari
+K: A
+W: Telefonda bloklar ustma-ust tushadi va tartibni muhimlik belgilaydi, kompyuterdagi chap-oʻng joyi emas. Bugungi qadam baribir birinchi turadi; yon panel oxiriga tushadi.
+O: B — Rejam eng muhim blok emas, u yon panelda edi. C — tartib teskari: eng muhim blok pastga tushib qolgan. D — Rejam progressdan oldin turishi uchun sabab yoʻq, raqamlar muhimlik boʻyicha 1–4.
+@19
+Q: Shrift 2 barobar qilinganda «Boshlash» tugmasidagi matn «Boshlas…» boʻlib qirqildi. Qaysi WCAG talabi buzildi?
+A: 1.3.4 Orientation — ekranni bitta holatga majburlamaslik
+B: 2.5.8 Target size — bosiladigan joy kamida 24×24 px
+C: 1.4.10 Reflow — 320 px da gorizontal scroll boʻlmasligi
+D: 1.4.4 Resize text — matn 200% da ham oʻqilishi
+K: D
+W: 1.4.4 Resize text (AA): matn 200% gacha kattalashsa ham oʻqilishi kerak. One stepʼdagi tekshiruv: shriftni 2 barobar qilamiz — tugma matni chiqib ketmaydimi? Toʻgʻri variantda tugma matn bilan birga kattalashadi.
+O: A — gap ekran holati haqida emas. B — tugma kattaligi emas, matn qirqilgani muammo. C — gorizontal scroll haqida gap yoʻq, matn konteynerdan chiqib ketgan.
+@20
+Q: Talaba One step telefon versiyasida Bugun, Rejam, Progress, Sozlamalar, Yordam — hammasini ☰ ichiga qoʻydi. Darsdagi tavsiya boʻyicha qanday tuzatiladi?
+A: Hammasini ☰ ichida qoldirish: ekran toza va chiroyli koʻrinadi
+B: Bugun, Rejam, Progress pastki menyuda; Sozlamalar va Yordam ☰ ichida
+C: Faqat «Bugun»ni pastga chiqarib, qolgan hamma boʻlimni ☰ ichida qoldirish
+D: Sozlamalar va Yordamni pastki menyuga, asosiy boʻlimlarni ☰ ichiga
+K: B
+W: Asosiy 3–4 boʻlim telefonda pastki menyuda koʻrinib turadi, ☰ («Yana») ichida faqat Sozlamalar va Yordam. Bu Normanning «bilim dunyoda» gʻoyasi: koʻrinib turgan narsani eslab qolish shart emas.
+O: A — NN/g: ☰ ichidagi menyuni odamlar kamroq topadi va vazifa qiyinroq boʻladi. C — Rejam va Progress ham asosiy boʻlim, yashirilmasligi kerak. D — tartib teskari: kam ishlatiladigan narsa koʻrinib, asosiysi yashirinadi.

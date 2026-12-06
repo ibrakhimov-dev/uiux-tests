@@ -36,6 +36,7 @@
       <a href="#dars-7">7 · Oʻzaro taʼsir</a>
       <a href="#dars-8">8 · Usability testing</a>
       <a href="#dars-9">9 · Accessibility</a>
+      <a href="#dars-10">10 · Responsive dizayn</a>
     </nav>
 
     <div style="display:grid;gap:16px">
@@ -148,6 +149,18 @@
           <div class="decision"><span class="th">Harakatni kamaytirish</span><span class="de">Telefon yoki kompyuterda «harakatni kamaytirish» sozlamasi yoqilgan boʻlsa, saytdagi animatsiyalar deyarli oʻchadi — alohida rejim emas, hamma uchun sozlama.</span></div>
         </div>
       </section>
+
+      <section class="card doc-sec" data-sec="dars-10" id="dars-10">
+        <span class="chip chip-brand">10-dars</span>
+        <h2 class="h2" style="margin-top:12px">Moslashuvchan dizayn</h2>
+        <p class="intro">Test sayti bitta: telefonda ham, kompyuterda ham savollar, taymer va xarita bir xil — faqat joylashuvi ekranga qarab oʻzgaradi.</p>
+        <div class="decisions">
+          <div class="decision"><span class="th">Mobile-first</span><span class="de">Sahifa avval telefon uchun yozilgan, keyin 640, 768 va 1024 px breakpointlarda kattaroq ekranga qoʻshimchalar qoʻshiladi. Bosh sahifada darslar telefonda 1, 640 px dan 2, 1024 px dan 3 ustunda turadi.</span></div>
+          <div class="decision"><span class="th">Telefonda va kompyuterda test</span><span class="de">Telefonda pastda «Oldingi», savollar xaritasi va «Keyingi» tugmalari qotib turadi, xarita pastdan chiqadigan oynada ochiladi. 1024 px dan keng ekranda pastki panel yoʻqoladi va oʻngda yon panel chiqadi: taymer, savollar xaritasi va «Testni yakunlash». Xarita yashirilmagan — faqat telefonda yigʻilgan.</span></div>
+          <div class="decision"><span class="th">Choʻziluvchan matn va tugmalar</span><span class="de">Sarlavha va savol matni clamp() bilan ekranga qarab kattalashadi (savol 20–26 px). Tugmalar kamida 48 px, xarita katakchalari 44 px; kiritish maydonida shrift 16 px — telefon sahifani oʻzi kattalashtirib yubormaydi.</span></div>
+          <div class="decision"><span class="th">Viewport va xavfsiz hudud</span><span class="de">Har sahifada viewport meta tegi bor; rasmlar konteyneridan chiqmaydi (max-width: 100%), sahifa konteyneri 1200 px dan kengaymaydi. Pastki panel iPhone ekranining pastki chetiga (safe area) toʻgʻrilangan.</span></div>
+        </div>
+      </section>
     </div>
     </div>
     <div class="doc-lang" data-doc-lang="ru" lang="ru" style="display:none">
@@ -162,6 +175,7 @@
       <a href="#dars-7">7 · Взаимодействие</a>
       <a href="#dars-8">8 · Юзабилити-тест</a>
       <a href="#dars-9">9 · Доступность</a>
+      <a href="#dars-10">10 · Адаптивный дизайн</a>
     </nav>
 
     <div style="display:grid;gap:16px">
@@ -274,6 +288,18 @@
           <div class="decision"><span class="th">Уменьшение движения</span><span class="de">Если на телефоне или компьютере включена настройка «уменьшить движение», анимации на сайте почти отключаются — это не отдельный режим, а настройка для всех.</span></div>
         </div>
       </section>
+
+      <section class="card doc-sec" data-sec="dars-10">
+        <span class="chip chip-brand">Урок 10</span>
+        <h2 class="h2" style="margin-top:12px">Адаптивный дизайн</h2>
+        <p class="intro">Сайт тестов один: на телефоне и на компьютере вопросы, таймер и карта одинаковые — меняется только их расположение под экран.</p>
+        <div class="decisions">
+          <div class="decision"><span class="th">Mobile-first</span><span class="de">Страница сначала написана для телефона, а на брейкпоинтах 640, 768 и 1024 px для больших экранов добавляются дополнения. На главной уроки стоят в 1 колонку на телефоне, в 2 — от 640 px, в 3 — от 1024 px.</span></div>
+          <div class="decision"><span class="th">Тест на телефоне и на компьютере</span><span class="de">На телефоне внизу закреплены кнопки «Назад», карта вопросов и «Далее», карта открывается в окне снизу. На экране шире 1024 px нижняя панель исчезает, а справа появляется боковая панель: таймер, карта вопросов и «Завершить тест». Карта не спрятана — на телефоне она лишь свёрнута.</span></div>
+          <div class="decision"><span class="th">Резиновый текст и кнопки</span><span class="de">Заголовки и текст вопроса растут вместе с экраном через clamp() (вопрос 20–26 px). Кнопки не ниже 48 px, ячейки карты — 44 px; в полях ввода шрифт 16 px, чтобы телефон сам не увеличивал страницу.</span></div>
+          <div class="decision"><span class="th">Viewport и безопасная зона</span><span class="de">На каждой странице есть мета-тег viewport; изображения не выходят за контейнер (max-width: 100%), контейнер страницы не шире 1200 px. Нижняя панель учитывает нижний край экрана iPhone (safe area).</span></div>
+        </div>
+      </section>
     </div>
     </div>
     <div class="doc-lang" data-doc-lang="en" lang="en" style="display:none">
@@ -288,6 +314,7 @@
       <a href="#dars-7">7 · Interaction</a>
       <a href="#dars-8">8 · Usability testing</a>
       <a href="#dars-9">9 · Accessibility</a>
+      <a href="#dars-10">10 · Responsive design</a>
     </nav>
 
     <div style="display:grid;gap:16px">
@@ -400,6 +427,18 @@
           <div class="decision"><span class="th">Reduce motion</span><span class="de">If &quot;reduce motion&quot; is turned on in the phone or computer settings, the site&#x27;s animations are almost switched off — not a separate mode, but a setting for everyone.</span></div>
         </div>
       </section>
+
+      <section class="card doc-sec" data-sec="dars-10">
+        <span class="chip chip-brand">Lesson 10</span>
+        <h2 class="h2" style="margin-top:12px">Responsive design</h2>
+        <p class="intro">There is one test site: on a phone and on a computer the questions, timer and map are the same — only their layout changes to fit the screen.</p>
+        <div class="decisions">
+          <div class="decision"><span class="th">Mobile-first</span><span class="de">The page is written for the phone first, and additions for larger screens come in at the 640, 768 and 1024 px breakpoints. On the home page, lessons sit in 1 column on a phone, 2 from 640 px and 3 from 1024 px.</span></div>
+          <div class="decision"><span class="th">The test on phone and computer</span><span class="de">On a phone, the Previous, question map and Next buttons stay fixed at the bottom, and the map opens in a sheet from below. On screens wider than 1024 px the bottom bar disappears and a side panel appears on the right: timer, question map and Finish test. The map is not hidden — on the phone it is only collapsed.</span></div>
+          <div class="decision"><span class="th">Fluid text and buttons</span><span class="de">Headings and question text grow with the screen using clamp() (questions 20–26 px). Buttons are at least 48 px tall, map cells 44 px; input fields use 16 px text so the phone does not zoom the page on its own.</span></div>
+          <div class="decision"><span class="th">Viewport and safe area</span><span class="de">Every page has a viewport meta tag; images never overflow their container (max-width: 100%), and the page container is no wider than 1200 px. The bottom bar respects the bottom edge of the iPhone screen (safe area).</span></div>
+        </div>
+      </section>
     </div>
     </div>
     <div class="doc-lang" data-doc-lang="ja" lang="ja" style="display:none">
@@ -414,6 +453,7 @@
       <a href="#dars-7">7 · インタラクション</a>
       <a href="#dars-8">8 · ユーザビリティテスト</a>
       <a href="#dars-9">9 · アクセシビリティ</a>
+      <a href="#dars-10">10 · レスポンシブデザイン</a>
     </nav>
 
     <div style="display:grid;gap:16px">
@@ -524,6 +564,18 @@
           <div class="decision"><span class="th">スクリーンリーダー</span><span class="de">ボタンや各部分には分かりやすい名前（aria-label）があります。「保存済み」などのメッセージや結果の送信も読み上げられます（aria-live）。正しく入力されていない欄はエラーとして示されます。</span></div>
           <div class="decision"><span class="th">ページの言語</span><span class="de">言語を切り替えるとページの言語も変わります（uz、ru、en、ja）― WebAIMのリストにある「ページの言語が未指定」のエラーはなく、スクリーンリーダーが文章を正しく発音します。</span></div>
           <div class="decision"><span class="th">視差効果を減らす</span><span class="de">スマホやPCで「視差効果を減らす」設定がオンなら、サイトのアニメーションはほぼ止まります ― 別モードではなく、全員のための設定です。</span></div>
+        </div>
+      </section>
+
+      <section class="card doc-sec" data-sec="dars-10">
+        <span class="chip chip-brand">第10回</span>
+        <h2 class="h2" style="margin-top:12px">レスポンシブデザイン</h2>
+        <p class="intro">テストサイトは1つです：スマホでもPCでも、問題・タイマー・マップは同じで、画面に合わせて配置だけが変わります。</p>
+        <div class="decisions">
+          <div class="decision"><span class="th">モバイルファースト</span><span class="de">ページはまずスマホ用に書かれ、640・768・1024 pxのブレークポイントで大きい画面向けの要素が加わります。トップページのレッスンは、スマホで1列、640 pxから2列、1024 pxから3列です。</span></div>
+          <div class="decision"><span class="th">スマホとPCでのテスト</span><span class="de">スマホでは下に「前へ」・問題マップ・「次へ」のボタンが固定され、マップは下から出るシートで開きます。1024 pxより広い画面では下のバーが消え、右にサイドパネルが出ます：タイマー、問題マップ、「テストを終了」。マップは隠されておらず、スマホでは折りたたまれているだけです。</span></div>
+          <div class="decision"><span class="th">伸び縮みする文字とボタン</span><span class="de">見出しと問題文はclamp()で画面に合わせて大きくなります（問題文20〜26 px）。ボタンは高さ48 px以上、マップのマスは44 px、入力欄の文字は16 pxなので、スマホが勝手にページを拡大しません。</span></div>
+          <div class="decision"><span class="th">Viewportとセーフエリア</span><span class="de">すべてのページにviewportメタタグがあります。画像は枠からはみ出さず（max-width: 100%）、ページのコンテナは1200 pxより広がりません。下のバーはiPhone画面の下端（セーフエリア）に合わせてあります。</span></div>
         </div>
       </section>
     </div>

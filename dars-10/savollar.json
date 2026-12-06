@@ -1,0 +1,1232 @@
+{
+  "lesson": 10,
+  "title": {
+    "uz": "Moslashuvchan dizayn (Responsive design)",
+    "ru": "Адаптивный дизайн (Responsive design)",
+    "en": "Responsive design",
+    "ja": "レスポンシブデザイン"
+  },
+  "minutes": 27,
+  "questions": [
+    {
+      "id": 1,
+      "type": "theory",
+      "q": {
+        "uz": "Responsive dizayn nima?",
+        "ru": "Что такое адаптивный (responsive) дизайн?",
+        "en": "What is responsive design?",
+        "ja": "レスポンシブデザインとは何ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Har bir qurilma uchun alohida sayt: kompyuterga sayt.uz, telefonga m.sayt.uz",
+            "ru": "Отдельный сайт для каждого устройства: sayt.uz для компьютера, m.sayt.uz для телефона",
+            "en": "A separate site for each device: sayt.uz for the computer, m.sayt.uz for the phone",
+            "ja": "端末ごとに別のサイトを作ること：PCはsayt.uz、スマホはm.sayt.uz"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Bitta sayt har qanday ekran oʻlchamiga moslashadi, kontent va qulaylik buzilmaydi",
+            "ru": "Один сайт подстраивается под любой размер экрана, контент и удобство не страдают",
+            "en": "One site adapts to any screen size without breaking the content or usability",
+            "ja": "1つのサイトがどの画面サイズにも合わせ、内容も使いやすさも崩れないこと"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Sayt barcha ekranlarda bir xil, qatʼiy kenglikda va bir xil koʻrinishda chiqadi",
+            "ru": "Сайт на всех экранах выводится одинаково, с жёсткой фиксированной шириной",
+            "en": "The site shows the same way on every screen, with a strict fixed width",
+            "ja": "どの画面でも、固定された同じ幅・同じ見た目でサイトを表示すること"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Telefonda joy kam boʻlgani uchun kontentning bir qismini yashirib koʻrsatish",
+            "ru": "Из-за нехватки места на телефоне часть контента скрывается",
+            "en": "Hiding part of the content on the phone because there is little space",
+            "ja": "スマホは場所が少ないので、コンテンツの一部を隠して表示すること"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Responsive dizayn — bitta sayt har qanday ekran oʻlchamiga moslashadi. Matn, rasm va tugmalar ekranga qarab joylashadi, lekin kontent va foydalanish qulayligi buzilmaydi.",
+        "ru": "Responsive-дизайн — один сайт подстраивается под любой размер экрана. Текст, изображения и кнопки располагаются в зависимости от экрана, но контент и удобство использования не страдают.",
+        "en": "Responsive design means one site adapts to any screen size. Text, images and buttons arrange themselves for the screen, but the content and usability stay intact.",
+        "ja": "レスポンシブデザインとは、1つのサイトがどの画面サイズにも合わせることです。文字・画像・ボタンは画面に合わせて配置されますが、内容と使いやすさは崩れません。"
+      },
+      "others": {
+        "uz": "A — bu 2007–2010-yillardagi «alohida mobil sayt»: ikki sayt, ikki barobar ish. C — bu 1990-yillar oxiridagi qatʼiy kenglik. D — kontentni yashirish xato, uni yigʻib qoʻyish kerak.",
+        "ru": "A — это «отдельная мобильная версия» 2007–2010 годов: два сайта, двойная работа. C — это фиксированная ширина конца 1990-х. D — скрывать контент неправильно, его нужно сворачивать.",
+        "en": "A — this is the \"separate mobile site\" of 2007–2010: two sites, double the work. C — this is the fixed width of the late 1990s. D — hiding content is wrong; it should be collapsed instead.",
+        "ja": "A：2007〜2010年の「別のモバイルサイト」で、サイト2つ・作業2倍です。C：1990年代後半の固定幅です。D：コンテンツを隠すのは誤りで、折りたたむべきです。"
+      }
+    },
+    {
+      "id": 2,
+      "type": "theory",
+      "q": {
+        "uz": "Darsdagi suv misolida («Be water, my friend») suv va idish nimani bildiradi?",
+        "ru": "Что означают вода и сосуд в примере урока («Be water, my friend»)?",
+        "en": "In the lesson's water example (\"Be water, my friend\"), what do the water and the container stand for?",
+        "ja": "授業の水の例（「Be water, my friend」）で、水と器は何を表していますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Suv — ekran, idish esa sahifadagi kontent",
+            "ru": "Вода — экран, а сосуд — контент страницы",
+            "en": "The water is the screen, the container is the page content",
+            "ja": "水は画面、器はページのコンテンツ"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Suv — setka (grid), idish esa breakpoint",
+            "ru": "Вода — сетка (grid), а сосуд — брейкпоинт",
+            "en": "The water is the grid, the container is the breakpoint",
+            "ja": "水はグリッド、器はブレークポイント"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Suv — foydalanuvchi, idish esa uning qurilmasi",
+            "ru": "Вода — пользователь, а сосуд — его устройство",
+            "en": "The water is the user, the container is their device",
+            "ja": "水はユーザー、器はその人の端末"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Suv — kontent, idish esa u joylashadigan ekran",
+            "ru": "Вода — контент, а сосуд — экран, где он располагается",
+            "en": "The water is the content, the container is the screen it sits on",
+            "ja": "水はコンテンツ、器はそれが入る画面"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Suv idish shaklini oladi, lekin kamaymaydi ham, koʻpaymaydi ham. Kontent ham shunday: telefonda ham, kompyuterda ham bir xil, faqat ekran shakliga qarab joylashadi. Shuning uchun inglizchada «fluid» (suyuq) layout deyiladi.",
+        "ru": "Вода принимает форму сосуда, но её не становится ни меньше, ни больше. Так и контент: на телефоне и на компьютере он одинаков, меняется лишь расположение по форме экрана. Поэтому по-английски говорят «fluid» (жидкий) layout.",
+        "en": "Water takes the shape of its container, but there is neither less nor more of it. Content works the same way: it is the same on the phone and the computer, only its arrangement follows the shape of the screen. That is why English calls it a \"fluid\" layout.",
+        "ja": "水は器の形になりますが、減りも増えもしません。コンテンツも同じで、スマホでもPCでも内容は同じ、画面の形に合わせて配置だけが変わります。だから英語で「fluid（流動的な）」レイアウトと言います。"
+      },
+      "others": {
+        "uz": "A — rollar teskari: oʻzgaradigan narsa ekran emas, kontentning joylashuvi. B — setka va breakpoint suvning qanday oqishini belgilaydigan vositalar. C — misol odam haqida emas, kontent haqida.",
+        "ru": "A — роли перепутаны: меняется не экран, а расположение контента. B — сетка и брейкпоинт лишь определяют, как «течёт» вода. C — пример не о человеке, а о контенте.",
+        "en": "A — the roles are reversed: what changes is not the screen but how the content is arranged. B — the grid and breakpoint are tools that decide how the water flows. C — the example is about content, not about people.",
+        "ja": "A：役割が逆です。変わるのは画面ではなくコンテンツの配置です。B：グリッドとブレークポイントは水の流れ方を決める道具です。C：この例は人ではなくコンテンツの話です。"
+      }
+    },
+    {
+      "id": 3,
+      "type": "theory",
+      "q": {
+        "uz": "Responsive va adaptive dizaynning farqi nima?",
+        "ru": "Чем отличаются responsive- и adaptive-дизайн?",
+        "en": "What is the difference between responsive and adaptive design?",
+        "ja": "レスポンシブとアダプティブの違いは何ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Responsive har qanday kenglikka «oqadi», adaptive bir nechta tayyor joylashuvdan birini tanlaydi",
+            "ru": "Responsive «перетекает» под любую ширину, adaptive выбирает один из нескольких готовых макетов",
+            "en": "Responsive \"flows\" to any width; adaptive picks one of several ready-made layouts",
+            "ja": "レスポンシブはどの幅にも「流れ」、アダプティブは用意した数種類のレイアウトから1つを選ぶ"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Adaptive har qanday kenglikka «oqadi», responsive bir nechta tayyor joylashuvdan birini tanlaydi",
+            "ru": "Adaptive «перетекает» под любую ширину, responsive выбирает один из нескольких готовых макетов",
+            "en": "Adaptive \"flows\" to any width; responsive picks one of several ready-made layouts",
+            "ja": "アダプティブはどの幅にも「流れ」、レスポンシブは用意した数種類のレイアウトから1つを選ぶ"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Responsive faqat telefon uchun ishlaydi, adaptive esa faqat kompyuter uchun ishlaydi",
+            "ru": "Responsive работает только на телефоне, а adaptive — только на компьютере",
+            "en": "Responsive works only on phones, while adaptive works only on computers",
+            "ja": "レスポンシブはスマホだけで動き、アダプティブはPCだけで動く"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Farqi yoʻq: bu bitta yondashuvning ikki xil nomi, ikkalasi bir xil ishlaydi",
+            "ru": "Разницы нет: это два названия одного подхода, оба работают одинаково",
+            "en": "There is no difference: they are two names for one approach that works the same",
+            "ja": "違いはない：同じやり方の2つの呼び名で、どちらも同じように動く"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Responsive — suv kabi: har bir pikselga moslashadi. Adaptive — kiyim oʻlchami kabi (S, M, L): masalan 900 px da M koʻrinadi, chetlarda boʻsh joy qoladi. Amalda ikkalasi aralash: breakpointʼda joylashuv almashadi, oraliqda oqadi.",
+        "ru": "Responsive — как вода: подстраивается под каждый пиксель. Adaptive — как размер одежды (S, M, L): например, при 900 px показывается M, по краям остаётся пустое место. На практике оба смешаны: на брейкпоинте макет меняется, между ними — перетекает.",
+        "en": "Responsive is like water: it adapts to every pixel. Adaptive is like clothing sizes (S, M, L): at 900 px, for example, M is shown and empty space is left at the edges. In practice the two are mixed: the layout switches at a breakpoint and flows in between.",
+        "ja": "レスポンシブは水のように1ピクセルごとに合わせます。アダプティブは服のサイズ（S・M・L）のようで、例えば900 pxではMが表示され、端に空白が残ります。実際には両方を組み合わせ、ブレークポイントで配置が切り替わり、その間は流れます。"
+      },
+      "others": {
+        "uz": "B — taʼriflar teskari. C — ikkalasi ham har xil ekranga moslashadi, farqi qanday moslashishida. D — 900 px misolida farq aniq koʻrinadi: responsive toʻldiradi, adaptive boʻsh joy qoldiradi.",
+        "ru": "B — определения перепутаны. C — оба подстраиваются под разные экраны, разница в том, как именно. D — на примере 900 px разница видна: responsive заполняет, adaptive оставляет пустоту.",
+        "en": "B — the definitions are swapped. C — both adapt to different screens; the difference is how. D — the 900 px example shows the difference: responsive fills the space, adaptive leaves gaps.",
+        "ja": "B：定義が逆です。C：どちらも様々な画面に合わせます。違いは合わせ方です。D：900 pxの例で違いがはっきり分かります。レスポンシブは埋め、アダプティブは空白を残します。"
+      }
+    },
+    {
+      "id": 4,
+      "type": "theory",
+      "q": {
+        "uz": "2010-yilda kim «Responsive Web Design» atamasini olib keldi va gʻoyasi nima edi?",
+        "ru": "Кто в 2010 году ввёл термин «Responsive Web Design» и в чём была идея?",
+        "en": "Who introduced the term \"Responsive Web Design\" in 2010, and what was the idea?",
+        "ja": "2010年に「Responsive Web Design」という言葉を広めたのは誰で、その考えは何でしたか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Apple — iPhone bilan internetni choʻntakka sigʻdirish",
+            "ru": "Apple — с iPhone интернет поместился в карман",
+            "en": "Apple — the iPhone put the internet in your pocket",
+            "ja": "Apple ― iPhoneでインターネットをポケットに入れた"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Google — saytni telefon versiyasiga qarab baholash",
+            "ru": "Google — оценивать сайт по его мобильной версии",
+            "en": "Google — judging a site by its phone version",
+            "ja": "Google ― サイトをスマホ版で評価する"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Ethan Marcotte — bitta sayt har qanday ekranga moslashadi",
+            "ru": "Итан Маркотт — один сайт подстраивается под любой экран",
+            "en": "Ethan Marcotte — one site adapts to any screen",
+            "ja": "イーサン・マーコット ― 1つのサイトがどの画面にも合わせる"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Ethan Marcotte — har qurilma uchun alohida mobil sayt",
+            "ru": "Итан Маркотт — отдельный мобильный сайт для каждого устройства",
+            "en": "Ethan Marcotte — a separate mobile site for each device",
+            "ja": "イーサン・マーコット ― 端末ごとに別のモバイルサイトを作る"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Ethan Marcotte 2010-yilda maqolasida atamani olib keldi: bitta sayt har ekranga moslashadi. U uchta komponentni nomlagan: fluid grid, flexible images, media query.",
+        "ru": "Итан Маркотт в 2010 году ввёл этот термин в своей статье: один сайт подстраивается под каждый экран. Он назвал три компонента: fluid grid, flexible images, media query.",
+        "en": "Ethan Marcotte introduced the term in his 2010 article: one site adapts to every screen. He named three components: fluid grid, flexible images, media query.",
+        "ja": "イーサン・マーコットは2010年の記事でこの言葉を広めました：1つのサイトがすべての画面に合わせる。彼は3つの要素を挙げました：fluid grid、flexible images、media query。"
+      },
+      "others": {
+        "uz": "A — 2007-yil, iPhone: muammo boshlangan joy, yechim emas. B — bu 2016–2024-yillar (mobile-first indeksatsiya). D — alohida mobil sayt Marcotteʼdan oldingi eski yechim edi.",
+        "ru": "A — 2007 год, iPhone: здесь проблема началась, а не решилась. B — это 2016–2024 годы (mobile-first индексация). D — отдельный мобильный сайт был старым решением до Маркотта.",
+        "en": "A — 2007, the iPhone: where the problem started, not the solution. B — this is 2016–2024 (mobile-first indexing). D — a separate mobile site was the old solution before Marcotte.",
+        "ja": "A：2007年のiPhoneは問題の始まりで、解決策ではありません。B：2016〜2024年のこと（モバイルファーストインデックス）です。D：別のモバイルサイトはマーコット以前の古い解決策でした。"
+      }
+    },
+    {
+      "id": 5,
+      "type": "theory",
+      "q": {
+        "uz": "Evolyutsiya rasmiga koʻra, 2024-yil 5-iyuldan Google telefonda ochilmaydigan sayt bilan nima qiladi?",
+        "ru": "Что, согласно картинке об эволюции, Google делает с 5 июля 2024 года с сайтом, который не открывается на телефоне?",
+        "en": "According to the evolution picture, what does Google do from 5 July 2024 with a site that does not open on a phone?",
+        "ja": "進化の図によると、2024年7月5日からGoogleはスマホで開けないサイトをどうしますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Uni qidiruv natijalarida biroz pastroqqa tushiradi",
+            "ru": "Немного понижает его в результатах поиска",
+            "en": "Moves it slightly lower in the search results",
+            "ja": "検索結果で少し下の順位に下げる"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Uni faqat kompyuterdagi qidiruvda koʻrsatadi",
+            "ru": "Показывает его только в поиске на компьютере",
+            "en": "Shows it only in search on a computer",
+            "ja": "PCでの検索にだけ表示する"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Uni qidiruv natijalarida umuman chiqarmaydi",
+            "ru": "Совсем не показывает его в результатах поиска",
+            "en": "Does not show it in the search results at all",
+            "ja": "検索結果にまったく表示しない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Sayt egasiga tuzatish haqida ogohlantirish yuboradi",
+            "ru": "Отправляет владельцу сайта предупреждение",
+            "en": "Sends the site owner a warning to fix it",
+            "ja": "サイトの持ち主に修正の警告を送る"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Google saytni telefon versiyasiga qarab baholaydi va 2024-yil 5-iyuldan telefonda ochilmaydigan sayt qidiruvda chiqmaydi. Shuning uchun xulosa: «Bugun sayt telefonda ishlamasa, uni na foydalanuvchi, na Google topadi».",
+        "ru": "Google оценивает сайт по мобильной версии, и с 5 июля 2024 года сайт, который не открывается на телефоне, в поиске не появляется. Отсюда вывод: «Если сегодня сайт не работает на телефоне, его не найдёт ни пользователь, ни Google».",
+        "en": "Google judges a site by its phone version, and from 5 July 2024 a site that does not open on a phone does not appear in search. Hence the conclusion: \"If a site does not work on a phone today, neither users nor Google will find it.\"",
+        "ja": "Googleはサイトをスマホ版で評価し、2024年7月5日からスマホで開けないサイトは検索に表示されません。だから結論は「今日、スマホで動かないサイトは、ユーザーにもGoogleにも見つけてもらえない」です。"
+      },
+      "others": {
+        "uz": "A — gap pastga tushish emas, umuman chiqmaslik haqida. B — Google ikki xil indeks yuritmaydi, telefon versiyasiga qaraydi. D — rasmda bunday narsa yoʻq.",
+        "ru": "A — речь не о понижении, а о полном исчезновении. B — Google не ведёт два индекса, он смотрит на мобильную версию. D — такого на картинке нет.",
+        "en": "A — it is not about ranking lower but about not appearing at all. B — Google does not keep two indexes; it looks at the phone version. D — the picture says nothing like this.",
+        "ja": "A：順位が下がるのではなく、まったく表示されないという話です。B：Googleはインデックスを2つ持たず、スマホ版を見ます。D：図にそのような内容はありません。"
+      }
+    },
+    {
+      "id": 6,
+      "type": "theory",
+      "q": {
+        "uz": "Responsive dizaynning 3 asosiy komponenti qaysilar?",
+        "ru": "Какие 3 основных компонента responsive-дизайна?",
+        "en": "What are the 3 core components of responsive design?",
+        "ja": "レスポンシブデザインの3つの主な要素はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Fluid grid, flexible images, media query",
+            "ru": "Fluid grid, flexible images, media query",
+            "en": "Fluid grid, flexible images, media query",
+            "ja": "Fluid grid、flexible images、media query"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Fluid grid, breakpoint, viewport meta tegi",
+            "ru": "Fluid grid, брейкпоинт, мета-тег viewport",
+            "en": "Fluid grid, breakpoint, viewport meta tag",
+            "ja": "Fluid grid、ブレークポイント、viewportメタタグ"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Mobile-first, media query, max width",
+            "ru": "Mobile-first, media query, max width",
+            "en": "Mobile-first, media query, max width",
+            "ja": "モバイルファースト、media query、max width"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Auto layout, constraints, layout grid",
+            "ru": "Auto layout, constraints, layout grid",
+            "en": "Auto layout, constraints, layout grid",
+            "ja": "Auto layout、constraints、layout grid"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Marcotte nomlagan 3 komponent: choʻziluvchan setka (fluid grid), moslashuvchan rasm (flexible images) va ekranga qarab qoida (media query). Xulosa: «Setka choʻziladi + rasm moslashadi + qoida joylashtiradi = responsive».",
+        "ru": "Три компонента по Маркотту: резиновая сетка (fluid grid), гибкие изображения (flexible images) и правило по размеру экрана (media query). Итог: «Сетка тянется + изображение подстраивается + правило располагает = responsive».",
+        "en": "Marcotte's three components: a stretchy grid (fluid grid), adaptable images (flexible images) and a rule based on the screen (media query). Summary: \"The grid stretches + the image adapts + the rule arranges = responsive.\"",
+        "ja": "マーコットが挙げた3要素：伸び縮みするグリッド（fluid grid）、合わせて変わる画像（flexible images）、画面に応じたルール（media query）。まとめ：「グリッドが伸びる＋画像が合わせる＋ルールが配置する＝レスポンシブ」。"
+      },
+      "others": {
+        "uz": "B — breakpoint media queryʼning bir qismi, viewport esa dasturchiga eslatma. C — mobile-first va max width — yondashuv va tipografiya qoidasi. D — bular Figma vositalari, komponentlar emas.",
+        "ru": "B — брейкпоинт — часть media query, а viewport — подсказка разработчику. C — mobile-first и max width — это подход и правило типографики. D — это инструменты Figma, а не компоненты.",
+        "en": "B — a breakpoint is part of a media query, and viewport is a note for the developer. C — mobile-first and max width are an approach and a typography rule. D — these are Figma tools, not components.",
+        "ja": "B：ブレークポイントはmedia queryの一部で、viewportは開発者へのメモです。C：モバイルファーストとmax widthは、考え方とタイポグラフィのルールです。D：これらはFigmaの機能で、要素ではありません。"
+      }
+    },
+    {
+      "id": 7,
+      "type": "theory",
+      "q": {
+        "uz": "Figmaʼda «fluid grid» gʻoyasini qanday chizamiz?",
+        "ru": "Как в Figma нарисовать идею «fluid grid»?",
+        "en": "How do we draw the \"fluid grid\" idea in Figma?",
+        "ja": "Figmaで「fluid grid」の考えをどう描きますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Layout grid turi Center, ustunlarga qatʼiy kenglik (Fixed width) beriladi",
+            "ru": "Тип layout grid — Center, колонкам задаётся фиксированная ширина (Fixed width)",
+            "en": "Layout grid type Center, the columns are given a fixed width (Fixed width)",
+            "ja": "Layout gridの種類はCenter、列に固定幅（Fixed width）を設定する"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Har bir ustunga piksel bilan aniq, oʻzgarmas kenglik yozib qoʻyiladi",
+            "ru": "Каждой колонке вручную задаётся точная неизменная ширина в пикселях",
+            "en": "Each column is manually given an exact, unchanging width in pixels",
+            "ja": "各列に、ピクセルで正確な変わらない幅を手で書き込む"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Rasmga «lock aspect ratio», kartalarga «Hug contents» beriladi",
+            "ru": "Изображению — «lock aspect ratio», карточкам — «Hug contents»",
+            "en": "The image gets \"lock aspect ratio\", the cards get \"Hug contents\"",
+            "ja": "画像に「lock aspect ratio」、カードに「Hug contents」を設定する"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Layout grid turi Stretch, auto layoutʼda kartalarga «Fill container»",
+            "ru": "Тип layout grid — Stretch, в auto layout карточкам — «Fill container»",
+            "en": "Layout grid type Stretch, and cards in auto layout get \"Fill container\"",
+            "ja": "Layout gridの種類はStretch、auto layoutでカードに「Fill container」"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Fluid gridʼda ustunlar piksel emas, foizda: ekran bilan birga choʻziladi. Figmaʼda bu — Stretch turidagi layout grid va auto layoutʼda Fill container. One stepʼda reja kartalari ekran kengligini toʻldiradi.",
+        "ru": "В fluid grid колонки задаются не в пикселях, а в процентах: тянутся вместе с экраном. В Figma это layout grid типа Stretch и Fill container в auto layout. В One step карточки планов заполняют ширину экрана.",
+        "en": "In a fluid grid, columns are in percentages, not pixels: they stretch with the screen. In Figma this is a Stretch layout grid and Fill container in auto layout. In One step, the plan cards fill the width of the screen.",
+        "ja": "Fluid gridでは列はピクセルではなく割合で、画面と一緒に伸びます。Figmaでは種類Stretchのlayout gridと、auto layoutのFill containerです。One stepではプランのカードが画面の幅いっぱいに広がります。"
+      },
+      "others": {
+        "uz": "A va B — qatʼiy kenglik choʻzilmaydi, bu fluid gridʼning teskarisi. C — lock aspect ratio flexible imagesʼga tegishli, Hug contents esa kartani kontentga qarab qisqartiradi.",
+        "ru": "A и B — фиксированная ширина не тянется, это противоположность fluid grid. C — lock aspect ratio относится к flexible images, а Hug contents сжимает карточку по контенту.",
+        "en": "A and B — a fixed width does not stretch; it is the opposite of a fluid grid. C — lock aspect ratio belongs to flexible images, and Hug contents shrinks the card to its content.",
+        "ja": "AとB：固定幅は伸びないので、fluid gridの逆です。C：lock aspect ratioはflexible imagesのもので、Hug contentsはカードを中身に合わせて縮めます。"
+      }
+    },
+    {
+      "id": 8,
+      "type": "theory",
+      "q": {
+        "uz": "Sahifada viewport meta tegi boʻlmasa, telefonda nima boʻladi?",
+        "ru": "Что будет на телефоне, если на странице нет мета-тега viewport?",
+        "en": "What happens on a phone if the page has no viewport meta tag?",
+        "ja": "ページにviewportメタタグがないと、スマホでは何が起きますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Sayt telefonda umuman ochilmaydi va xato chiqadi",
+            "ru": "Сайт на телефоне вообще не откроется и покажет ошибку",
+            "en": "The site does not open on the phone at all and shows an error",
+            "ja": "サイトがスマホでまったく開かず、エラーが出る"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Telefon saytni katta kompyuter ekrani deb kichraytiradi",
+            "ru": "Телефон примет сайт за большой экран компьютера и уменьшит его",
+            "en": "The phone treats the site as a large computer screen and shrinks it",
+            "ja": "スマホがサイトをPCの大画面とみなし、縮小して表示する"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Faqat rasmlar choʻziladi, matn esa toʻgʻri chiqadi",
+            "ru": "Растянутся только изображения, а текст выведется правильно",
+            "en": "Only the images get stretched, while the text shows correctly",
+            "ja": "画像だけが引き伸ばされ、文字は正しく表示される"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Sayt toʻgʻri oʻlchamda, lekin gorizontal scroll chiqadi",
+            "ru": "Размер сайта будет правильным, но появится горизонтальный скролл",
+            "en": "The site has the right size, but a horizontal scroll appears",
+            "ja": "サイズは正しいが、横スクロールが出てしまう"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "«width=device-width, initial-scale=1» qatori boʻlmasa, telefon saytni katta kompyuter ekrani deb hisoblab, kichraytirib koʻrsatadi. Shuning uchun chiroyli mobil dizayn ham bu qatorsiz ishlamaydi — buni dizayner ham bilishi kerak.",
+        "ru": "Без строки «width=device-width, initial-scale=1» телефон считает сайт большим экраном компьютера и показывает его уменьшенным. Поэтому даже красивый мобильный дизайн без этой строки не работает — это должен знать и дизайнер.",
+        "en": "Without the line \"width=device-width, initial-scale=1\", the phone treats the site as a large computer screen and shows it shrunk. So even a beautiful mobile design does not work without this line — the designer should know it too.",
+        "ja": "「width=device-width, initial-scale=1」の行がないと、スマホはサイトをPCの大画面とみなし、縮小して表示します。だから美しいモバイルデザインもこの行なしでは動きません。デザイナーも知っておくべきです。"
+      },
+      "others": {
+        "uz": "A — sayt ochiladi, faqat mayda boʻlib. C — kichrayish butun sahifaga tegishli. D — oʻlcham toʻgʻri emas: sahifa butunlay kichrayib ketadi.",
+        "ru": "A — сайт откроется, просто мелким. C — уменьшается вся страница. D — размер неправильный: страница целиком уменьшается.",
+        "en": "A — the site opens, just tiny. C — the whole page shrinks. D — the size is not right: the whole page is shrunk.",
+        "ja": "A：サイトは開きます。ただ小さく表示されます。C：縮むのはページ全体です。D：サイズは正しくありません。ページ全体が縮みます。"
+      }
+    },
+    {
+      "id": 9,
+      "type": "theory",
+      "q": {
+        "uz": "Breakpointʼni qayerga qoʻyish kerak?",
+        "ru": "Где нужно ставить брейкпоинт?",
+        "en": "Where should a breakpoint go?",
+        "ja": "ブレークポイントはどこに置くべきですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Kontent buzila boshlagan joyga: qator juda uzun, kartalar choʻzilgan",
+            "ru": "Там, где контент начинает ломаться: строка слишком длинная, карточки растянуты",
+            "en": "Where the content starts to break: lines too long, cards stretched",
+            "ja": "コンテンツが崩れ始める所：行が長すぎる、カードが伸びすぎる"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Eng mashhur telefon modelining aniq kengligiga, masalan iPhoneʼga",
+            "ru": "На точной ширине самой популярной модели телефона, например iPhone",
+            "en": "At the exact width of the most popular phone model, e.g. the iPhone",
+            "ja": "一番人気のスマホ機種、例えばiPhoneの正確な幅に合わせる"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Har 100 px oraliqda bittadan, toʻliq qamrab olish uchun",
+            "ru": "Через каждые 100 px, чтобы охватить все ширины полностью",
+            "en": "Every 100 px, so that every width is fully covered",
+            "ja": "すべての幅を網羅するように、100 pxごとに1つずつ置く"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Faqat 768 va 1024 px ga, boshqa kenglikka hech qachon",
+            "ru": "Только на 768 и 1024 px и больше никогда ни на какой ширине",
+            "en": "Only at 768 and 1024 px, and never at any other width",
+            "ja": "768 pxと1024 pxだけに置き、ほかの幅には決して置かない"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Breakpoint — joylashuv oʻzgaradigan ekran kengligi. U qurilma nomiga emas, kontentga qarab qoʻyiladi: Figmaʼda frameʼni eng tordan sekin kengaytirasiz, dizayn «yomon» koʻrina boshlagan joy — breakpoint.",
+        "ru": "Брейкпоинт — ширина экрана, на которой меняется макет. Его ставят не по названию устройства, а по контенту: в Figma медленно расширяете фрейм с самого узкого, и там, где дизайн начинает выглядеть «плохо», — брейкпоинт.",
+        "en": "A breakpoint is the screen width at which the layout changes. It is set by the content, not by device names: in Figma, slowly widen the frame from the narrowest, and where the design starts to look \"bad\" — that is the breakpoint.",
+        "ja": "ブレークポイントとは、配置が変わる画面幅のことです。端末名ではなくコンテンツに合わせて置きます：Figmaでフレームを一番狭い幅からゆっくり広げ、デザインが「悪く」見え始めた所がブレークポイントです。"
+      },
+      "others": {
+        "uz": "B — qurilmalar har yili yangisi chiqadi (360, 375, 390, 393, 412, 430…), roʻyxat tugamaydi. C — ortiqcha breakpoint keraksiz ish. D — 768 va 1024 qoida emas, faqat boshlash uchun moʻljal.",
+        "ru": "B — устройства выходят каждый год (360, 375, 390, 393, 412, 430…), список бесконечен. C — лишние брейкпоинты — лишняя работа. D — 768 и 1024 не правило, а лишь ориентир для начала.",
+        "en": "B — new devices come out every year (360, 375, 390, 393, 412, 430…); the list never ends. C — extra breakpoints are needless work. D — 768 and 1024 are not rules, only starting points.",
+        "ja": "B：端末は毎年新しく出ます（360、375、390、393、412、430…）。リストは終わりません。C：余計なブレークポイントは無駄な作業です。D：768と1024はルールではなく、始めるための目安にすぎません。"
+      }
+    },
+    {
+      "id": 10,
+      "type": "theory",
+      "q": {
+        "uz": "«Boshlash uchun odatiy kengliklar» rasmiga koʻra qaysi juftlik toʻgʻri?",
+        "ru": "Какая пара верна согласно картинке «Обычные ширины для начала»?",
+        "en": "According to the \"Common widths to start with\" picture, which pair is correct?",
+        "ja": "「始めるときのよくある幅」の図によると、正しい組み合わせはどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "360–430 px — telefon, setkada 12 ustun",
+            "ru": "360–430 px — телефон, в сетке 12 колонок",
+            "en": "360–430 px — phone, 12 columns in the grid",
+            "ja": "360〜430 px ― スマホ、グリッドは12列"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "1024 px — kompyuter, setkada 8 ustun",
+            "ru": "1024 px — компьютер, в сетке 8 колонок",
+            "en": "1024 px — computer, 8 columns in the grid",
+            "ja": "1024 px ― PC、グリッドは8列"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "768 px — planshet (tik), setkada 8 ustun",
+            "ru": "768 px — планшет (вертикально), 8 колонок",
+            "en": "768 px — tablet (portrait), 8 columns",
+            "ja": "768 px ― タブレット（縦）、8列"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "1280–1440 px — planshet (yotiq), 4 ustun",
+            "ru": "1280–1440 px — планшет (горизонтально), 4 колонки",
+            "en": "1280–1440 px — tablet (landscape), 4 columns",
+            "ja": "1280〜1440 px ― タブレット（横）、4列"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Moʻljallar: 360–430 px telefon — 4 ustun, 768 px planshet (tik) — 8 ustun, 1024 px planshet (yotiq) yoki kichik noutbuk — 12 ustun, 1280–1440 px kompyuter — 12 ustun.",
+        "ru": "Ориентиры: 360–430 px телефон — 4 колонки, 768 px планшет (вертикально) — 8 колонок, 1024 px планшет (горизонтально) или небольшой ноутбук — 12 колонок, 1280–1440 px компьютер — 12 колонок.",
+        "en": "Starting points: 360–430 px phone — 4 columns, 768 px tablet (portrait) — 8 columns, 1024 px tablet (landscape) or small laptop — 12 columns, 1280–1440 px computer — 12 columns.",
+        "ja": "目安：360〜430 pxのスマホは4列、768 pxのタブレット（縦）は8列、1024 pxのタブレット（横）や小さいノートPCは12列、1280〜1440 pxのPCは12列です。"
+      },
+      "others": {
+        "uz": "A — telefonda 4 ustun. B — 1024 px yotiq planshet yoki kichik noutbuk, 12 ustun. D — 1280–1440 px kompyuter, 12 ustun.",
+        "ru": "A — на телефоне 4 колонки. B — 1024 px — горизонтальный планшет или небольшой ноутбук, 12 колонок. D — 1280–1440 px — компьютер, 12 колонок.",
+        "en": "A — a phone has 4 columns. B — 1024 px is a landscape tablet or small laptop, 12 columns. D — 1280–1440 px is a computer, 12 columns.",
+        "ja": "A：スマホは4列です。B：1024 pxは横向きのタブレットか小さいノートPCで、12列です。D：1280〜1440 pxはPCで、12列です。"
+      }
+    },
+    {
+      "id": 11,
+      "type": "theory",
+      "q": {
+        "uz": "Nega dizaynni eng kichik ekrandan boshlaymiz (mobile-first)?",
+        "ru": "Почему дизайн начинают с самого маленького экрана (mobile-first)?",
+        "en": "Why do we start the design from the smallest screen (mobile-first)?",
+        "ja": "なぜデザインを一番小さい画面から始めるのですか（モバイルファースト）？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Telefon uchun chizish tezroq, shuning uchun loyiha arzonroq boʻladi",
+            "ru": "Рисовать для телефона быстрее, поэтому проект обходится дешевле",
+            "en": "Drawing for the phone is faster, so the project costs less",
+            "ja": "スマホ用に描く方が速いので、プロジェクトが安く済むから"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Telefonda joy kam — eng muhimini tanlaysiz, keyin qoʻshish oson",
+            "ru": "На телефоне мало места — выбираешь главное, а потом добавлять легко",
+            "en": "The phone has little space — you pick what matters, then adding is easy",
+            "ja": "スマホは場所が少なく大事なものを選ぶので、後から足すのが簡単だから"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Kompyuterda kontent telefondagidan kamroq boʻlishi kerak boʻladi",
+            "ru": "На компьютере контента должно быть меньше, чем на телефоне",
+            "en": "A computer should show less content than the phone does",
+            "ja": "PCではスマホよりコンテンツを少なくしなければならないから"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Google faqat telefonni koʻradi, kompyuter versiyasi keraksiz",
+            "ru": "Google смотрит только на телефон, версия для компьютера не нужна",
+            "en": "Google only looks at the phone, so the computer version is unneeded",
+            "ja": "Googleはスマホしか見ないので、PC版はいらないから"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Katta ekranda hamma narsa sigʻadi, tanlash shart emas. Telefonda joy kam — majburan eng muhimini tanlaysiz. Kattaga oʻtganda boʻsh joyga qoʻshish oson, kichikka oʻtganda olib tashlash qiyin va ogʻriqli.",
+        "ru": "На большом экране помещается всё, выбирать не нужно. На телефоне места мало — приходится выбирать самое важное. При переходе к большому экрану добавлять в свободное место легко, а при переходе к маленькому убирать трудно и болезненно.",
+        "en": "On a big screen everything fits, so there is no need to choose. On a phone space is tight — you are forced to pick what matters most. Going bigger, adding to the free space is easy; going smaller, removing things is hard and painful.",
+        "ja": "大きい画面にはすべて収まるので、選ぶ必要がありません。スマホは場所が少なく、一番大事なものを選ばざるを得ません。大きい画面へ行くときは空きに足すのが簡単ですが、小さい画面へ行くときに削るのは難しくてつらいものです。"
+      },
+      "others": {
+        "uz": "A — sabab tezlik emas, muhimini tanlash. C — kontent bitta, kompyuterda qoʻshiladi, kamaymaydi. D — bu mobile-only, mobile-first emas.",
+        "ru": "A — причина не в скорости, а в выборе главного. C — контент один, на компьютере он добавляется, а не уменьшается. D — это mobile-only, а не mobile-first.",
+        "en": "A — the reason is not speed but choosing what matters. C — the content is the same; on a computer things are added, not reduced. D — that is mobile-only, not mobile-first.",
+        "ja": "A：理由は速さではなく、大事なものを選ぶことです。C：コンテンツは1つで、PCでは増やすのであって減らしません。D：それはモバイルオンリーで、モバイルファーストではありません。"
+      }
+    },
+    {
+      "id": 12,
+      "type": "theory",
+      "q": {
+        "uz": "«Mobile-first — mobile-only emas» degani nima?",
+        "ru": "Что значит «Mobile-first — не mobile-only»?",
+        "en": "What does \"Mobile-first is not mobile-only\" mean?",
+        "ja": "「モバイルファーストはモバイルオンリーではない」とはどういう意味ですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Avval kompyuter uchun chizib, keyin telefonga kichraytirish kerak",
+            "ru": "Сначала нарисовать для компьютера, потом уменьшить для телефона",
+            "en": "First draw for the computer, then shrink it down for the phone",
+            "ja": "まずPC用に描き、それからスマホ用に縮めるべきだということ"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Faqat telefon versiyasini chizish yetarli, qolganini brauzer qiladi",
+            "ru": "Достаточно нарисовать только мобильную версию, остальное сделает браузер",
+            "en": "Drawing only the phone version is enough; the browser does the rest",
+            "ja": "スマホ版だけ描けば十分で、残りはブラウザがしてくれるということ"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Kompyuterda telefon ustunini oʻrtaga qoʻyish yetarli boʻladi",
+            "ru": "На компьютере достаточно поставить колонку телефона по центру",
+            "en": "On a computer it is enough to place the phone column in the center",
+            "ja": "PCではスマホの列を中央に置くだけで十分だということ"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Kompyuter dizayni telefonning choʻzilgani emas, katta joydan foydalanadi",
+            "ru": "Дизайн для компьютера — не растянутый телефон, он использует место",
+            "en": "The computer design is not a stretched phone; it uses the extra space",
+            "ja": "PCのデザインはスマホを引き伸ばしたものではなく、広さを活かすということ"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Telefondan boshlaymiz, lekin u bilan toʻxtamaymiz: planshetda reja kartalari 2 ustunda qoʻshiladi, kompyuterda yon panelda butun rejaning roʻyxati chiqadi.",
+        "ru": "Начинаем с телефона, но не останавливаемся на нём: на планшете добавляются карточки планов в 2 колонки, на компьютере в боковой панели появляется список всего плана.",
+        "en": "We start with the phone but do not stop there: on the tablet, plan cards are added in 2 columns; on the computer, the full plan list appears in a side panel.",
+        "ja": "スマホから始めますが、そこで止まりません：タブレットではプランのカードが2列で加わり、PCではサイドパネルにプラン全体のリストが出ます。"
+      },
+      "others": {
+        "uz": "A — bu mobile-firstʼning teskarisi. B — bu aynan mobile-only. C — telefon ustunini oʻrtaga qoʻyish ham «choʻzilgan telefon», katta ekrandagi joy ishlatilmaydi.",
+        "ru": "A — это противоположность mobile-first. B — это и есть mobile-only. C — колонка телефона по центру тоже «растянутый телефон», место большого экрана не используется.",
+        "en": "A — this is the opposite of mobile-first. B — this is exactly mobile-only. C — a phone column in the center is still a \"stretched phone\"; the big screen's space goes unused.",
+        "ja": "A：それはモバイルファーストの逆です。B：それこそモバイルオンリーです。C：スマホの列を中央に置いても「引き伸ばしたスマホ」で、大画面の広さが使われていません。"
+      }
+    },
+    {
+      "id": 13,
+      "type": "theory",
+      "q": {
+        "uz": "Telefonda joy yetmasa, kontent bilan nima qilish kerak?",
+        "ru": "Что делать с контентом, если на телефоне не хватает места?",
+        "en": "What should you do with content when the phone lacks space?",
+        "ja": "スマホで場所が足りないとき、コンテンツをどうすべきですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Kontentni telefon versiyasidan butunlay olib tashlash kerak",
+            "ru": "Полностью убрать этот контент из мобильной версии",
+            "en": "Remove the content from the phone version completely",
+            "ja": "そのコンテンツをスマホ版から完全に消す"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Hamma boʻlimni ☰ menyu ichiga yashirib qoʻyish kerak",
+            "ru": "Спрятать все разделы внутрь меню ☰",
+            "en": "Hide every section inside the ☰ menu",
+            "ja": "すべてのセクションを☰メニューの中に隠す"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Shriftni 12 px gacha kichraytirib, hammasini sigʻdirish kerak",
+            "ru": "Уменьшить шрифт до 12 px и вместить всё",
+            "en": "Shrink the font to 12 px so that everything fits",
+            "ja": "文字を12 pxまで小さくして全部収める"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Yigʻib qoʻyish kerak: «Batafsil», akkordeon yoki tablar bilan",
+            "ru": "Свернуть: кнопкой «Подробнее», аккордеоном или табами",
+            "en": "Collapse it: with \"More\", an accordion, or tabs",
+            "ja": "折りたたむ：「詳しく」、アコーディオン、タブで"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "Kontent yoʻqolmaydi — faqat yigʻiladi: joyida turadi va bir bosishda ochiladi. Sababi: koʻpchilik faqat telefondan foydalanadi va Google ham telefon versiyasiga qaraydi — telefonda yoʻq kontent ular uchun yoʻq.",
+        "ru": "Контент не исчезает — он сворачивается: остаётся на месте и открывается одним нажатием. Причина: многие пользуются только телефоном, и Google тоже смотрит на мобильную версию — контента, которого нет на телефоне, для них не существует.",
+        "en": "Content does not disappear — it is collapsed: it stays in place and opens with one tap. The reason: many people use only their phone, and Google also looks at the phone version — content missing on the phone does not exist for them.",
+        "ja": "コンテンツは消えずに折りたたまれます：その場に残り、1回のタップで開きます。理由：多くの人はスマホしか使わず、Googleもスマホ版を見ます。スマホにないコンテンツは、彼らにとって存在しません。"
+      },
+      "others": {
+        "uz": "A — olib tashlangan kontentni telefondagi odam ham, Google ham koʻrmaydi. B — ☰ ichidagi narsani odamlar kamroq topadi. C — asosiy matn kamida 16 px boʻlishi kerak.",
+        "ru": "A — убранный контент не увидит ни человек с телефоном, ни Google. B — то, что внутри ☰, люди находят реже. C — основной текст должен быть не меньше 16 px.",
+        "en": "A — neither the phone user nor Google sees removed content. B — people find things inside ☰ less often. C — body text should be at least 16 px.",
+        "ja": "A：消したコンテンツは、スマホの人にもGoogleにも見えません。B：☰の中にあるものは見つけられにくくなります。C：本文は16 px以上にすべきです。"
+      }
+    },
+    {
+      "id": 14,
+      "type": "theory",
+      "q": {
+        "uz": "Norman gʻoyasiga koʻra, asosiy boʻlimlarni ☰ menyu ichiga yashirish nega yomon?",
+        "ru": "Почему, по идее Нормана, плохо прятать основные разделы в меню ☰?",
+        "en": "According to Norman's idea, why is hiding the main sections inside a ☰ menu bad?",
+        "ja": "ノーマンの考えによると、主なセクションを☰メニューに隠すのはなぜ良くないのですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bilim boshga yuklanadi: odam qayerda nima borligini eslab qolishi kerak",
+            "ru": "Знание переносится в голову: человек должен помнить, где что находится",
+            "en": "Knowledge moves into the head: people must remember where everything is",
+            "ja": "知識が頭の中に移る：人は何がどこにあるか覚えておかなければならない"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Texnologiya paradoksi: boshqarish kerak narsa kam, ekranda joy esa koʻp",
+            "ru": "Парадокс технологии: управлять нужно немногим, а места на экране много",
+            "en": "The paradox of technology: few things to control, plenty of space on screen",
+            "ja": "テクノロジーのパラドックス：操作するものは少なく、画面の場所は多い"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "☰ belgisi standart emas, uni deyarli hech bir odam tanimaydi",
+            "ru": "Значок ☰ не стандартный, его почти никто не узнаёт",
+            "en": "The ☰ icon is not a standard, and almost nobody recognizes it",
+            "ja": "☰アイコンは標準ではなく、ほとんど誰もその意味を知らない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Konseptual model buziladi: telefonda «reja → qadam → progress» oʻzgaradi",
+            "ru": "Ломается концептуальная модель: на телефоне меняется «план → шаг → прогресс»",
+            "en": "The conceptual model breaks: \"plan → step → progress\" changes on the phone",
+            "ja": "メンタルモデルが崩れる：スマホでは「プラン→ステップ→進捗」が変わる"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Koʻrinib turgan narsa — «dunyodagi bilim», uni eslab yurish shart emas. Yashirilgan menyu bilimni odamning boshiga yuklaydi. NN/g tadqiqoti ham shuni koʻrsatgan: ☰ ichidagi menyuni kamroq topishgan, vazifaga koʻproq vaqt ketgan, vazifa qiyinroq tuyulgan.",
+        "ru": "То, что видно, — «знание в мире», его не нужно держать в голове. Спрятанное меню переносит знание в голову человека. Исследование NN/g показало то же: меню внутри ☰ находили реже, на задачу уходило больше времени, а задача казалась сложнее.",
+        "en": "What is visible is \"knowledge in the world\" — you do not need to keep it in your head. A hidden menu moves that knowledge into the person's head. The NN/g study showed the same: menus inside ☰ were found less often, tasks took longer, and tasks felt harder.",
+        "ja": "目に見えるものは「外界にある知識」で、頭で覚えておく必要がありません。隠されたメニューは、その知識を人の頭に移します。NN/gの調査も同じことを示しました：☰の中のメニューは見つけられにくく、タスクに時間がかかり、難しく感じられました。"
+      },
+      "others": {
+        "uz": "B — paradoks teskari: boshqarish kerak narsa koʻp, joy kam. C — ☰ tanish standart belgi; muammo belgida emas, yashirishda. D — menyuni yashirish zanjirni oʻzgartirmaydi.",
+        "ru": "B — парадокс обратный: управлять нужно многим, а места мало. C — ☰ знакомый стандартный значок; проблема не в значке, а в том, что всё спрятано. D — скрытое меню цепочку не меняет.",
+        "en": "B — the paradox is the reverse: many things to control, little space. C — ☰ is a familiar standard icon; the problem is not the icon but the hiding. D — hiding the menu does not change the chain.",
+        "ja": "B：パラドックスは逆で、操作するものが多く、場所が少ないのです。C：☰はよく知られた標準アイコンです。問題はアイコンではなく隠すことです。D：メニューを隠してもこの流れは変わりません。"
+      }
+    },
+    {
+      "id": 15,
+      "type": "theory",
+      "q": {
+        "uz": "Tipografiya boʻlimidagi raqamli qoidalar qaysi qatorda toʻgʻri berilgan?",
+        "ru": "В какой строке правильно указаны числовые правила раздела о типографике?",
+        "en": "Which row correctly states the numeric rules from the typography section?",
+        "ja": "タイポグラフィのセクションの数値ルールが正しく書かれているのはどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Asosiy matn kamida 12 px, qatorda 50–75 belgi, qatorlar orasi × 1,0",
+            "ru": "Основной текст от 12 px, в строке 50–75 знаков, межстрочный × 1,0",
+            "en": "Body text at least 12 px, 50–75 characters per line, line spacing × 1.0",
+            "ja": "本文は12 px以上、1行50〜75文字、行間は×1.0"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Asosiy matn kamida 16 px, qatorda 100–120 belgi, orasi × 1,4–1,6",
+            "ru": "Основной текст от 16 px, в строке 100–120 знаков, межстрочный × 1,4–1,6",
+            "en": "Body text at least 16 px, 100–120 characters per line, spacing × 1.4–1.6",
+            "ja": "本文は16 px以上、1行100〜120文字、行間は×1.4〜1.6"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Asosiy matn kamida 16 px, qatorda 50–75 belgi, orasi × 1,4–1,6",
+            "ru": "Основной текст от 16 px, в строке 50–75 знаков, межстрочный × 1,4–1,6",
+            "en": "Body text at least 16 px, 50–75 characters per line, spacing × 1.4–1.6",
+            "ja": "本文は16 px以上、1行50〜75文字、行間は×1.4〜1.6"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Asosiy matn kamida 16 px, qatorda 50–75 belgi, orasi × 2,0–2,5",
+            "ru": "Основной текст от 16 px, в строке 50–75 знаков, межстрочный × 2,0–2,5",
+            "en": "Body text at least 16 px, 50–75 characters per line, spacing × 2.0–2.5",
+            "ja": "本文は16 px以上、1行50〜75文字、行間は×2.0〜2.5"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Asosiy matn telefonda ham kamida 16 px, qator uzunligi 50–75 belgi (Baymard), qatorlar orasi matn oʻlchamining 1,4–1,6 barobari (masalan, 16 × 1,5 = 24 px). Sarlavha esa kichrayadi: kompyuterda 48 px, telefonda 32 px.",
+        "ru": "Основной текст и на телефоне не меньше 16 px, длина строки 50–75 знаков (Baymard), межстрочный интервал в 1,4–1,6 раза больше размера текста (например, 16 × 1,5 = 24 px). Заголовок уменьшается: на компьютере 48 px, на телефоне 32 px.",
+        "en": "Body text is at least 16 px even on the phone, line length is 50–75 characters (Baymard), and line spacing is 1.4–1.6 times the text size (e.g. 16 × 1.5 = 24 px). Headings shrink: 48 px on the computer, 32 px on the phone.",
+        "ja": "本文はスマホでも16 px以上、1行の長さは50〜75文字（Baymard）、行間は文字サイズの1.4〜1.6倍です（例：16×1.5＝24 px）。見出しは小さくなります：PCで48 px、スマホで32 px。"
+      },
+      "others": {
+        "uz": "A — 12 px koʻzni qisib oʻqiladi, 1,0 juda zich. B — 100–120 belgili qatorda koʻz keyingi qatorning boshini yoʻqotadi. D — 2,0–2,5 qoidadagi oraliqdan ancha katta.",
+        "ru": "A — 12 px читают, прищурившись, а 1,0 слишком плотно. B — в строке из 100–120 знаков глаз теряет начало следующей строки. D — 2,0–2,5 намного больше диапазона из правила.",
+        "en": "A — 12 px makes people squint, and 1.0 is too dense. B — on a 100–120 character line, the eye loses the start of the next line. D — 2.0–2.5 is far larger than the rule's range.",
+        "ja": "A：12 pxは目を細めて読むことになり、1.0は詰まりすぎです。B：100〜120文字の行では、目が次の行の始まりを見失います。D：2.0〜2.5はルールの範囲よりずっと大きいです。"
+      }
+    },
+    {
+      "id": 16,
+      "type": "practice",
+      "q": {
+        "uz": "Oʻqituvchi kompyuterda (1280 px) sahifani 400% kattalashtirdi. WCAG 1.4.10 Reflow boʻyicha bu qaysi kenglik va nimani tekshiramiz?",
+        "ru": "Преподаватель увеличил страницу на компьютере (1280 px) до 400%. Какой это ширине равно по WCAG 1.4.10 Reflow и что проверяем?",
+        "en": "The teacher zoomed a page on a computer (1280 px) to 400%. Per WCAG 1.4.10 Reflow, what width is that, and what do we check?",
+        "ja": "先生がPC（1280 px）でページを400%に拡大しました。WCAG 1.4.10 Reflowでは、これは何pxで、何を確認しますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "640 px — matn 200% kattalashganda ham oʻqiladimi",
+            "ru": "640 px — читается ли текст при увеличении до 200%",
+            "en": "640 px — is the text still readable when enlarged to 200%",
+            "ja": "640 px ― 200%に拡大しても文字が読めるか"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "320 px — gorizontal scroll yoʻqmi, hech narsa yoʻqolmadimi",
+            "ru": "320 px — нет ли горизонтального скролла, ничего ли не пропало",
+            "en": "320 px — is there no horizontal scroll, and is nothing lost",
+            "ja": "320 px ― 横スクロールがなく、何も消えていないか"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "320 px — telefon yotiq holatda ham ishlaydimi",
+            "ru": "320 px — работает ли телефон в горизонтальном положении",
+            "en": "320 px — does the phone still work in landscape orientation",
+            "ja": "320 px ― スマホが横向きでも動くかどうか"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "1280 px — tugmalar 24×24 px dan katta boʻlib qoldimi",
+            "ru": "1280 px — стали ли кнопки больше 24×24 px",
+            "en": "1280 px — have the buttons become larger than 24×24 px",
+            "ja": "1280 px ― ボタンが24×24 pxより大きくなったか"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "1280 px ÷ 400% = 320 px. Reflow (AA) talabi: 320 px kenglikda gorizontal scroll boʻlmasin, hech narsa yoʻqolmasin. One stepʼda frameʼni 320 pxʼgacha toraytirib, hamma narsa sigʻadimi deb tekshiramiz.",
+        "ru": "1280 px ÷ 400% = 320 px. Требование Reflow (AA): при ширине 320 px не должно быть горизонтального скролла и ничего не должно пропадать. В One step сужаем фрейм до 320 px и проверяем, всё ли помещается.",
+        "en": "1280 px ÷ 400% = 320 px. The Reflow (AA) requirement: at 320 px width there must be no horizontal scroll and nothing may be lost. In One step we narrow the frame to 320 px and check that everything fits.",
+        "ja": "1280 px÷400%＝320 px。Reflow（AA）の要件：幅320 pxで横スクロールがなく、何も失われないこと。One stepではフレームを320 pxまで狭めて、すべて収まるか確認します。"
+      },
+      "others": {
+        "uz": "A — 640 px notoʻgʻri hisob, 200% esa 1.4.4 Resize text. C — bu 1.3.4 Orientation. D — bu 2.5.8 Target size va kenglik notoʻgʻri.",
+        "ru": "A — 640 px — неверный расчёт, а 200% — это 1.4.4 Resize text. C — это 1.3.4 Orientation. D — это 2.5.8 Target size, и ширина неверная.",
+        "en": "A — 640 px is a wrong calculation, and 200% is 1.4.4 Resize text. C — that is 1.3.4 Orientation. D — that is 2.5.8 Target size, and the width is wrong.",
+        "ja": "A：640 pxは計算違いで、200%は1.4.4 Resize textです。C：それは1.3.4 Orientationです。D：それは2.5.8 Target sizeで、幅も間違っています。"
+      }
+    },
+    {
+      "id": 17,
+      "type": "practice",
+      "q": {
+        "uz": "Amaliyotda One step «Bugun» sahifasi Figmaʼda 3 oʻlchamda chiziladi. Qaysi sozlama darsga mos?",
+        "ru": "На практике страницу One step «Сегодня» рисуют в Figma в 3 размерах. Какая настройка соответствует уроку?",
+        "en": "In the practice, the One step \"Today\" page is drawn in Figma in 3 sizes. Which setup matches the lesson?",
+        "ja": "演習では、One stepの「今日」ページをFigmaで3サイズに描きます。授業に合う設定はどれですか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "390, 768, 1440 px frameʼlar; setka hammasida 12 ustun, turi Center",
+            "ru": "Фреймы 390, 768, 1440 px; сетка везде 12 колонок, тип Center",
+            "en": "Frames 390, 768, 1440 px; 12 columns in every grid, type Center",
+            "ja": "フレーム390・768・1440 px、グリッドはすべて12列、種類Center"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "360, 1024, 1920 px frameʼlar; setka 4, 8 va 12 ustun, turi Stretch",
+            "ru": "Фреймы 360, 1024, 1920 px; сетка 4, 8 и 12 колонок, тип Stretch",
+            "en": "Frames 360, 1024, 1920 px; grid of 4, 8 and 12 columns, type Stretch",
+            "ja": "フレーム360・1024・1920 px、グリッドは4・8・12列、種類Stretch"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "390, 768, 1440 px frameʼlar; setka 4, 8 va 12 ustun, turi Stretch",
+            "ru": "Фреймы 390, 768, 1440 px; сетка 4, 8 и 12 колонок, тип Stretch",
+            "en": "Frames 390, 768, 1440 px; grid of 4, 8 and 12 columns, type Stretch",
+            "ja": "フレーム390・768・1440 px、グリッドは4・8・12列、種類Stretch"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "390, 768, 1440 px frameʼlar; setka 4, 8 va 12 ustun, turi Fixed",
+            "ru": "Фреймы 390, 768, 1440 px; сетка 4, 8 и 12 колонок, тип Fixed",
+            "en": "Frames 390, 768, 1440 px; grid of 4, 8 and 12 columns, type Fixed",
+            "ja": "フレーム390・768・1440 px、グリッドは4・8・12列、種類Fixed"
+          }
+        }
+      ],
+      "answer": "C",
+      "why": {
+        "uz": "Amaliyotda 3 ta frame: 390, 768 va 1440 px; layout grid 4, 8 va 12 ustun, turi Stretch — ustunlar ekran bilan birga choʻziladi. Figmaʼda haqiqiy media query yoʻq, shuning uchun har breakpoint uchun alohida frame chiziladi.",
+        "ru": "На практике 3 фрейма: 390, 768 и 1440 px; layout grid 4, 8 и 12 колонок, тип Stretch — колонки тянутся вместе с экраном. В Figma нет настоящих media query, поэтому для каждого брейкпоинта рисуется отдельный фрейм.",
+        "en": "The practice uses 3 frames: 390, 768 and 1440 px; a layout grid of 4, 8 and 12 columns, type Stretch — the columns stretch with the screen. Figma has no real media queries, so a separate frame is drawn for each breakpoint.",
+        "ja": "演習ではフレームは3つ：390・768・1440 px、layout gridは4・8・12列で種類はStretch ― 列が画面と一緒に伸びます。Figmaには本物のmedia queryがないので、ブレークポイントごとに別のフレームを描きます。"
+      },
+      "others": {
+        "uz": "A — telefonda 12 ustun juda mayda, Center esa choʻzilmaydi. B — frame oʻlchamlari darsdagidek emas. D — Fixed turi qatʼiy kenglik, fluid grid emas.",
+        "ru": "A — 12 колонок на телефоне слишком мелко, а Center не тянется. B — размеры фреймов не такие, как на уроке. D — тип Fixed — фиксированная ширина, а не fluid grid.",
+        "en": "A — 12 columns on a phone are too narrow, and Center does not stretch. B — the frame sizes differ from the lesson. D — the Fixed type is a fixed width, not a fluid grid.",
+        "ja": "A：スマホで12列は細かすぎ、Centerは伸びません。B：フレームのサイズが授業と違います。D：Fixedは固定幅で、fluid gridではありません。"
+      }
+    },
+    {
+      "id": 18,
+      "type": "practice",
+      "q": {
+        "uz": "Kompyuterda One step «Bugun»: chapda bugungi qadam, haftalik progress, reja kartalari; oʻngda «Rejam» yon paneli. Telefonda bloklar qaysi tartibda tushadi?",
+        "ru": "One step «Сегодня» на компьютере: слева шаг на сегодня, недельный прогресс, карточки планов; справа боковая панель «Мой план». В каком порядке блоки встанут на телефоне?",
+        "en": "One step \"Today\" on a computer: on the left, today's step, weekly progress and plan cards; on the right, the \"My plan\" side panel. In what order do the blocks stack on a phone?",
+        "ja": "PCのOne step「今日」：左に今日のステップ、週の進捗、プランのカード、右に「マイプラン」のサイドパネル。スマホではブロックはどの順に並びますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Bugungi qadam → progress → reja kartalari → Rejam",
+            "ru": "Шаг на сегодня → прогресс → карточки планов → Мой план",
+            "en": "Today's step → progress → plan cards → My plan",
+            "ja": "今日のステップ→進捗→プランのカード→マイプラン"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Rejam → bugungi qadam → progress → reja kartalari",
+            "ru": "Мой план → шаг на сегодня → прогресс → карточки планов",
+            "en": "My plan → today's step → progress → plan cards",
+            "ja": "マイプラン→今日のステップ→進捗→プランのカード"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Reja kartalari → progress → bugungi qadam → Rejam",
+            "ru": "Карточки планов → прогресс → шаг на сегодня → Мой план",
+            "en": "Plan cards → progress → today's step → My plan",
+            "ja": "プランのカード→進捗→今日のステップ→マイプラン"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Bugungi qadam → Rejam → progress → reja kartalari",
+            "ru": "Шаг на сегодня → Мой план → прогресс → карточки планов",
+            "en": "Today's step → My plan → progress → plan cards",
+            "ja": "今日のステップ→マイプラン→進捗→プランのカード"
+          }
+        }
+      ],
+      "answer": "A",
+      "why": {
+        "uz": "Telefonda bloklar ustma-ust tushadi va tartibni muhimlik belgilaydi, kompyuterdagi chap-oʻng joyi emas. Bugungi qadam baribir birinchi turadi; yon panel oxiriga tushadi.",
+        "ru": "На телефоне блоки встают друг под другом, и порядок определяет важность, а не положение слева или справа на компьютере. Шаг на сегодня всё равно стоит первым; боковая панель уходит в конец.",
+        "en": "On a phone the blocks stack on top of each other, and the order is set by importance, not by left/right position on the computer. Today's step still comes first; the side panel drops to the end.",
+        "ja": "スマホではブロックが上下に積み重なり、順番はPCでの左右の位置ではなく重要度で決まります。今日のステップは必ず最初で、サイドパネルは最後に回ります。"
+      },
+      "others": {
+        "uz": "B — Rejam eng muhim blok emas, u yon panelda edi. C — tartib teskari: eng muhim blok pastga tushib qolgan. D — Rejam progressdan oldin turishi uchun sabab yoʻq, raqamlar muhimlik boʻyicha 1–4.",
+        "ru": "B — «Мой план» не самый важный блок, он был в боковой панели. C — порядок обратный: самый важный блок оказался внизу. D — нет причины ставить «Мой план» перед прогрессом, номера 1–4 идут по важности.",
+        "en": "B — My plan is not the most important block; it was in the side panel. C — the order is reversed: the most important block ended up at the bottom. D — there is no reason for My plan to come before progress; the numbers 1–4 follow importance.",
+        "ja": "B：マイプランは一番重要なブロックではなく、サイドパネルにありました。C：順番が逆で、一番重要なブロックが一番下になっています。D：マイプランを進捗より前に置く理由はありません。1〜4の番号は重要度順です。"
+      }
+    },
+    {
+      "id": 19,
+      "type": "practice",
+      "q": {
+        "uz": "Shrift 2 barobar qilinganda «Boshlash» tugmasidagi matn «Boshlas…» boʻlib qirqildi. Qaysi WCAG talabi buzildi?",
+        "ru": "При увеличении шрифта в 2 раза текст на кнопке «Начать» обрезался до «Нача…». Какое требование WCAG нарушено?",
+        "en": "When the font was doubled, the text on the \"Start\" button was cut to \"Sta…\". Which WCAG requirement is broken?",
+        "ja": "文字を2倍にしたら、「開始」ボタンの文字が切れて「開…」になりました。どのWCAG要件に違反していますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "1.3.4 Orientation — ekranni bitta holatga majburlamaslik",
+            "ru": "1.3.4 Orientation — не привязывать экран к одному положению",
+            "en": "1.3.4 Orientation — do not lock the screen to one orientation",
+            "ja": "1.3.4 Orientation ― 画面を1つの向きに固定しない"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "2.5.8 Target size — bosiladigan joy kamida 24×24 px",
+            "ru": "2.5.8 Target size — область нажатия не меньше 24×24 px",
+            "en": "2.5.8 Target size — the tap area is at least 24×24 px",
+            "ja": "2.5.8 Target size ― タップ領域は24×24 px以上"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "1.4.10 Reflow — 320 px da gorizontal scroll boʻlmasligi",
+            "ru": "1.4.10 Reflow — при 320 px нет горизонтального скролла",
+            "en": "1.4.10 Reflow — no horizontal scroll at a width of 320 px",
+            "ja": "1.4.10 Reflow ― 幅320 pxで横スクロールがない"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "1.4.4 Resize text — matn 200% da ham oʻqilishi",
+            "ru": "1.4.4 Resize text — текст читается и при 200%",
+            "en": "1.4.4 Resize text — text stays readable even at 200%",
+            "ja": "1.4.4 Resize text ― 200%でも文字が読める"
+          }
+        }
+      ],
+      "answer": "D",
+      "why": {
+        "uz": "1.4.4 Resize text (AA): matn 200% gacha kattalashsa ham oʻqilishi kerak. One stepʼdagi tekshiruv: shriftni 2 barobar qilamiz — tugma matni chiqib ketmaydimi? Toʻgʻri variantda tugma matn bilan birga kattalashadi.",
+        "ru": "1.4.4 Resize text (AA): текст должен читаться и при увеличении до 200%. Проверка в One step: увеличиваем шрифт в 2 раза — не вылезает ли текст кнопки? В правильном варианте кнопка растёт вместе с текстом.",
+        "en": "1.4.4 Resize text (AA): text must stay readable when enlarged up to 200%. The check in One step: double the font — does the button text spill out? In the correct version the button grows with the text.",
+        "ja": "1.4.4 Resize text（AA）：文字は200%まで拡大しても読めなければなりません。One stepでの確認：文字を2倍にして、ボタンの文字がはみ出さないか？ 正しい例では、ボタンが文字と一緒に大きくなります。"
+      },
+      "others": {
+        "uz": "A — gap ekran holati haqida emas. B — tugma kattaligi emas, matn qirqilgani muammo. C — gorizontal scroll haqida gap yoʻq, matn konteynerdan chiqib ketgan.",
+        "ru": "A — речь не о положении экрана. B — проблема не в размере кнопки, а в обрезанном тексте. C — о горизонтальном скролле речи нет, текст вышел за контейнер.",
+        "en": "A — this is not about screen orientation. B — the problem is not the button size but the cut-off text. C — there is no horizontal scroll here; the text spilled out of its container.",
+        "ja": "A：画面の向きの話ではありません。B：問題はボタンの大きさではなく、切れた文字です。C：横スクロールの話ではなく、文字が枠からはみ出しています。"
+      }
+    },
+    {
+      "id": 20,
+      "type": "practice",
+      "q": {
+        "uz": "Talaba One step telefon versiyasida Bugun, Rejam, Progress, Sozlamalar, Yordam — hammasini ☰ ichiga qoʻydi. Darsdagi tavsiya boʻyicha qanday tuzatiladi?",
+        "ru": "Студент в мобильной версии One step спрятал всё — Сегодня, Мой план, Прогресс, Настройки, Помощь — в ☰. Как исправить по рекомендации урока?",
+        "en": "In the One step phone version, a student put Today, My plan, Progress, Settings and Help all inside ☰. How should it be fixed per the lesson's advice?",
+        "ja": "学生がOne stepのスマホ版で、今日・マイプラン・進捗・設定・ヘルプをすべて☰の中に入れました。授業のアドバイスではどう直しますか？"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": {
+            "uz": "Hammasini ☰ ichida qoldirish: ekran toza va chiroyli koʻrinadi",
+            "ru": "Оставить всё внутри ☰: экран выглядит чистым и красивым",
+            "en": "Keep everything inside ☰: the screen looks clean and beautiful",
+            "ja": "すべて☰の中に残す：画面がすっきりきれいに見える"
+          }
+        },
+        {
+          "key": "B",
+          "text": {
+            "uz": "Bugun, Rejam, Progress pastki menyuda; Sozlamalar va Yordam ☰ ichida",
+            "ru": "Сегодня, Мой план, Прогресс — в нижнем меню; Настройки и Помощь — в ☰",
+            "en": "Today, My plan, Progress in the bottom menu; Settings and Help in ☰",
+            "ja": "今日・マイプラン・進捗は下部メニューに、設定とヘルプは☰の中に"
+          }
+        },
+        {
+          "key": "C",
+          "text": {
+            "uz": "Faqat «Bugun»ni pastga chiqarib, qolgan hamma boʻlimni ☰ ichida qoldirish",
+            "ru": "Вынуть вниз только «Сегодня», а все остальные разделы оставить в ☰",
+            "en": "Move only \"Today\" to the bottom and leave all other sections in ☰",
+            "ja": "「今日」だけを下に出し、ほかのセクションはすべて☰に残す"
+          }
+        },
+        {
+          "key": "D",
+          "text": {
+            "uz": "Sozlamalar va Yordamni pastki menyuga, asosiy boʻlimlarni ☰ ichiga",
+            "ru": "Настройки и Помощь — в нижнее меню, а основные разделы — в ☰",
+            "en": "Settings and Help in the bottom menu, the main sections inside ☰",
+            "ja": "設定とヘルプを下部メニューに、主なセクションを☰の中に"
+          }
+        }
+      ],
+      "answer": "B",
+      "why": {
+        "uz": "Asosiy 3–4 boʻlim telefonda pastki menyuda koʻrinib turadi, ☰ («Yana») ichida faqat Sozlamalar va Yordam. Bu Normanning «bilim dunyoda» gʻoyasi: koʻrinib turgan narsani eslab qolish shart emas.",
+        "ru": "Основные 3–4 раздела на телефоне видны в нижнем меню, а в ☰ («Ещё») только Настройки и Помощь. Это идея Нормана «знание в мире»: то, что видно, не нужно запоминать.",
+        "en": "The 3–4 main sections stay visible in the bottom menu on the phone, and only Settings and Help go inside ☰ (\"More\"). This is Norman's \"knowledge in the world\": what you can see, you do not have to remember.",
+        "ja": "主な3〜4のセクションはスマホの下部メニューに見えるように置き、☰（「その他」）の中は設定とヘルプだけにします。これはノーマンの「外界にある知識」の考えです：見えているものは覚えておく必要がありません。"
+      },
+      "others": {
+        "uz": "A — NN/g: ☰ ichidagi menyuni odamlar kamroq topadi va vazifa qiyinroq boʻladi. C — Rejam va Progress ham asosiy boʻlim, yashirilmasligi kerak. D — tartib teskari: kam ishlatiladigan narsa koʻrinib, asosiysi yashirinadi.",
+        "ru": "A — NN/g: меню внутри ☰ люди находят реже, и задача становится сложнее. C — Мой план и Прогресс тоже основные разделы, их нельзя прятать. D — порядок обратный: редко используемое видно, а главное спрятано.",
+        "en": "A — NN/g: people find menus inside ☰ less often, and tasks get harder. C — My plan and Progress are also main sections and should not be hidden. D — the order is reversed: rarely used items are visible and the main ones are hidden.",
+        "ja": "A：NN/g：☰の中のメニューは見つけられにくく、タスクが難しくなります。C：マイプランと進捗も主なセクションなので、隠すべきではありません。D：順番が逆で、あまり使わないものが見え、大事なものが隠れています。"
+      }
+    }
+  ]
+}

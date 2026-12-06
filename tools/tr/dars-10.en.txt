@@ -1,0 +1,160 @@
+@1
+Q: What is responsive design?
+A: A separate site for each device: sayt.uz for the computer, m.sayt.uz for the phone
+B: One site adapts to any screen size without breaking the content or usability
+C: The site shows the same way on every screen, with a strict fixed width
+D: Hiding part of the content on the phone because there is little space
+W: Responsive design means one site adapts to any screen size. Text, images and buttons arrange themselves for the screen, but the content and usability stay intact.
+O: A — this is the "separate mobile site" of 2007–2010: two sites, double the work. C — this is the fixed width of the late 1990s. D — hiding content is wrong; it should be collapsed instead.
+@2
+Q: In the lesson's water example ("Be water, my friend"), what do the water and the container stand for?
+A: The water is the screen, the container is the page content
+B: The water is the grid, the container is the breakpoint
+C: The water is the user, the container is their device
+D: The water is the content, the container is the screen it sits on
+W: Water takes the shape of its container, but there is neither less nor more of it. Content works the same way: it is the same on the phone and the computer, only its arrangement follows the shape of the screen. That is why English calls it a "fluid" layout.
+O: A — the roles are reversed: what changes is not the screen but how the content is arranged. B — the grid and breakpoint are tools that decide how the water flows. C — the example is about content, not about people.
+@3
+Q: What is the difference between responsive and adaptive design?
+A: Responsive "flows" to any width; adaptive picks one of several ready-made layouts
+B: Adaptive "flows" to any width; responsive picks one of several ready-made layouts
+C: Responsive works only on phones, while adaptive works only on computers
+D: There is no difference: they are two names for one approach that works the same
+W: Responsive is like water: it adapts to every pixel. Adaptive is like clothing sizes (S, M, L): at 900 px, for example, M is shown and empty space is left at the edges. In practice the two are mixed: the layout switches at a breakpoint and flows in between.
+O: B — the definitions are swapped. C — both adapt to different screens; the difference is how. D — the 900 px example shows the difference: responsive fills the space, adaptive leaves gaps.
+@4
+Q: Who introduced the term "Responsive Web Design" in 2010, and what was the idea?
+A: Apple — the iPhone put the internet in your pocket
+B: Google — judging a site by its phone version
+C: Ethan Marcotte — one site adapts to any screen
+D: Ethan Marcotte — a separate mobile site for each device
+W: Ethan Marcotte introduced the term in his 2010 article: one site adapts to every screen. He named three components: fluid grid, flexible images, media query.
+O: A — 2007, the iPhone: where the problem started, not the solution. B — this is 2016–2024 (mobile-first indexing). D — a separate mobile site was the old solution before Marcotte.
+@5
+Q: According to the evolution picture, what does Google do from 5 July 2024 with a site that does not open on a phone?
+A: Moves it slightly lower in the search results
+B: Shows it only in search on a computer
+C: Does not show it in the search results at all
+D: Sends the site owner a warning to fix it
+W: Google judges a site by its phone version, and from 5 July 2024 a site that does not open on a phone does not appear in search. Hence the conclusion: "If a site does not work on a phone today, neither users nor Google will find it."
+O: A — it is not about ranking lower but about not appearing at all. B — Google does not keep two indexes; it looks at the phone version. D — the picture says nothing like this.
+@6
+Q: What are the 3 core components of responsive design?
+A: Fluid grid, flexible images, media query
+B: Fluid grid, breakpoint, viewport meta tag
+C: Mobile-first, media query, max width
+D: Auto layout, constraints, layout grid
+W: Marcotte's three components: a stretchy grid (fluid grid), adaptable images (flexible images) and a rule based on the screen (media query). Summary: "The grid stretches + the image adapts + the rule arranges = responsive."
+O: B — a breakpoint is part of a media query, and viewport is a note for the developer. C — mobile-first and max width are an approach and a typography rule. D — these are Figma tools, not components.
+@7
+Q: How do we draw the "fluid grid" idea in Figma?
+A: Layout grid type Center, the columns are given a fixed width (Fixed width)
+B: Each column is manually given an exact, unchanging width in pixels
+C: The image gets "lock aspect ratio", the cards get "Hug contents"
+D: Layout grid type Stretch, and cards in auto layout get "Fill container"
+W: In a fluid grid, columns are in percentages, not pixels: they stretch with the screen. In Figma this is a Stretch layout grid and Fill container in auto layout. In One step, the plan cards fill the width of the screen.
+O: A and B — a fixed width does not stretch; it is the opposite of a fluid grid. C — lock aspect ratio belongs to flexible images, and Hug contents shrinks the card to its content.
+@8
+Q: What happens on a phone if the page has no viewport meta tag?
+A: The site does not open on the phone at all and shows an error
+B: The phone treats the site as a large computer screen and shrinks it
+C: Only the images get stretched, while the text shows correctly
+D: The site has the right size, but a horizontal scroll appears
+W: Without the line "width=device-width, initial-scale=1", the phone treats the site as a large computer screen and shows it shrunk. So even a beautiful mobile design does not work without this line — the designer should know it too.
+O: A — the site opens, just tiny. C — the whole page shrinks. D — the size is not right: the whole page is shrunk.
+@9
+Q: Where should a breakpoint go?
+A: Where the content starts to break: lines too long, cards stretched
+B: At the exact width of the most popular phone model, e.g. the iPhone
+C: Every 100 px, so that every width is fully covered
+D: Only at 768 and 1024 px, and never at any other width
+W: A breakpoint is the screen width at which the layout changes. It is set by the content, not by device names: in Figma, slowly widen the frame from the narrowest, and where the design starts to look "bad" — that is the breakpoint.
+O: B — new devices come out every year (360, 375, 390, 393, 412, 430…); the list never ends. C — extra breakpoints are needless work. D — 768 and 1024 are not rules, only starting points.
+@10
+Q: According to the "Common widths to start with" picture, which pair is correct?
+A: 360–430 px — phone, 12 columns in the grid
+B: 1024 px — computer, 8 columns in the grid
+C: 768 px — tablet (portrait), 8 columns
+D: 1280–1440 px — tablet (landscape), 4 columns
+W: Starting points: 360–430 px phone — 4 columns, 768 px tablet (portrait) — 8 columns, 1024 px tablet (landscape) or small laptop — 12 columns, 1280–1440 px computer — 12 columns.
+O: A — a phone has 4 columns. B — 1024 px is a landscape tablet or small laptop, 12 columns. D — 1280–1440 px is a computer, 12 columns.
+@11
+Q: Why do we start the design from the smallest screen (mobile-first)?
+A: Drawing for the phone is faster, so the project costs less
+B: The phone has little space — you pick what matters, then adding is easy
+C: A computer should show less content than the phone does
+D: Google only looks at the phone, so the computer version is unneeded
+W: On a big screen everything fits, so there is no need to choose. On a phone space is tight — you are forced to pick what matters most. Going bigger, adding to the free space is easy; going smaller, removing things is hard and painful.
+O: A — the reason is not speed but choosing what matters. C — the content is the same; on a computer things are added, not reduced. D — that is mobile-only, not mobile-first.
+@12
+Q: What does "Mobile-first is not mobile-only" mean?
+A: First draw for the computer, then shrink it down for the phone
+B: Drawing only the phone version is enough; the browser does the rest
+C: On a computer it is enough to place the phone column in the center
+D: The computer design is not a stretched phone; it uses the extra space
+W: We start with the phone but do not stop there: on the tablet, plan cards are added in 2 columns; on the computer, the full plan list appears in a side panel.
+O: A — this is the opposite of mobile-first. B — this is exactly mobile-only. C — a phone column in the center is still a "stretched phone"; the big screen's space goes unused.
+@13
+Q: What should you do with content when the phone lacks space?
+A: Remove the content from the phone version completely
+B: Hide every section inside the ☰ menu
+C: Shrink the font to 12 px so that everything fits
+D: Collapse it: with "More", an accordion, or tabs
+W: Content does not disappear — it is collapsed: it stays in place and opens with one tap. The reason: many people use only their phone, and Google also looks at the phone version — content missing on the phone does not exist for them.
+O: A — neither the phone user nor Google sees removed content. B — people find things inside ☰ less often. C — body text should be at least 16 px.
+@14
+Q: According to Norman's idea, why is hiding the main sections inside a ☰ menu bad?
+A: Knowledge moves into the head: people must remember where everything is
+B: The paradox of technology: few things to control, plenty of space on screen
+C: The ☰ icon is not a standard, and almost nobody recognizes it
+D: The conceptual model breaks: "plan → step → progress" changes on the phone
+W: What is visible is "knowledge in the world" — you do not need to keep it in your head. A hidden menu moves that knowledge into the person's head. The NN/g study showed the same: menus inside ☰ were found less often, tasks took longer, and tasks felt harder.
+O: B — the paradox is the reverse: many things to control, little space. C — ☰ is a familiar standard icon; the problem is not the icon but the hiding. D — hiding the menu does not change the chain.
+@15
+Q: Which row correctly states the numeric rules from the typography section?
+A: Body text at least 12 px, 50–75 characters per line, line spacing × 1.0
+B: Body text at least 16 px, 100–120 characters per line, spacing × 1.4–1.6
+C: Body text at least 16 px, 50–75 characters per line, spacing × 1.4–1.6
+D: Body text at least 16 px, 50–75 characters per line, spacing × 2.0–2.5
+W: Body text is at least 16 px even on the phone, line length is 50–75 characters (Baymard), and line spacing is 1.4–1.6 times the text size (e.g. 16 × 1.5 = 24 px). Headings shrink: 48 px on the computer, 32 px on the phone.
+O: A — 12 px makes people squint, and 1.0 is too dense. B — on a 100–120 character line, the eye loses the start of the next line. D — 2.0–2.5 is far larger than the rule's range.
+@16
+Q: The teacher zoomed a page on a computer (1280 px) to 400%. Per WCAG 1.4.10 Reflow, what width is that, and what do we check?
+A: 640 px — is the text still readable when enlarged to 200%
+B: 320 px — is there no horizontal scroll, and is nothing lost
+C: 320 px — does the phone still work in landscape orientation
+D: 1280 px — have the buttons become larger than 24×24 px
+W: 1280 px ÷ 400% = 320 px. The Reflow (AA) requirement: at 320 px width there must be no horizontal scroll and nothing may be lost. In One step we narrow the frame to 320 px and check that everything fits.
+O: A — 640 px is a wrong calculation, and 200% is 1.4.4 Resize text. C — that is 1.3.4 Orientation. D — that is 2.5.8 Target size, and the width is wrong.
+@17
+Q: In the practice, the One step "Today" page is drawn in Figma in 3 sizes. Which setup matches the lesson?
+A: Frames 390, 768, 1440 px; 12 columns in every grid, type Center
+B: Frames 360, 1024, 1920 px; grid of 4, 8 and 12 columns, type Stretch
+C: Frames 390, 768, 1440 px; grid of 4, 8 and 12 columns, type Stretch
+D: Frames 390, 768, 1440 px; grid of 4, 8 and 12 columns, type Fixed
+W: The practice uses 3 frames: 390, 768 and 1440 px; a layout grid of 4, 8 and 12 columns, type Stretch — the columns stretch with the screen. Figma has no real media queries, so a separate frame is drawn for each breakpoint.
+O: A — 12 columns on a phone are too narrow, and Center does not stretch. B — the frame sizes differ from the lesson. D — the Fixed type is a fixed width, not a fluid grid.
+@18
+Q: One step "Today" on a computer: on the left, today's step, weekly progress and plan cards; on the right, the "My plan" side panel. In what order do the blocks stack on a phone?
+A: Today's step → progress → plan cards → My plan
+B: My plan → today's step → progress → plan cards
+C: Plan cards → progress → today's step → My plan
+D: Today's step → My plan → progress → plan cards
+W: On a phone the blocks stack on top of each other, and the order is set by importance, not by left/right position on the computer. Today's step still comes first; the side panel drops to the end.
+O: B — My plan is not the most important block; it was in the side panel. C — the order is reversed: the most important block ended up at the bottom. D — there is no reason for My plan to come before progress; the numbers 1–4 follow importance.
+@19
+Q: When the font was doubled, the text on the "Start" button was cut to "Sta…". Which WCAG requirement is broken?
+A: 1.3.4 Orientation — do not lock the screen to one orientation
+B: 2.5.8 Target size — the tap area is at least 24×24 px
+C: 1.4.10 Reflow — no horizontal scroll at a width of 320 px
+D: 1.4.4 Resize text — text stays readable even at 200%
+W: 1.4.4 Resize text (AA): text must stay readable when enlarged up to 200%. The check in One step: double the font — does the button text spill out? In the correct version the button grows with the text.
+O: A — this is not about screen orientation. B — the problem is not the button size but the cut-off text. C — there is no horizontal scroll here; the text spilled out of its container.
+@20
+Q: In the One step phone version, a student put Today, My plan, Progress, Settings and Help all inside ☰. How should it be fixed per the lesson's advice?
+A: Keep everything inside ☰: the screen looks clean and beautiful
+B: Today, My plan, Progress in the bottom menu; Settings and Help in ☰
+C: Move only "Today" to the bottom and leave all other sections in ☰
+D: Settings and Help in the bottom menu, the main sections inside ☰
+W: The 3–4 main sections stay visible in the bottom menu on the phone, and only Settings and Help go inside ☰ ("More"). This is Norman's "knowledge in the world": what you can see, you do not have to remember.
+O: A — NN/g: people find menus inside ☰ less often, and tasks get harder. C — My plan and Progress are also main sections and should not be hidden. D — the order is reversed: rarely used items are visible and the main ones are hidden.
